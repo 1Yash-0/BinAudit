@@ -1,2 +1,4 @@
 ultralytics
 pycocotools
+openai-clip==1.0.1
+setuptools<81  # openai-clip imports pkg_resources
