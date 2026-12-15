@@ -15,26 +15,76 @@ small,footer{color:#50685f;font-size:14px}footer{padding:18px 0;border-top:1px s
 .row{margin:12px 0}.note{background:#fff2d9;padding:12px;border-radius:10px;font-size:14px}
 label{display:grid;gap:4px;flex:1}select{width:100%}input[type=file]{position:absolute;width:1px;opacity:0}.upload:focus-within{outline:2px solid teal}
 @media(max-width:690px){.grid{grid-template-columns:1fr}article{padding:14px}header{padding:12px 0}button,select,.upload{font-size:14px;padding:9px}h1{margin:22px 0}}
+
+body{background:#f7f7f0;color:#103e33}
+main,header{width:min(1080px,94%)}
+header{padding:16px 0}
+strong:before{content:'✳';display:inline-grid;place-content:center;background:#c2ef82;color:#103e33;width:38px;height:38px;border-radius:12px;margin-right:10px}
+nav{gap:4px}nav button{background:none;border:0}
+#settings{background:#e7ecdf;padding:10px 16px;border-radius:16px}
+#settings label{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+#settings select{flex:1;border:none;padding:8px}
+article{box-shadow:0 8px 28px #103e3308}
+.grid{align-items:start}
+#review{background:#103e33;color:white;border:0;padding:26px}
+#review small{color:#d6e9df}
+#review .primary,#run{background:#c2ef82;color:#103e33;border:none}
+#run{background:#125943;color:white;flex:1}
+#number{color:#c2ef82;font-size:54px}
+#tips p{border:0;display:flex;align-items:center;gap:14px;font-size:20px;font-weight:600;margin:0}
+#tips canvas{width:56px;height:56px;object-fit:cover}
+#message{margin:16px 0}
+.note{background:#fff0dd;color:#783913}
+#photo{max-height:48vh;object-fit:contain;aspect-ratio:1;width:auto;max-width:100%;margin:auto}
+#photo.edit{touch-action:none;cursor:crosshair}
+#origin,.tag{font-size:13px;background:#e7ecdf;padding:5px 10px;border-radius:8px}
+#compare{width:100%;accent-color:#e86831}
+#proof img{width:100%;border-radius:14px}
+#proof figure{margin:0}
+#proof h2{font-size:23px}
+#proof .grid{margin:20px 0}
+#trend div{background:#e7ecdf;margin:8px 0;border-radius:6px;padding:6px 10px;font-size:14px}
+button:focus-visible,input:focus-visible{outline:3px solid #ed8e48}
+@media(max-width:690px){header{justify-content:center;gap:8px}#settings label{display:grid;gap:4px}#settings{padding:10px}#settings select{padding:8px 4px}#review{padding:18px}#photo{max-height:none;width:100%}h1{font-size:27px}.grid{gap:12px}nav button{font-size:13px}}
 </style></head>
-<body><header><strong>BinAudit</strong><nav><button aria-current="true" id="scanTab">Scan</button><button id="floorTab">Floor report</button></nav></header>
-<main><div class="row"><label>Block<select id="block"><option>A</option><option>B</option></select></label>
+<body><header><strong>BinAudit</strong><nav><button aria-current="true" id="scanTab">Scan</button><button id="floorTab">Floor report</button><button id="proofTab">Benchmarks</button></nav></header>
+<main><div id="settings" class="row"><label>Block<select id="block"><option>A</option><option>B</option></select></label>
 <label>Floor<select id="floor"><option>2</option><option>1</option><option>3</option></select></label>
-<label>Bin stream<select id="bin"><option>Dry</option><option>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
-<section id="scan"><h1>What’s in this bin?</h1><div class="grid"><article>
+<label>Stream<select id="bin"><option>Dry</option><option>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
+<section id="scan"><h1>Review a collection</h1><div class="grid"><article>
+<div class="row"><b id="origin">Synthetic sample</b><button id="next">Next sample ↻</button></div>
 <canvas id="photo" width="640" height="640" aria-label="Photo and detected mask overlay"></canvas>
-<div class="row"><b id="origin">Synthetic sample</b><button id="next">Next sample</button></div>
-<div class="row"><button class="primary" id="run">Scan photo</button><label class="upload">Upload photo<input id="file" type="file" accept="image/*"></label></div>
-<small>Photos stay in your browser. Frame the bin opening tightly.</small></article>
-<article><small>ESTIMATED CONTAMINATION · VISIBLE AREA</small><div id="number">—</div>
-<div id="message" role="status">Scan to highlight misplaced items in orange.</div><div id="tips"></div>
+<label id="wipe" hidden>Original ↔ Overlay<input type="range" min="0" max="100" value="100" id="compare"></label>
+<style>[hidden]{display:none!important}</style>
+<div class="row"><button class="primary" id="run">Scan photo</button><label class="upload">Camera / upload<input id="file" type="file" accept="image/*"></label></div>
+<small>Photos stay in your browser. Frame the bin opening tightly.</small>
+<button id="wetRun" hidden>Try wet-only model · experimental</button>
+<div class="row"><button id="empty">Skip empty bin</button><button id="edit">Correct by hand</button></div>
+<div id="tools" hidden>Paint all visible waste. Leave the background clear.
+<div class="row"><select id="brush" aria-label="Paint region"><option>Correct stream</option><option>Misplaced</option><option>Erase</option></select><button id="undo">Undo</button><button id="reset">Clear masks</button></div></div></article>
+<article id="review"><div class="row"><small>COLLECTION CHECK</small><button id="language" style="color:#103e33" aria-label="Switch correction language">हिन्दी</button></div>
+<div id="tips"></div>
+<div id="message" role="status">Scan to highlight misplaced items in orange.</div><small>ESTIMATED MISPLACED AREA</small><div id="number">—</div><small>Orange · misplaced &nbsp; / &nbsp; Green · correct stream</small>
 <div id="confirm" hidden><p><input id="check" type="checkbox"> I confirm visible waste and reviewed the masks.</p><button id="save" class="primary">Save to floor report</button></div>
-<p class="note">Experimental. The model gave false scores on all 24 empty test images. Skip empty bins and reject incorrect masks. Sanitary and battery examples use generated shapes.</p>
+<p class="note">Experimental. The general scanner missed contamination in 12 of 12 real wet-bin photos. It scored all 24 simulated empty bins. Skip empty bins and correct unreliable masks. Sanitary and battery examples use generated shapes.</p>
 <small>Supports bottles, cups and selected foods. A photo can miss covered items. Follow campus guidance for wrapped or special waste.</small></article></div></section>
 <section id="report" hidden><h1>Weekly floor report</h1><div class="grid"><article>
 <div class="row"><button id="samples">Sample history</button><button id="personal">My scans</button></div>
-<p id="summary"></p><button class="primary" id="download">Download report PNG</button>
+<p id="summary"></p><div id="trend"></div><button class="primary" id="download">Download report PNG</button>
 <p>Post one correction on the floor notice board. Compare the same bin stream at the same collection time next week.</p><small>Sample history uses model estimates on generated photos. Your own records stay on this device.</small></article>
 <canvas id="card" width="1080" height="1350"></canvas></div></section>
-<footer><details><summary>How reliable is this estimate?</summary><p id="evidence"></p><p>The model divides misplaced mask area by all detected area. Scores describe the visible surface. Weekly averages weight each saved scan equally.</p></details>
+<section id="proof" hidden><h1>Inside a real wet bin</h1>
+<p>One household in the TU Wien study. Each date appears once. The camera stayed fixed and the family added some contaminants deliberately. These results cannot establish accuracy in hostels.</p>
+<article><h2>Wet-only experiment</h2><p id="wetStats"></p>
+<label>April holdout<select id="april"></select></label>
+<div class="grid"><figure><h2 id="truthLabel"></h2><img id="truthView" alt="Human reference crop"></figure><figure><h2 id="wetLabel"></h2><img id="wetView" alt="Wet-only prediction"></figure></div>
+<p>Orange marks non-organic waste. Green marks organic waste. A flag means any predicted orange area, even one pixel. The model can flag a bin and still highlight the wrong object.</p>
+<a href="specialist.json">Download April results</a></article>
+<h2>Original scanner · separate 26-photo test</h2><div class="grid"><article id="mixed"></article><article id="real"></article></div>
+<p id="zero"></p><label>Compare a held-out photo<select id="case"></select></label>
+<div class="grid"><figure><h2 id="referenceTitle"></h2><img id="reference" alt="Human annotation"></figure><figure><h2 id="predictionTitle"></h2><img id="prediction" alt="Model prediction"></figure></div>
+<p>Orange marks non-organic waste. Green marks organic waste. Both views use the same square crop. A missed nonempty bin costs 100 percentage points. Intervals resample dates within this household.</p>
+<small>Cropped overlays from <a href="https://doi.org/10.48436/27k90-dvw73">Florian Wolling and Gabor Pal, TU Wien</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="wet.json">Download measurements</a></small>
+<h2>Separate synthetic test</h2><p id="sim"></p></section><footer><details><summary>How reliable is this estimate?</summary><p id="evidence"></p><p>The model divides misplaced mask area by all detected area. Scores describe the visible surface. Weekly averages weight each saved scan equally.</p></details>
 <a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/tree/main">Source, model and photo credits</a> · AGPL-3.0</footer></main>
 <script src="ort.wasm.min.js"></script><script src="audit.js"></script></body></html>

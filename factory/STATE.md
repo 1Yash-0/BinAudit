@@ -1,13 +1,16 @@
 # BinAudit state
 
-15 Dec 2026 · Release candidate · Iteration 004
+15 Dec 2026 · Iteration 005 · [Live app](https://neur0n1-binaudit-hosting.static.hf.space/) · Space e93c282
+
+- Signed-out Chrome passed both ONNX models, manual mask review, separate local reports and download. General cold scan 8.52 s and ten warm scans p95 142 ms. Eight tests pass. See [iteration 005](iterations/005.md) and results/browser.json.
+- TU Wien first 26 dates exposed 12/12 missed contaminated bins and 2/6 empty false scores for the general scanner. Uploaded photos open in manual mode. Optional Wet model trained separately on 22 dates, selected on six, tested on eight. Local RTX 4060 training and export 4.03 s. Kaggle GPU 0.0 / 10 h.
+- April MAE 3.88 pp wet-only vs 16.82 general vs 4.52 always zero. Wet-only flagged 4/4 affected and 1/4 clean but pooled contaminant IoU only 18.3%. One household. No hostel validation. Retire both test sets. DWSD verified 640 train and 144 test pairs, class key unresolved. No DWSD labels used.
+- Refreshed runs/BinAudit.mp4 and docs/devpost.md. GitHub, video publishing and submission remain with Yash. Next technical priority is independent multi-site validation including empties.
+
+## Historical baseline · Iteration 004
 
 - [Public browser app](https://neur0n1-binaudit-hosting.static.hf.space/) deployed in Space revision f402b4d. ONNX Runtime Web runs on-device. A clean signed-out Chrome session scored the synthetic sample at 44.1%, detected two misplaced items of four, accepted a separate upload and downloaded a report PNG. Checked layout width at 360 px. Five existing tests pass.
 - DWSD training masks and numeric key remain unavailable. TACO lacks verified per-photo licenses. Open Images shards 1–4 yielded 115 verified sources after author grouping and photo hash checks, split 70 train / 15 dev / 15 test / 15 demo. Shard 0 smoke data stays separate. Results and credits live in results/.
 - Two CPU runs of six epochs each, 320 px, 160 draws per epoch. Selected the mixed checkpoint on dev. Native/ONNX score parity passed for all 40 dev scenes. Kaggle GPU ledger 0.0 / 10 hours.
 - On 120 synthetic scenes the mixed model achieved 2.4 pp MAE and 100% coverage, versus 41.5 pp real-only. It falsely scored 24/24 empty controls. Real dry AP50 was 0.522 across 11 annotated dry items. The generator shares layout and proxy shape designs across splits. Real hostel reliability remains unknown. Keep the empty-bin warning and operator review. Test assets are retired from model selection.
 - Local 1080p narrated pitch at runs/BinAudit.mp4, screenshots at runs/live-after.png and runs/live-report.png. Devpost draft in docs/devpost.md. The static Space has the browser app source. No GitHub remote or video-host upload configured.
-
-## Next step
-
-Yash publishes the GitHub repo, uploads the video with embedding enabled, checks links signed out, and submits to Rethinking Waste by 20 Dec at 9 PM IST.

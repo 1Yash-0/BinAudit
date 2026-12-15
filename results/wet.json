@@ -1,0 +1,263 @@
+{
+  "source": "https://doi.org/10.48436/27k90-dvw73",
+  "credit": "Florian Wolling and Gabor Pal, CC BY 4.0, cropped and overlaid",
+  "files": [
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/background/2024-01-08_18%3A00%3A32.000780.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/background/2024-03-12_16%3A39%3A11.818908.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/background/2024-03-17_20%3A22%3A46.711323.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/background/2024-04-12_14%3A06%3A42.607267.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/background/2024-04-15_12%3A44%3A01.082956.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/background/2024-04-16_08%3A05%3A42.339732.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-09_08%3A44%3A46.730997.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-10_08%3A49%3A45.507714.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-11_09%3A23%3A41.054366.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-12_10%3A21%3A21.102617.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-13_09%3A53%3A52.329090.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-14_09%3A11%3A36.359320.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-17_16%3A17%3A09.890590.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-18_12%3A01%3A57.516756.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-19_11%3A10%3A22.140047.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-20_08%3A24%3A54.522814.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-22_09%3A47%3A14.776337.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-23_07%3A33%3A49.213293.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-15_09%3A57%3A58.357075.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-16_07%3A20%3A33.894442.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-21_13%3A48%3A42.663608.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-26_11%3A30%3A39.147622.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-27_06%3A59%3A05.511680.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-28_10%3A35%3A43.138322.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-29_14%3A07%3A38.959672.png",
+    "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-01_10%3A47%3A41.976568.png"
+  ],
+  "summary": {
+    "real": {
+      "contaminated": 12,
+      "flagged": 1,
+      "false_alerts": 1,
+      "n": 20,
+      "scored": 18,
+      "mae": 20.613861896187025,
+      "interval": [
+        6.375455421180117,
+        37.621510103344946
+      ],
+      "scored_mae": 11.79317988465225,
+      "empty": 6,
+      "false_scores": 1
+    },
+    "mixed": {
+      "contaminated": 12,
+      "flagged": 0,
+      "false_alerts": 1,
+      "n": 20,
+      "scored": 20,
+      "mae": 10.758925447838205,
+      "interval": [
+        0.8528893610445525,
+        25.10747606018518
+      ],
+      "scored_mae": 10.758925447838205,
+      "empty": 6,
+      "false_scores": 2
+    },
+    "zero": {
+      "contaminated": 12,
+      "flagged": 0,
+      "false_alerts": 0,
+      "n": 20,
+      "scored": 20,
+      "mae": 5.758925447838206,
+      "interval": [
+        0.5324733742278037,
+        15.382273606814286
+      ],
+      "scored_mae": 5.758925447838206,
+      "empty": 6,
+      "false_scores": 0
+    }
+  },
+  "rows": [
+    {
+      "key": "background-2024-01-08",
+      "truth": null,
+      "real": null,
+      "mixed": null,
+      "zero": null
+    },
+    {
+      "key": "background-2024-03-12",
+      "truth": null,
+      "real": 34.45883441258094,
+      "mixed": 100.0,
+      "zero": null
+    },
+    {
+      "key": "background-2024-03-17",
+      "truth": null,
+      "real": null,
+      "mixed": 47.50135795763172,
+      "zero": null
+    },
+    {
+      "key": "background-2024-04-12",
+      "truth": null,
+      "real": null,
+      "mixed": null,
+      "zero": null
+    },
+    {
+      "key": "background-2024-04-15",
+      "truth": null,
+      "real": null,
+      "mixed": null,
+      "zero": null
+    },
+    {
+      "key": "background-2024-04-16",
+      "truth": null,
+      "real": null,
+      "mixed": null,
+      "zero": null
+    },
+    {
+      "key": "non-organic-2024-01-09",
+      "truth": 0.11525327782515446,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-10",
+      "truth": 4.532454274365099,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-11",
+      "truth": 2.898958458039028,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-12",
+      "truth": 1.0323667887235084,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-13",
+      "truth": 9.329489554056527,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-14",
+      "truth": 0.6441982469812245,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-17",
+      "truth": 0.9635005163288243,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-18",
+      "truth": 1.2425099315202932,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-19",
+      "truth": 0.2715666603538908,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-20",
+      "truth": 0.1513350970599202,
+      "real": 43.29692154915591,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-22",
+      "truth": 92.12217483254994,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "non-organic-2024-01-23",
+      "truth": 1.8747013189606971,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-01-15",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-01-16",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-01-21",
+      "truth": 0.0,
+      "real": null,
+      "mixed": 100.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-01-26",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-01-27",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-01-28",
+      "truth": 0.0,
+      "real": 54.1044776119403,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-01-29",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "zero": 0.0
+    },
+    {
+      "key": "organic-2024-03-01",
+      "truth": 0.0,
+      "real": null,
+      "mixed": 0.0,
+      "zero": 0.0
+    }
+  ]
+}

@@ -12,6 +12,8 @@ work.mkdir(exist_ok=True)
 metrics = json.loads(Path("results/benchmark.json").read_text())
 real = metrics["real"]
 mixed = metrics["mixed"]
+wet = json.loads(Path("results/specialist.json").read_text())
+m = wet["summary"]["specialist"]
 slides = [
     (
         "Separate the battery",
@@ -41,7 +43,7 @@ slides = [
     (
         "Check the masks",
         "after",
-        "The estimate describes the visible surface. A light wrapper can cover something heavier. Review the highlighted items before you save a scan.",
+        "The estimate describes the visible surface. A light wrapper can cover something heavier. Paint missed waste and erase incorrect areas before saving.",
     ),
     (
         "One floor at a time",
@@ -69,14 +71,14 @@ slides = [
         f"On {mixed['scenes']} generated scenes, average error fell from {real['mae']:.1f} to {mixed['mae']:.1f} percentage points. The scenes share a layout and use held out assets.",
     ),
     (
-        "Real photos",
-        "sample3",
-        f"The real test included just {mixed['real']['dry_instances']} annotated dry items. Mask average precision changed from {real['real']['dry_mask_ap50']:.3f} to {mixed['real']['dry_mask_ap50']:.3f}. Hostel accuracy remains unknown.",
+        "A real bin test",
+        "april",
+        "The general scanner missed twelve contaminated wet bins. I trained a wet only model on separate dates from the same household.",
     ),
     (
-        "A failure to fix",
-        "empty",
-        "The model gave false scores on all twenty four empty controls. Skip empty bins. Empty bin rejection needs work before a campus pilot.",
+        "The largest miss",
+        "april",
+        f"On eight later photos, average error was {m['mae']:.1f} percentage points. Here the model estimated six percent. The annotation shows thirty three. Always check the mask.",
     ),
     (
         "A four week pilot",
@@ -97,6 +99,7 @@ subprocess.run(
         "-NoProfile",
         "-Command",
         """
+$ErrorActionPreference="Stop"
 Add-Type -AssemblyName System.Speech
 $speaker = New-Object System.Speech.Synthesis.SpeechSynthesizer
 $speaker.Rate = 1
@@ -146,6 +149,13 @@ for i, (title, source, caption) in enumerate(slides):
             (90, 965),
             "neur0n1-binaudit-hosting.static.hf.space",
             font=font(35),
+            fill="#a4e9c3",
+        )
+    elif source == "april":
+        draw.text(
+            (90, 965),
+            "Wolling & Pal · CC BY 4.0 · cropped overlays · doi.org/10.48436/27k90-dvw73",
+            font=font(21),
             fill="#a4e9c3",
         )
     elif source.startswith("sample"):

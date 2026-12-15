@@ -4,7 +4,24 @@ Scan a hostel bin, review misplaced items and download a weekly floor report. [O
 
 Select **Scan photo** on the synthetic example. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
 
-## Evidence and limits
+## Real wet-bin checks
+
+For your own photo, choose Wet and upload a tightly framed bin. Paint the correct and misplaced areas, or select **Try wet-only model** to propose a mask. Choose **Correct by hand** to edit it. Empty bins should be skipped. Manual edits clear automatic item suggestions. Floor reports mark manual and wet-only entries. Only scan summaries stay in local storage.
+
+I used 62 distinct dates from [Florian Wolling and Gabor Pal, TU Wien](https://doi.org/10.48436/27k90-dvw73). The photos and masks are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I cropped them to squares, resized them and added comparison overlays. One household used a fixed camera. Some contaminants were deliberately added.
+
+- [First check](results/wet.json). The general scanner missed all 12 contaminated bins, flagged one of eight clean bins and scored two of six empty bins. Its mean absolute error on 20 nonempty bins was 10.8 percentage points. Always predicting zero gave 5.8 points. These dates were retired.
+- [Separate wet-only experiment](results/specialist.json). A frozen ImageNet ResNet-18 backbone and a trained pixel classifier used 22 dates for training and six for development. Eight later April dates tested both models. The wet-only model flagged four of four affected bins and one of four clean bins. A flag needs only one predicted non-organic pixel. Pooled contaminant IoU was 18.3% at 80 × 80. On April 19 it estimated 5.7% against 32.5% annotated. This experiment had no empty controls.
+
+| April comparison | Mean absolute error (pp) | Nonempty bins scored |
+|---|---:|---:|
+| General scanner | 16.8 | 7/8 |
+| Wet-only | 3.9 | 8/8 |
+| Constant zero | 4.5 | 8/8 |
+
+Error uses non-organic pixels divided by all annotated waste pixels in the center crop, compared with the corresponding prediction. Abstentions cost 100 points. Bootstrap intervals in the JSON resample dates within one household. The small sample cannot establish performance in hostels.
+
+## Open Images and synthetic tests
 
 | Training | Synthetic area MAE (pp) | Coverage | Synthetic mask AP50 | Real dry mask AP50 | Laptop CPU p50 / p95 (ms) | Empty false scores |
 |---|---:|---:|---:|---:|---:|---:|
@@ -27,6 +44,9 @@ For experiments use Python 3.12, Ultralytics 8.4.191, ONNX 1.20.1, ONNX Runtime 
 3. `python -m training.matched` runs six epochs per row, 160 draws per epoch, 320 px, batch eight. Both use the same 70 real sources. The mixed run replaces half of its draws with composites.
 4. `python -m scripts.benchmark` selects by dev error and checks ONNX against native scores. Run `python -m scripts.benchmark --test` once after freezing.
 5. Install onnxruntime-web 1.22.0 with npm under `runs/web`, then run `python -m scripts.package_demo`. Serve `runs/release` over HTTP. Include the ONNX Runtime license and third-party notices in distributions.
+
+6. Run `python -m scripts.tuw_subset` then `python -m scripts.wet_eval` for the 26-photo comparison. The downloader reads selected ZIP ranges and checks each member CRC. Resume by repeating the download command if rate limited.
+7. Run `python -m scripts.wet_split` then `python -m training.wet` for the separate wet experiment. This run used PyTorch 2.11.0, torchvision 0.26.0 and the standard pretrained ResNet-18 weights. Copy `runs/tuw/wet.onnx` to `runs/release/`. The evaluation scripts write the comparison images and JSON there. With Python Playwright and Chrome installed, run `python scripts/check_ui.py local` to verify browser inference and reports.
 
 Open Images photo owners retain [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) terms. Google annotations use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Open Images licenses](https://storage.googleapis.com/openimages/web/factsfigures_v7.html#licenses)
 

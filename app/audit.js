@@ -12,6 +12,13 @@ const locationKey = () => el('block').value+' · Floor '+el('floor').value
 
 function clearResult(){
   revision++
+  el("wetRun").hidden=selected()!==1||sample
+  regions.fill(0)
+  strokes.length=0
+  corrections=[]
+  el('photo').classList.remove('edit')
+  el('tools').hidden=el('wipe').hidden=true
+  el('compare').value=100
   record=null
   el('number').textContent='—'
   el('tips').replaceChildren()
@@ -33,6 +40,8 @@ async function showPhoto(src,isSample){
     ctx.drawImage(image,(image.width-side)/2,(image.height-side)/2,side,side,0,0,640,640)
     original=ctx.getImageData(0,0,640,640)
     el('origin').textContent=sample?'Synthetic sample':'Your photo · center crop'
+    el('wetRun').hidden=selected()!==1||sample
+    if(!sample) el('edit').click()
   }catch{
     el('message').textContent='Unable to open photo. Try a JPEG or PNG.'
   }finally{if(!isSample) URL.revokeObjectURL(src)}
@@ -68,20 +77,22 @@ function decode(raw,proto){
         if(value>0){pixels[pos]=destination(box.category)+1; count++}
       }
     }
-    if(count) items.push({category:box.category,count})
+    if(count) items.push({category:box.category,count,box})
     if(keep.length===60) break
   }
   return {items,pixels}
 }
-async function scan(){
+let wetSession
+async function scan(wet=false){
   if(!original) return
   clearResult()
   const token=revision
-  el('run').disabled=true
+  el('wetRun').disabled=el('run').disabled=true
   el('message').textContent='Running the model on this device…'
   try{
     ort.env.wasm.numThreads=1
-    session ||= await ort.InferenceSession.create('model.onnx',{executionProviders:['wasm']})
+    if(wet) wetSession ||= await ort.InferenceSession.create('wet.onnx',{executionProviders:['wasm']})
+    else session ||= await ort.InferenceSession.create('model.onnx',{executionProviders:['wasm']})
     if(token!==revision) return
     const input=new Float32Array(3*320*320)
     for(let i=0;i<102400;i++){
@@ -91,37 +102,46 @@ async function scan(){
         input[c*102400+i]=Math.round((p[offset+c]+p[offset+c+4]+p[offset+c+2560]+p[offset+c+2564])/4)/255
       }
     }
-    const output=await session.run({images:new ort.Tensor('float32',input,[1,3,320,320])})
+    const output=await (wet?wetSession:session).run({images:new ort.Tensor('float32',input,[1,3,320,320])})
     if(token!==revision) return
+    if(wet){
+      const logits=Object.values(output)[0].data
+      for(let i=0;i<6400;i++){
+        const a=logits[i], b=logits[i+6400], c=logits[i+12800]
+        regions[i]=Math.exp(a-c)+Math.exp(b-c)<=1?2:Number(b>a)
+      }
+      manual()
+      if(record){
+        record.manual=false
+        record.specialist=true
+        el('message').textContent=record.score?'Check orange regions for non-organic waste. Wet-only estimate.':'Wet-only estimate. Check for missed contaminants.'
+      }else el('message').textContent='No waste mask. Skip or paint the visible regions.'
+      return
+    }
     const {items,pixels}=decode(output.output0,output.output1)
     const total=items.reduce((sum,item)=>sum+item.count,0)
     if(!total){el('message').textContent='Unable to score. No accepted masks.';return}
     const wrong=items.filter(item=>destination(item.category)!==selected())
     const score=100*wrong.reduce((sum,item)=>sum+item.count,0)/total
-    pixels.forEach((s,i)=>{
-      if(!s) return
-      ctx.fillStyle=s-1===selected()?'#0db48c66':'#ff601899'
-      ctx.fillRect(i%80*8,Math.floor(i/80)*8,8,8)
-    })
+    pixels.forEach((s,i)=>{regions[i]=s===0?0:s-1===selected()?1:2})
+    paint()
     el('number').textContent=score.toFixed(1)+'%'
     el('message').textContent=wrong.length+' misplaced of '+items.length+' detected items'
-    for(const c of new Set(wrong.map(i=>i.category))){
-      const line=document.createElement('p')
-      line.textContent=label[c]+' → '+stream[destination(c)]+' bin'
-      el('tips').append(line)
-    }
+    corrections=wrong
+    tips()
     record={score,wrong:wrong.map(i=>i.category),bin:selected(),floor:locationKey(),time:Date.now()}
     el('confirm').hidden=false
   }catch(error){
     console.error(error)
     el('message').textContent='Unable to load the model. Refresh and try again.'
-  }finally{el('run').disabled=false}
+  }finally{el('wetRun').disabled=el('run').disabled=false}
 }
 const storageKey='binaudit-v1'
 function saved(){
   try{return JSON.parse(localStorage.getItem(storageKey)||'[]')}catch{return []}
 }
 async function report(){
+  closeProof()
   el('report').hidden=false
   el('scan').hidden=true
   el('floorTab').setAttribute('aria-current',true)
@@ -131,6 +151,13 @@ async function report(){
   const rows=historyMode?demo.rows.filter(r=>r.bin===selected()).map((r,i)=>({...r,time:now-i*day*3})).concat(exampleScans.filter(r=>r.bin===selected())):
     saved().filter(r=>r.floor===locationKey()&&r.bin===selected())
   const week=rows.filter(r=>now-r.time<7*day)
+  el('trend').replaceChildren()
+  for(const row of [...week].sort((a,b)=>b.time-a.time)){
+    const bar=document.createElement('div')
+    bar.textContent=new Date(row.time).toLocaleDateString('en-GB')+' · '+row.score.toFixed(1)+'%'+(row.manual?' · corrected':row.specialist?' · wet-only':'')
+    bar.style.background='linear-gradient(to right,#ffcfac '+row.score+'%,#e7ecdf 0)'
+    el('trend').append(bar)
+  }
   const previous=rows.filter(r=>now-r.time>=7*day&&now-r.time<14*day)
   const mean=group=>group.reduce((sum,r)=>sum+r.score,0)/group.length
   const change=week.length&&previous.length?mean(week)-mean(previous):null
@@ -165,12 +192,14 @@ async function report(){
   line(tip,1135,70)
   line('Experimental estimate · verify during collection',1265,34)
 }
-el('run').onclick=scan
+el('run').onclick=()=>scan()
+el('wetRun').onclick=()=>scan(true)
 el('next').onclick=()=>showPhoto('sample'+(++index%5)+'.jpg',true)
 el('file').onchange=e=>{if(e.target.files[0]) showPhoto(URL.createObjectURL(e.target.files[0]),false)}
 for(const key of ['floor','bin','block']) el(key).onchange=()=>{clearResult();if(!el('report').hidden) report()}
 el('floorTab').onclick=report
 el('scanTab').onclick=()=>{
+  closeProof()
   el('scan').hidden=false
   el('report').hidden=true
   el('floorTab').setAttribute('aria-current',false)
@@ -197,4 +226,134 @@ el('download').onclick=()=>{
   link.click()
 }
 data.then(d=>{el('evidence').textContent=d.evidence})
+
+const regions=new Uint8Array(6400)
+const strokes=[]
+let corrections=[], hindi=false
+const namesHi=['बोतल','पन्नी','रैपर','कागज़','कप','धातु','काँच','फोम','खाना','सैनिटरी वस्तु','बैटरी','सूखा कचरा']
+const streamsHi=['सूखे','गीले','सैनिटरी','विशेष देखभाल वाले']
+function tips(){
+  el('tips').replaceChildren()
+  const source=document.createElement('canvas')
+  source.width=source.height=640
+  source.getContext('2d').putImageData(original,0,0)
+  for(const {category:c,box} of corrections){
+    const line=document.createElement('p')
+    const crop=document.createElement('canvas')
+    crop.width=crop.height=96
+    const size=Math.max(box.right-box.x,box.bottom-box.y)*2
+    crop.getContext('2d').drawImage(source,box.x+box.right-size/2,box.y+box.bottom-size/2,size,size,0,0,96,96)
+    const bin=destination(c)
+    line.append(crop,hindi?namesHi[c]+' को '+streamsHi[bin]+' डिब्बे में डालें।':'Move '+label[c].toLowerCase()+' to '+stream[bin]+'.')
+    el('tips').append(line)
+  }
+}
+el('language').onclick=()=>{
+  hindi=!hindi
+  el('language').textContent=hindi?'English':'हिन्दी'
+  if(original) tips()
+}
+function paint(){
+  ctx.putImageData(original,0,0)
+  el('wipe').hidden=false
+  const limit=Number(el('compare').value)*6.4
+  regions.forEach((value,i)=>{
+    const x=i%80*8
+    if(!value||x>=limit) return
+    ctx.fillStyle=value===1?'#0db48c77':'#ff601899'
+    ctx.fillRect(x,Math.floor(i/80)*8,Math.min(8,limit-x),8)
+  })
+}
+el('compare').oninput=paint
+el('empty').onclick=()=>{
+  clearResult()
+  el('message').textContent='Skipped as empty. No score saved.'
+}
+function manual(){
+  corrections=[]
+  el('tips').replaceChildren()
+  el('check').checked=false
+  const area=regions.filter(Boolean).length
+  const score=area?100*regions.filter(x=>x===2).length/area:null
+  record=area?{manual:true,score,wrong:[],bin:selected(),floor:locationKey(),time:Date.now()}:null
+  el('confirm').hidden=!record
+  el('number').textContent=area?score.toFixed(1)+'%':'—'
+  el('message').textContent='Manual review · Paint correct and misplaced waste. Item suggestions are off.'
+  el('compare').value=100
+  paint()
+}
+el('edit').onclick=()=>{
+  if(!original) return
+  revision++
+  el('tools').hidden=false
+  el('photo').classList.add('edit')
+  manual()
+}
+el('reset').onclick=()=>{strokes.push(regions.slice());regions.fill(0);manual()}
+el('undo').onclick=()=>{if(strokes.length){regions.set(strokes.pop());manual()}}
+function stroke(e){
+  const bounds=el('photo').getBoundingClientRect()
+  const x=Math.floor((e.clientX-bounds.left)*80/bounds.width)
+  const y=Math.floor((e.clientY-bounds.top)*80/bounds.height)
+  for(let j=Math.max(0,y-2);j<=Math.min(79,y+2);j++){
+    for(let i=Math.max(0,x-2);i<=Math.min(79,x+2);i++){
+      if((i-x)**2+(j-y)**2<=5) regions[j*80+i]=[1,2,0][el('brush').selectedIndex]
+    }
+  }
+  manual()
+}
+el('photo').onpointerdown=e=>{
+  if(el('tools').hidden) return
+  strokes.push(regions.slice())
+  if(strokes.length>50) strokes.shift()
+  e.currentTarget.setPointerCapture(e.pointerId)
+  stroke(e)
+}
+el('photo').onpointermove=e=>{
+  if(!el('tools').hidden&&e.buttons&&e.currentTarget.hasPointerCapture(e.pointerId)) stroke(e)
+}
+function closeProof(){
+  el('proof').hidden=true
+  el('settings').hidden=false
+  el('proofTab').setAttribute('aria-current',false)
+}
+el('proofTab').onclick=()=>{
+  el('scan').hidden=el('report').hidden=el('settings').hidden=true
+  el('proof').hidden=false
+  for(const id of ['proofTab','scanTab','floorTab']) el(id).setAttribute('aria-current',id==='proofTab')
+}
+fetch('wet.json').then(r=>r.json()).then(({summary,rows})=>{
+  for(const name of ['mixed','real']){
+    const m=summary[name]
+    const title=document.createElement('h2')
+    title.textContent=name==='mixed'?'General model · mixed training':'Baseline · real photos only'
+    el(name).append(title,m.mae.toFixed(1)+' pp mean absolute error · 95% bootstrap interval '+m.interval.map(n=>n.toFixed(1)).join('–')+' pp. Scored '+m.scored+'/'+m.n+' nonempty bins. False scores on '+m.false_scores+'/'+m.empty+' empty bins. Flagged '+m.flagged+'/'+m.contaminated+' contaminated photos and raised '+m.false_alerts+' false alerts on '+(m.n-m.contaminated)+' clean photos.')
+  }
+  rows.forEach((r,i)=>el('case').add(new Option(r.key,i)))
+  el('case').selectedIndex=rows.findIndex(r=>r.truth>0)
+  el('zero').textContent='A constant 0% estimate on every nonempty photo had '+summary.zero.mae.toFixed(1)+' pp mean error. Low average error can hide missed contaminants.'
+  el('case').onchange=()=>{
+    const r=rows[el('case').selectedIndex]
+    el('referenceTitle').textContent='Human · '+(r.truth===null?'Empty':r.truth.toFixed(1)+'%')
+    el('predictionTitle').textContent='App · '+(r.mixed===null?'No score':r.mixed.toFixed(1)+'%')
+    el('reference').src=r.key+'-reference.jpg'
+    el('prediction').src=r.key+'-mixed.jpg'
+  }
+  el('case').onchange()
+}).catch(()=>{el('mixed').textContent='Measurements unavailable. Refresh to retry.'})
+data.then(d=>{el('sim').textContent=d.evidence})
 showPhoto('sample0.jpg',true)
+fetch('specialist.json').then(r=>r.json()).then(({rows,summary,contaminant_iou})=>{
+  const m=summary.specialist
+  el('wetStats').textContent='Trained on 22 dates and selected on six. On eight later photos, the wet-only model flagged '+m.flagged+'/'+m.contaminated+' contaminated bins and '+m.false_alerts+'/'+(m.n-m.contaminated)+' clean bins. Mean error was '+m.mae.toFixed(1)+' percentage points, versus '+summary.mixed.mae.toFixed(1)+' for the general scanner and '+summary.zero.mae.toFixed(1)+' for always predicting zero. Contaminant mask intersection over union was '+(100*contaminant_iou).toFixed(1)+'%. No empty bins in this test.'
+  rows.forEach((r,i)=>el('april').add(new Option(r.key,i)))
+  el('april').onchange=()=>{
+    const r=rows[el('april').selectedIndex]
+    el('truthView').src=r.key+'-reference.jpg'
+    el('wetView').src=r.key+'-specialist.jpg'
+    el('truthLabel').textContent='Human · '+r.truth.toFixed(2)+'%'
+    el('wetLabel').textContent='Wet-only · '+(r.specialist==null?'No score':r.specialist.toFixed(2)+'%')
+  }
+  el('april').selectedIndex=rows.length-1
+  el('april').onchange()
+}).catch(()=>{el('wetStats').textContent='April measurements unavailable. Refresh to retry.'})

@@ -6,7 +6,7 @@ A hostel warden can put up four bin labels in an afternoon. Finding out which mi
 
 ## What it does
 
-Choose the block, floor and intended stream. Scan a sample or upload a photo. The browser outlines the detected waste with coloured masks and suggests where each misplaced item belongs. Review the masks before saving. A floor report turns the last seven days of saved scans into one printable reminder.
+Choose the block, floor and intended stream. Scan a sample or upload a photo. The browser outlines the detected waste with coloured masks and suggests where each misplaced item belongs. Uploaded photos open in manual review. Paint missed areas or erase incorrect predictions before saving. Wet bins have a second, experimental model. A floor report turns the last seven days of saved scans into one printable reminder.
 
 ## How I built it
 
@@ -14,7 +14,9 @@ I trained two YOLO11n segmentation models on the same CPU budget, exported the s
 
 ## Challenges and results
 
-The public data covered few sanitary and special-care objects, so I generated pad and battery shapes. Across 120 synthetic scenes with held-out source assets, adding composites reduced mean absolute contamination error from 41.5 to 2.4 percentage points. On real Open Images photos, dry-item mask AP50 moved from 0.513 to 0.522. That small comparison covers just 11 annotated dry instances. The mixed model incorrectly scored all 24 empty controls. Operators must skip empty bins and reject unreliable masks. Real hostel performance remains unknown.
+The general scanner missed all 12 contaminated photos in a real wet-bin check. I built a separate wet-only model using 22 training dates and six development dates from [TU Wien](https://doi.org/10.48436/27k90-dvw73). On eight new dates it flagged all four affected bins and one clean bin. Mean error was 3.9 percentage points versus 16.8 for the general scanner and 4.5 for always predicting zero. Its contaminant masks had just 18.3% intersection over union. The benchmark page shows the April 19 miss beside the human mask. One household and a fixed camera limit what this tells us about hostels.
+
+The public data covered few sanitary and special-care objects, so I generated pad and battery shapes. Across 120 synthetic scenes with held-out source assets, adding composites reduced mean absolute contamination error from 41.5 to 2.4 percentage points. On real Open Images photos, dry-item mask AP50 moved from 0.513 to 0.522. That small comparison covers just 11 annotated dry instances. The mixed model incorrectly scored all 24 synthetic empty controls. Operators must skip empty bins and reject unreliable masks. Real hostel performance remains unknown.
 
 ## Waste problem and measurement
 
