@@ -1,3 +1,4 @@
+const percent = n => n>0 && n<0.1 ? '<0.1%' : n.toFixed(1)+'%'
 const el = id => document.getElementById(id)
 const ctx = el('photo').getContext('2d', {willReadFrequently:true})
 const stream = ['Dry','Wet','Sanitary','Special care']
@@ -125,7 +126,7 @@ async function scan(wet=false){
     const score=100*wrong.reduce((sum,item)=>sum+item.count,0)/total
     pixels.forEach((s,i)=>{regions[i]=s===0?0:s-1===selected()?1:2})
     paint()
-    el('number').textContent=score.toFixed(1)+'%'
+    el('number').textContent=percent(score)
     el('message').textContent=wrong.length+' misplaced of '+items.length+' detected items'
     corrections=wrong
     tips()
@@ -154,7 +155,7 @@ async function report(){
   el('trend').replaceChildren()
   for(const row of [...week].sort((a,b)=>b.time-a.time)){
     const bar=document.createElement('div')
-    bar.textContent=new Date(row.time).toLocaleDateString('en-GB')+' · '+row.score.toFixed(1)+'%'+(row.manual?' · corrected':row.specialist?' · wet-only':'')
+    bar.textContent=new Date(row.time).toLocaleDateString('en-GB')+' · '+percent(row.score)+(row.manual?' · corrected':row.specialist?' · wet-only':'')
     bar.style.background='linear-gradient(to right,#ffcfac '+row.score+'%,#e7ecdf 0)'
     el('trend').append(bar)
   }
@@ -167,7 +168,7 @@ async function report(){
   const tip=counts[top]?label[top]+' → '+stream[destination(top)]+' bin':'Review the next collection'
   const mode=historyMode?'Synthetic sample history':'Saved scans on this device'
   const title=historyMode?'Example floor · '+stream[selected()]:'Block '+locationKey()+' · '+stream[selected()]
-  const value=week.length?mean(week).toFixed(1)+'%':'No scans'
+  const value=week.length?percent(mean(week)):'No scans'
   el('summary').textContent=mode+' · '+week.length+' saved this week'
   el('samples').setAttribute('aria-current',historyMode)
   el('personal').setAttribute('aria-current',!historyMode)
@@ -277,7 +278,7 @@ function manual(){
   const score=area?100*regions.filter(x=>x===2).length/area:null
   record=area?{manual:true,score,wrong:[],bin:selected(),floor:locationKey(),time:Date.now()}:null
   el('confirm').hidden=!record
-  el('number').textContent=area?score.toFixed(1)+'%':'—'
+  el('number').textContent=area?percent(score):'—'
   el('message').textContent='Manual review · Paint correct and misplaced waste. Item suggestions are off.'
   el('compare').value=100
   paint()
@@ -334,8 +335,8 @@ fetch('wet.json').then(r=>r.json()).then(({summary,rows})=>{
   el('zero').textContent='A constant 0% estimate on every nonempty photo had '+summary.zero.mae.toFixed(1)+' pp mean error. Low average error can hide missed contaminants.'
   el('case').onchange=()=>{
     const r=rows[el('case').selectedIndex]
-    el('referenceTitle').textContent='Human · '+(r.truth===null?'Empty':r.truth.toFixed(1)+'%')
-    el('predictionTitle').textContent='App · '+(r.mixed===null?'No score':r.mixed.toFixed(1)+'%')
+    el('referenceTitle').textContent='Human · '+(r.truth===null?'Empty':percent(r.truth))
+    el('predictionTitle').textContent='App · '+(r.mixed===null?'No score':percent(r.mixed))
     el('reference').src=r.key+'-reference.jpg'
     el('prediction').src=r.key+'-mixed.jpg'
   }

@@ -1,0 +1,62 @@
+{
+  "url": "https://neur0n1-binaudit-hosting.static.hf.space/",
+  "rows": [
+    {
+      "key": "organic-2024-04-27",
+      "reference": 0.0,
+      "python": 0.0,
+      "crop": 0,
+      "original": 0
+    },
+    {
+      "key": "organic-2024-04-26",
+      "reference": 0.0,
+      "python": 0.0,
+      "crop": 0,
+      "original": 0
+    },
+    {
+      "key": "organic-2024-04-25",
+      "reference": 0.0,
+      "python": 0.0,
+      "crop": 0,
+      "original": 0
+    },
+    {
+      "key": "organic-2024-04-24",
+      "reference": 0.0,
+      "python": 1.1815675462780622,
+      "crop": 1.1815675462780622,
+      "original": 0.5952380952380952
+    },
+    {
+      "key": "non-organic-2024-04-23",
+      "reference": 1.1601987133064346,
+      "python": 0.04310344827586207,
+      "crop": 0.04310344827586207,
+      "original": 0.04317789291882556
+    },
+    {
+      "key": "non-organic-2024-04-22",
+      "reference": 0.9190421664424422,
+      "python": 0.16863406408094436,
+      "crop": 0.16863406408094436,
+      "original": 0.08460236886632826
+    },
+    {
+      "key": "non-organic-2024-04-21",
+      "reference": 1.5596400927424257,
+      "python": 0.3382663847780127,
+      "crop": 0.3382663847780127,
+      "original": 0.2553191489361702
+    },
+    {
+      "key": "non-organic-2024-04-19",
+      "reference": 32.505077330490934,
+      "python": 5.69620253164557,
+      "crop": 5.69620253164557,
+      "original": 4.866743916570104
+    }
+  ],
+  "full_upload_mae": 3.936169133866113
+}

@@ -78,7 +78,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #ed8e48}
 <article><h2>Wet-only experiment</h2><p id="wetStats"></p>
 <label>April holdout<select id="april"></select></label>
 <div class="grid"><figure><h2 id="truthLabel"></h2><img id="truthView" alt="Human reference crop"></figure><figure><h2 id="wetLabel"></h2><img id="wetView" alt="Wet-only prediction"></figure></div>
-<p>Orange marks non-organic waste. Green marks organic waste. A flag means any predicted orange area, even one pixel. The model can flag a bin and still highlight the wrong object.</p>
+<p>Orange marks non-organic waste. Green marks organic waste. A flag means any predicted orange area, even one pixel. These comparisons use fixed crops. Uploading the eight original photos in Chrome gave 3.94 percentage points of mean error after browser resizing. The model can flag a bin and still highlight the wrong object.</p>
 <a href="specialist.json">Download April results</a></article>
 <h2>Original scanner · separate 26-photo test</h2><div class="grid"><article id="mixed"></article><article id="real"></article></div>
 <p id="zero"></p><label>Compare a held-out photo<select id="case"></select></label>

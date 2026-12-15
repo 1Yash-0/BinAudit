@@ -1,5 +1,10 @@
 # BinAudit state
 
+15 Dec 2026 · [Iteration 006](iterations/006.md) · [Live Space](https://neur0n1-binaudit-hosting.static.hf.space/) 671e828
+
+- All eight wet-only fixed crops matched Python in signed-out Chrome. Original uploads averaged 3.94 pp error. Small positives now show <0.1%. No retraining or fresh test cohort. Kaggle GPU 0.0 / 10 h.
+- Verified runs/BinAudit-demo.zip includes models, app, video and draft. GitHub publication, video hosting and submission remain pending with Yash. Multi-site validation still needed.
+
 15 Dec 2026 · Iteration 005 · [Live app](https://neur0n1-binaudit-hosting.static.hf.space/) · Space e93c282
 
 - Signed-out Chrome passed both ONNX models, manual mask review, separate local reports and download. General cold scan 8.52 s and ten warm scans p95 142 ms. Eight tests pass. See [iteration 005](iterations/005.md) and results/browser.json.
