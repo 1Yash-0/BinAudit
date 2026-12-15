@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BinAudit · CPU overlay replay</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #162b25; background: #f0f5ee; }
+    body { margin: 0; }
+    main { width: min(680px, calc(100% - 32px)); margin: 40px auto; }
+    h1 { margin: 0; }
+    p { line-height: 1.5; }
+    figure { margin: 24px 0 0; padding: 14px; background: white; border: 1px solid #d2dfd3; border-radius: 14px; }
+    img, video { display: block; width: 100%; height: auto; border-radius: 8px; }
+    figcaption { margin-top: 12px; }
+    button { margin-top: 16px; padding: 11px 15px; border: 0; border-radius: 8px; background: #11624b; color: white; font: inherit; font-weight: 600; cursor: pointer; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #a86a14; outline-offset: 3px; }
+    details { margin-top: 20px; padding: 14px; border: 1px solid #d2dfd3; border-radius: 10px; }
+    summary { cursor: pointer; font-weight: 600; }
+    video { margin-top: 12px; }
+    footer { color: #36564b; font-size: .9rem; }
+    a { color: #07553f; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>BinAudit</h1>
+    <p>Compare the sample photo with its saved segmentation mask. This replay uses one local CPU run of a pretrained YOLO11n-seg model.</p>
+    <figure>
+      <img id="photo" src="sample.png" width="640" height="437" alt="Sample photo of a plastic bottle">
+      <figcaption id="status" role="status">Original sample photo</figcaption>
+      <button id="toggle" type="button" aria-pressed="false">Show CPU overlay</button>
+    </figure>
+    <details>
+      <summary>Watch the local inference run</summary>
+      <video controls preload="none" src="local-scan.mp4" aria-label="Screen recording of the local Gradio inference run"></video>
+    </details>
+    <footer>
+      <p>Photo by <a href="https://commons.wikimedia.org/wiki/File:Botella_pl%C3%A1stica_con_agua.jpg">Rjcastillo</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized with a tinted mask in the overlay.</p>
+    </footer>
+  </main>
+  <script>
+    const button = document.querySelector("#toggle");
+    const photo = document.querySelector("#photo");
+    const status = document.querySelector("#status");
+    button.addEventListener("click", () => {
+      const showing = button.getAttribute("aria-pressed") === "true";
+      button.setAttribute("aria-pressed", String(!showing));
+      button.textContent = showing ? "Show CPU overlay" : "Show original photo";
+      photo.src = showing ? "sample.png" : "overlay.png";
+      photo.alt = showing ? "Sample photo of a plastic bottle" : "Plastic bottle covered by a green segmentation mask";
+      status.textContent = showing ? "Original sample photo" : "Saved ONNX Runtime CPU result · 1 instance mask";
+    });
+  </script>
+</body>
+</html>

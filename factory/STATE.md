@@ -1,8 +1,9 @@
 # BinAudit state
 
-Last updated 2026-12-14 IST · Tuesday hosting milestone, iteration 002.
+Last updated 2026-12-15 IST · Tuesday hosting milestone, iteration 002.
 
-- The hosting probe bundle is ready under `runs/hosting/space/`, with a ZIP beside it. A signed-out local HTTP request returned a 640 × 437 PNG with one mask in 94 ms of reported CPU inference time. The rendered mask changes source pixels outside the status badge. This is a pretrained bottle fixture, with no waste-model performance claim. Public verification is pending Space creation.
+- Hosting gate passed via the [public Static Space](https://neur0n1-binaudit-hosting.static.hf.space/). A fresh signed-out browser at 360 px toggled between the photo and its saved CPU overlay and played the 7.1 s local scan recording. Public inference is unavailable. A local signed-out Gradio request returned a 640 × 437 PNG with one pretrained mask in 94 ms of reported CPU inference time. The recorded browser run measured 114 ms. These are local hosting-probe timings.
+- Gradio ZeroGPU failed after build with `No @spaces.GPU function detected during startup`. Render Free Docker was blocked by missing Render access and a connected deployment source. The existing public Space was switched to Static. Its [repository](https://huggingface.co/spaces/Neur0n1/binaudit-hosting) includes the CPU model and local run instructions.
 - Factory goal, roadmap, data workflow and repo license notes are in place. Pytest discovers only `tests/` and caches under ignored `runs/`. Five tests pass on Windows Python 3.12. The archive inspector also passed a valid-pair smoke check and rejected mismatched dimensions.
 - DWSD v1 is pinned in `training/dwsd_source.json`. The official ZIP directory lists **784 image/mask pairs** (640 Train, 144 Test). The available archive prefix passed CRC, decode and pair-dimension checks for **144 pairs**. The full archive checksum and full asset manifest are pending. Mendeley’s direct route returned 403, and signed and resumed transfers timed out. A resumable copy remains in `data/raw/DSWD.zip`.
 - DWSD samples contain semantic grayscale masks. A class-ID key is still unverified. If DWSD cannot enter the data pipeline at the Tuesday gate, use the same verified Open Images instance subset for both training rows and retain DWSD for a separate semantic diagnostic.
@@ -11,4 +12,4 @@ Last updated 2026-12-14 IST · Tuesday hosting milestone, iteration 002.
 
 ## Next session
 
-Yash has been asked to create the public Gradio ZeroGPU Space. Once it exists, upload the bundle with the signed-in on-device CLI and run `scripts/verify_hosting_probe.py` against the public app without cookies or tokens. Apply the published fallback ladder if free ZeroGPU hosting is unavailable. The separate Tuesday data milestone is queued after the hosting gate.
+Start the separate Tuesday data generator and GPU smoke milestone. Resume DWSD or apply the licensed Open Images fallback at the data gate. If live public CPU inference is pursued later, Render access and a compatible deployment source are needed.
