@@ -2,9 +2,17 @@
 
 Scan a hostel bin, review misplaced items and download a weekly floor report. [Open the browser demo](https://huggingface.co/spaces/Neur0n1/binaudit-hosting).
 
-Select **Scan photo** on the synthetic example. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
+Select **Run wet model** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
 
-## Real wet-bin checks
+## Additional real-world checks
+
+**Mixed bins.** [Nineteen further dates](results/challenge.json) from the same TU Wien household exposed a larger error. The wet model flagged 18 of 19 contaminated bins but mean error reached 27.3 percentage points (date bootstrap interval 17.0–37.9). Pooled contaminant IoU was 9.0%. All photos contained contamination. This cohort cannot estimate false alarms. Averaging four flipped views raised error to 28.4 points and was excluded from the app. The eight April dates below and these 19 have different class mixes. Neither study validates a hostel deployment.
+
+**Single items.** Upload a tightly framed item and select **Identify one item**. The MobileNetV3 classifier learned a binary food versus dry distinction on 70 Open Images photos with 15 for development. No RealWaste photos were used for training. [ONNX CPU results](results/material.json) on the first three complete classes in the interrupted [UCI RealWaste archive](https://archive.ics.uci.edu/dataset/908/realwaste) were 1,166/1,292 correct (90.25%). Correct counts were 386/461 cardboard, 377/411 food and 403/420 glass. The native model got one additional glass photo right. The previous wet-mask majority rule called everything organic. I saw that failure before building the new classifier, so this is an exploratory comparison. The result covers three material categories at one Australian site and does not measure area. Browser uploads use a different resize path.
+
+[Single et al., RealWaste](https://www.mdpi.com/2078-2489/14/12/633) collected these images at Whyte’s Gully, Wollongong. UCI lists CC BY 4.0 but the ZIP README says CC BY-NC-SA 4.0. No RealWaste photos or weights trained on them are redistributed. For local reproduction place the UCI ZIP at `runs/realwaste.zip`. Each included JPEG passes its ZIP CRC. Run `python -m scripts.external`, `python -m training.material`, then `python -m scripts.check_material` with CUDA and scikit-learn. Use `python -m scripts.challenge` and `python -m scripts.extra_dates` after the wet-only experiment below to reproduce the additional date check. Keep these test dates out of future model selection.
+
+## Original wet-bin checks
 
 For your own photo, choose Wet and upload a tightly framed bin. Paint the correct and misplaced areas, or select **Try wet-only model** to propose a mask. Choose **Correct by hand** to edit it. Empty bins should be skipped. Manual edits clear automatic item suggestions. Floor reports mark manual and wet-only entries. Only scan summaries stay in local storage.
 

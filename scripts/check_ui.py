@@ -22,8 +22,28 @@ with sync_playwright() as api:
                 / (route.request.url.split("/")[-1] or "index.html")
             ),
         )
+    page.on(
+        "response",
+        lambda r: (
+            print(r.status, r.url.split("?")[0], flush=True)
+            if r.status >= 400
+            else None
+        ),
+    )
     page.goto(url, timeout=120000)
-    page.wait_for_function("original !== undefined")
+    print(page.title(), errors, flush=True)
+    page.wait_for_function("original !== undefined", timeout=120000)
+    page.screenshot(path="runs/landing.png")
+    for width in (360, 768, 1280):
+        page.set_viewport_size({"width": width, "height": 980})
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        page.screenshot(path=f"runs/inspect-{width}.png", full_page=True)
+    page.click("#run")
+    page.wait_for_function("record && record.specialist", timeout=120000)
+    assert page.inner_text("#number") == "5.7%"
+    assert page.is_hidden("#confirm")
+    page.click("#next")
+    page.wait_for_function("!field")
     page.screenshot(path="runs/before.png")
 
     def scan():
@@ -58,6 +78,12 @@ with sync_playwright() as api:
     page.set_input_files("#file", "runs/release/sample1.jpg")
     page.wait_for_function("!sample")
     assert page.is_visible("#tools")
+    page.click("#material")
+    page.wait_for_function(
+        "document.querySelector('#reading').innerText.includes('Likely')",
+        timeout=120000,
+    )
+    assert page.is_hidden("#confirm")
     page.click("#photo")
     assert page.inner_text("#number") == "0.0%"
     page.select_option("#brush", index=1)
@@ -94,6 +120,8 @@ with sync_playwright() as api:
     page.wait_for_function(
         "document.querySelector('#wetView').naturalWidth>0", timeout=60000
     )
+    page.wait_for_function("document.querySelector('#materials').rows.length===4")
+    assert "27.3" in page.inner_text("#challenge")
     page.locator("#proof article").first.screenshot(path="runs/april.png")
     page.wait_for_function(
         "document.querySelector('#prediction').naturalWidth>0", timeout=60000

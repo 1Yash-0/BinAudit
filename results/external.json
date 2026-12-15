@@ -1,0 +1,48 @@
+{
+  "original": {
+    "Cardboard": {
+      "abstain": 0,
+      "organic": 461,
+      "nonorganic": 0,
+      "correct": 0,
+      "n": 461
+    },
+    "Food Organics": {
+      "abstain": 0,
+      "organic": 411,
+      "nonorganic": 0,
+      "correct": 411,
+      "n": 411
+    },
+    "Glass": {
+      "abstain": 0,
+      "organic": 420,
+      "nonorganic": 0,
+      "correct": 0,
+      "n": 420
+    }
+  },
+  "flip_average": {
+    "Cardboard": {
+      "abstain": 0,
+      "organic": 461,
+      "nonorganic": 0,
+      "correct": 0,
+      "n": 461
+    },
+    "Food Organics": {
+      "abstain": 0,
+      "organic": 411,
+      "nonorganic": 0,
+      "correct": 411,
+      "n": 411
+    },
+    "Glass": {
+      "abstain": 0,
+      "organic": 420,
+      "nonorganic": 0,
+      "correct": 0,
+      "n": 420
+    }
+  }
+}

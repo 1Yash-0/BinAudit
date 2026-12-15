@@ -1,0 +1,39 @@
+{
+  "train": 70,
+  "dev": 15,
+  "C": 0.01,
+  "dev_accuracy": 0.9333333333333333,
+  "train_export_seconds": 14.227402499993332,
+  "external": {
+    "Cardboard": {
+      "correct": 386,
+      "n": 461
+    },
+    "Food Organics": {
+      "correct": 377,
+      "n": 411
+    },
+    "Glass": {
+      "correct": 403,
+      "n": 420
+    }
+  },
+  "accuracy": 0.9024767801857585,
+  "seconds": 31.084604699979536,
+  "native_external": {
+    "Cardboard": {
+      "correct": 386,
+      "n": 461
+    },
+    "Food Organics": {
+      "correct": 377,
+      "n": 411
+    },
+    "Glass": {
+      "correct": 404,
+      "n": 420
+    }
+  },
+  "backend": "ONNX Runtime CPU, OpenCV area resize to 320 then 224",
+  "sha256": "eaf72be532f65cb502150db3b59ace1d27eda931381641bb6d2a19530ce1c0f4"
+}

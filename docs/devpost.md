@@ -16,6 +16,8 @@ I trained two YOLO11n segmentation models on the same CPU budget, exported the s
 
 The general scanner missed all 12 contaminated photos in a real wet-bin check. I built a separate wet-only model using 22 training dates and six development dates from [TU Wien](https://doi.org/10.48436/27k90-dvw73). On eight new dates it flagged all four affected bins and one clean bin. Mean error was 3.9 percentage points versus 16.8 for the general scanner and 4.5 for always predicting zero. Its contaminant masks had just 18.3% intersection over union. The benchmark page shows the April 19 miss beside the human mask. One household and a fixed camera limit what this tells us about hostels.
 
+On 19 additional contaminated dates the wet model flagged 18 bins but its mean error rose to 27.3 percentage points. That finding is why uploaded photos open in manual review. A separate single-item classifier trained on Open Images distinguished food from dry material on 1,166 of 1,292 Australian RealWaste photos. This exploratory check covered food, glass and cardboard only.
+
 The public data covered few sanitary and special-care objects, so I generated pad and battery shapes. Across 120 synthetic scenes with held-out source assets, adding composites reduced mean absolute contamination error from 41.5 to 2.4 percentage points. On real Open Images photos, dry-item mask AP50 moved from 0.513 to 0.522. That small comparison covers just 11 annotated dry instances. The mixed model incorrectly scored all 24 synthetic empty controls. Operators must skip empty bins and reject unreliable masks. Real hostel performance remains unknown.
 
 ## Waste problem and measurement

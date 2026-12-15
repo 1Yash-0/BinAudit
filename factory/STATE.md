@@ -1,5 +1,10 @@
 # BinAudit state
 
+15 Dec 2026 · [Iteration 007](iterations/007.md) · [Live Space](https://neur0n1-binaudit-hosting.static.hf.space/) ceb40dd
+
+- Real-photo inspection UI and separate single-item model shipped. Signed-out Chrome passed, ten tests passed. See results/browser-007.json. Refreshed local video and ZIP. No Kaggle GPU time.
+- Australian food vs dry ONNX accuracy 1166/1292 on three complete classes. Mixed-bin area remains unreliable. All 19 new household dates were contaminated. Mean error 27.27 pp, pooled IoU 8.98%. No area evidence across sites. Keep operator review. GitHub, video posting and submission pending.
+
 15 Dec 2026 · [Iteration 006](iterations/006.md) · [Live Space](https://neur0n1-binaudit-hosting.static.hf.space/) 671e828
 
 - All eight wet-only fixed crops matched Python in signed-out Chrome. Original uploads averaged 3.94 pp error. Small positives now show <0.1%. No retraining or fresh test cohort. Kaggle GPU 0.0 / 10 h.

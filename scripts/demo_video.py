@@ -16,9 +16,9 @@ wet = json.loads(Path("results/specialist.json").read_text())
 m = wet["summary"]["specialist"]
 slides = [
     (
-        "Separate the battery",
-        "after",
-        "A battery belongs in special care. In this synthetic dry bin, BinAudit flagged two misplaced objects. Look for the orange masks.",
+        "Check the packaging",
+        "landing",
+        "Look at the packaging beside these eggshells. A warden can flag it for removal, then check what the model missed.",
     ),
     (
         "A weekly question",
@@ -78,7 +78,7 @@ slides = [
     (
         "The largest miss",
         "april",
-        f"On eight later photos, average error was {m['mae']:.1f} percentage points. Here the model estimated six percent. The annotation shows thirty three. Always check the mask.",
+        f"Error averaged {m['mae']:.1f} points on eight dates and 27.3 on nineteen more contaminated dates. Here the mask misses most of the packaging.",
     ),
     (
         "A four week pilot",
@@ -151,7 +151,7 @@ for i, (title, source, caption) in enumerate(slides):
             font=font(35),
             fill="#a4e9c3",
         )
-    elif source == "april":
+    elif source in ("april","landing"):
         draw.text(
             (90, 965),
             "Wolling & Pal · CC BY 4.0 · cropped overlays · doi.org/10.48436/27k90-dvw73",

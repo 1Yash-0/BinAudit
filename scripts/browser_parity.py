@@ -24,6 +24,9 @@ with sync_playwright() as api:
         )
     page.goto(url, timeout=120000)
     page.wait_for_function("original !== undefined")
+    page.screenshot(path="runs/landing.png")
+    page.click("#next")
+    page.wait_for_function("!field")
     page.select_option("#bin", index=1)
     for row in rows:
         key = row["key"]

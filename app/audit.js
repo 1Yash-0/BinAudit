@@ -6,7 +6,7 @@ const label = ['Bottle','Film','Wrapper','Paper','Cup','Metal','Glass','Foam','F
 const destination = c => ({8:1,9:2,10:3})[c] || 0
 const colors = ['#147dd9','#168459','#b52c6e','#ae420f']
 const data = fetch('demo.json').then(r=>r.json())
-let session, original, record, index=0, sample=true, historyMode=true, revision=0
+let session, original, record, index=-1, field=true, sample=true, historyMode=true, revision=0
 const exampleScans=[]
 const selected = () => el('bin').selectedIndex
 const locationKey = () => el('block').value+' · Floor '+el('floor').value
@@ -20,12 +20,13 @@ function clearResult(){
   el('photo').classList.remove('edit')
   el('tools').hidden=el('wipe').hidden=true
   el('compare').value=100
+  el('reading').textContent=''
   record=null
   el('number').textContent='—'
   el('tips').replaceChildren()
   el('confirm').hidden=true
   el('check').checked=false
-  el('message').textContent='Scan to highlight misplaced items in orange.'
+  el('message').textContent=field?'':'Scan to highlight misplaced items in orange.'
   if(original) ctx.putImageData(original,0,0)
 }
 async function showPhoto(src,isSample){
@@ -33,15 +34,23 @@ async function showPhoto(src,isSample){
   const token=revision
   try{
     const image=new Image()
+    if(isSample) image.crossOrigin='anonymous'
     image.src=src
     await image.decode()
     if(token!==revision) return
+    field=src==='field.png'
     sample=isSample
+    el('originCaption').hidden=el('guide').hidden=!field
+    el('material').hidden=sample
+    el('run').textContent=field?'Run wet model':'Scan photo'
+    el('bin').disabled=field
+    if(field) el('bin').selectedIndex=1
     const side=Math.min(image.width,image.height)
     ctx.drawImage(image,(image.width-side)/2,(image.height-side)/2,side,side,0,0,640,640)
     original=ctx.getImageData(0,0,640,640)
-    el('origin').textContent=sample?'Synthetic sample':'Your photo · center crop'
+    el('origin').textContent=field?'TU Wien · 19 April 2024':sample?'Synthetic sample':'Your photo · center crop'
     el('wetRun').hidden=selected()!==1||sample
+    el('message').textContent=field?'':'Scan to highlight misplaced items in orange.'
     if(!sample) el('edit').click()
   }catch{
     el('message').textContent='Unable to open photo. Try a JPEG or PNG.'
@@ -143,6 +152,7 @@ function saved(){
 }
 async function report(){
   closeProof()
+  el('bin').disabled=false
   el('report').hidden=false
   el('scan').hidden=true
   el('floorTab').setAttribute('aria-current',true)
@@ -156,7 +166,7 @@ async function report(){
   for(const row of [...week].sort((a,b)=>b.time-a.time)){
     const bar=document.createElement('div')
     bar.textContent=new Date(row.time).toLocaleDateString('en-GB')+' · '+percent(row.score)+(row.manual?' · corrected':row.specialist?' · wet-only':'')
-    bar.style.background='linear-gradient(to right,#ffcfac '+row.score+'%,#e7ecdf 0)'
+    bar.style.borderBottom='1px solid #d6d9d9'
     el('trend').append(bar)
   }
   const previous=rows.filter(r=>now-r.time>=7*day&&now-r.time<14*day)
@@ -193,14 +203,19 @@ async function report(){
   line(tip,1135,70)
   line('Experimental estimate · verify during collection',1265,34)
 }
-el('run').onclick=()=>scan()
+el('run').onclick=()=>scan(field)
 el('wetRun').onclick=()=>scan(true)
-el('next').onclick=()=>showPhoto('sample'+(++index%5)+'.jpg',true)
+el('next').onclick=()=>{
+  if(field) el('bin').selectedIndex=0
+  showPhoto('sample'+(++index%5)+'.jpg',true)
+}
+el('realSample').onclick=()=>showPhoto('field.png',true)
 el('file').onchange=e=>{if(e.target.files[0]) showPhoto(URL.createObjectURL(e.target.files[0]),false)}
 for(const key of ['floor','bin','block']) el(key).onchange=()=>{clearResult();if(!el('report').hidden) report()}
 el('floorTab').onclick=report
 el('scanTab').onclick=()=>{
   closeProof()
+  if(field){el('bin').selectedIndex=1;el('bin').disabled=true}
   el('scan').hidden=false
   el('report').hidden=true
   el('floorTab').setAttribute('aria-current',false)
@@ -252,6 +267,9 @@ function tips(){
 el('language').onclick=()=>{
   hindi=!hindi
   el('language').textContent=hindi?'English':'हिन्दी'
+  if(field){
+    el('guide').querySelector('b').textContent=hindi?'गीले कचरे से पैकेजिंग निकालें।':'Remove the packaging from the wet bin.'
+  }
   if(original) tips()
 }
 function paint(){
@@ -277,7 +295,7 @@ function manual(){
   const area=regions.filter(Boolean).length
   const score=area?100*regions.filter(x=>x===2).length/area:null
   record=area?{manual:true,score,wrong:[],bin:selected(),floor:locationKey(),time:Date.now()}:null
-  el('confirm').hidden=!record
+  el('confirm').hidden=field||!record
   el('number').textContent=area?percent(score):'—'
   el('message').textContent='Manual review · Paint correct and misplaced waste. Item suggestions are off.'
   el('compare').value=100
@@ -343,7 +361,7 @@ fetch('wet.json').then(r=>r.json()).then(({summary,rows})=>{
   el('case').onchange()
 }).catch(()=>{el('mixed').textContent='Measurements unavailable. Refresh to retry.'})
 data.then(d=>{el('sim').textContent=d.evidence})
-showPhoto('sample0.jpg',true)
+showPhoto('field.png',true)
 fetch('specialist.json').then(r=>r.json()).then(({rows,summary,contaminant_iou})=>{
   const m=summary.specialist
   el('wetStats').textContent='Trained on 22 dates and selected on six. On eight later photos, the wet-only model flagged '+m.flagged+'/'+m.contaminated+' contaminated bins and '+m.false_alerts+'/'+(m.n-m.contaminated)+' clean bins. Mean error was '+m.mae.toFixed(1)+' percentage points, versus '+summary.mixed.mae.toFixed(1)+' for the general scanner and '+summary.zero.mae.toFixed(1)+' for always predicting zero. Contaminant mask intersection over union was '+(100*contaminant_iou).toFixed(1)+'%. No empty bins in this test.'
@@ -358,3 +376,46 @@ fetch('specialist.json').then(r=>r.json()).then(({rows,summary,contaminant_iou})
   el('april').selectedIndex=rows.length-1
   el('april').onchange()
 }).catch(()=>{el('wetStats').textContent='April measurements unavailable. Refresh to retry.'})
+let materialSession
+el('material').onclick=async()=>{
+  if(!original||sample) return
+  const token=revision
+  el('material').disabled=true
+  el('reading').textContent='Checking the main item…'
+  try{
+    ort.env.wasm.numThreads=1
+    materialSession ||= await ort.InferenceSession.create('material.onnx',{executionProviders:['wasm']})
+    if(token!==revision) return
+    const source=document.createElement('canvas')
+    source.width=source.height=640
+    source.getContext('2d').putImageData(original,0,0)
+    const patch=document.createElement('canvas')
+    patch.width=patch.height=224
+    const g=patch.getContext('2d')
+    g.imageSmoothingQuality='high'
+    g.drawImage(source,0,0,224,224)
+    const rgb=g.getImageData(0,0,224,224).data
+    const x=new Float32Array(3*224*224)
+    for(let i=0;i<50176;i++){
+      for(let c=0;c<3;c++) x[c*50176+i]=rgb[4*i+c]/255
+    }
+    const outputs=await materialSession.run({images:new ort.Tensor('float32',x,[1,3,224,224])})
+    if(token!==revision) return
+    const food=Object.values(outputs)[0].data[0]>=0
+    el('reading').textContent=(food?'Likely food · Wet':'Likely dry material · Dry')+'. Only for single items. Tested on food, glass and cardboard. No area score.'
+  }catch{
+    if(token===revision) el('reading').textContent='Could not load item classifier. Try again.'
+  }finally{el('material').disabled=false}
+}
+fetch('material.json').then(r=>r.json()).then(d=>{
+  const entries=Object.entries(d.external)
+  const totals=entries.reduce((a,[,r])=>({n:a.n+r.n,correct:a.correct+r.correct}),{n:0,correct:0})
+  for(const [name,r] of [...entries,['Overall',totals]]){
+    const row=el('materials').insertRow()
+    for(const value of [name,r.correct,r.n,percent(100*r.correct/r.n)]) row.insertCell().textContent=value
+  }
+}).catch(()=>{el('materials').insertRow().insertCell().textContent='Data unavailable'})
+fetch('challenge.json').then(r=>r.json()).then(d=>{
+  const m=d.summary.original
+  el('challenge').textContent='All '+m.n+' new photos contained contaminants. The model flagged '+m.flagged+' but missed much of the area. Average error was '+m.mae.toFixed(1)+' percentage points. Contaminant mask overlap was '+percent(m.iou*100)+'. This set has no clean or empty controls.'
+}).catch(()=>{el('challenge').textContent='Measurements unavailable.'})
