@@ -1,19 +1,13 @@
 # BinAudit state
 
-Last updated 2026-12-15 IST · CPU smoke test, iteration 003.
+15 Dec 2026 · Release candidate · Iteration 004
 
-- **Smoke test only.** DWSD has CC BY 4.0 terms but the 114,095,343-byte prefix ends before the first Train mask at offset 251,042,320. The numeric key remains unverified. Zero usable training pairs.
-- Open Images V7 validation subset, mask shard 0. Ten Flickr pages confirmed CC BY 2.0 and two returned 404 and were excluded. Google annotations are CC BY 4.0. Tomato, Bread and Orange (fruit) masks became single-class food proxies using the largest external contour. Unique image IDs and author profiles, pairwise perceptual hash distances above six. Reserve all ten IDs from later benchmarks. Local attribution and split manifest at `runs/oi/smoke/manifest.json`.
-- Train/validation/held-out counts were 6/2/2 photos and 22/2/3 masks. YOLO11n-seg at 256 px completed three CPU batches, validation and reload of `runs/segment/runs/oi/trial/weights/last.pt`. The first held-out photo returned 32 predictions at 0.25 confidence for one annotated tomato. See `runs/oi/smoke/held.jpg`. This overprediction is a smoke observation only. GPU use 0 hours.
+- [Public browser app](https://neur0n1-binaudit-hosting.static.hf.space/) deployed in Space revision f402b4d. ONNX Runtime Web runs on-device. A clean signed-out Chrome session scored the synthetic sample at 44.1%, detected two misplaced items of four, accepted a separate upload and downloaded a report PNG. Checked layout width at 360 px. Five existing tests pass.
+- DWSD training masks and numeric key remain unavailable. TACO lacks verified per-photo licenses. Open Images shards 1–4 yielded 115 verified sources after author grouping and photo hash checks, split 70 train / 15 dev / 15 test / 15 demo. Shard 0 smoke data stays separate. Results and credits live in results/.
+- Two CPU runs of six epochs each, 320 px, 160 draws per epoch. Selected the mixed checkpoint on dev. Native/ONNX score parity passed for all 40 dev scenes. Kaggle GPU ledger 0.0 / 10 hours.
+- On 120 synthetic scenes the mixed model achieved 2.4 pp MAE and 100% coverage, versus 41.5 pp real-only. It falsely scored 24/24 empty controls. Real dry AP50 was 0.522 across 11 annotated dry items. The generator shares layout and proxy shape designs across splits. Real hostel reliability remains unknown. Keep the empty-bin warning and operator review. Test assets are retired from model selection.
+- Local 1080p narrated pitch at runs/BinAudit.mp4, screenshots at runs/live-after.png and runs/live-report.png. Devpost draft in docs/devpost.md. The static Space has the browser app source. No GitHub remote or video-host upload configured.
 
-- Hosting gate passed via the [public Static Space](https://neur0n1-binaudit-hosting.static.hf.space/). A fresh signed-out browser at 360 px toggled between the photo and its saved CPU overlay and played the 7.1 s local scan recording. Public inference is unavailable. A local signed-out Gradio request returned a 640 × 437 PNG with one pretrained mask in 94 ms of reported CPU inference time. The recorded browser run measured 114 ms. These are local hosting-probe timings.
-- Gradio ZeroGPU failed after build with `No @spaces.GPU function detected during startup`. Render Free Docker was blocked by missing Render access and a connected deployment source. The existing public Space was switched to Static. Its [repository](https://huggingface.co/spaces/Neur0n1/binaudit-hosting) includes the CPU model and local run instructions.
-- Factory goal, roadmap, data workflow and repo license notes are in place. Pytest discovers only `tests/` and caches under ignored `runs/`. Five tests pass on Windows Python 3.12. The archive inspector also passed a valid-pair smoke check and rejected mismatched dimensions.
-- DWSD v1 is pinned in `training/dwsd_source.json`. The official ZIP directory lists **784 image/mask pairs** (640 Train, 144 Test). The available archive prefix passed CRC, decode and pair-dimension checks for **144 pairs**. The full archive checksum and full asset manifest are pending. Mendeley’s direct route returned 403, and signed and resumed transfers timed out. A resumable copy remains in `data/raw/DSWD.zip`.
-- DWSD samples contain semantic grayscale masks. A class-ID key is still unverified. If DWSD cannot enter the data pipeline at the Tuesday gate, use the same verified Open Images instance subset for both training rows and retain DWSD for a separate semantic diagnostic.
-- TACO is excluded from v1. In the 1,500-image local metadata, 715 entries have no license value, 319 say only `CC`, and 466 carry an OpenLitterMap ODbL label. No per-image release-ready subset was verified.
-- Waste-model metrics are pending. The hosting probe has its own Gradio entry point for the fixed pretrained model. **Kaggle GPU ledger** totals **0.0 / 10.0 hours** across zero jobs.
+## Next step
 
-## Next session
-
-Expand verified training sources and build the source-separated scene generator. The four-stream benchmark and training remain pending.
+Yash publishes the GitHub repo, uploads the video with embedding enabled, checks links signed out, and submits to Rethinking Waste by 20 Dec at 9 PM IST.

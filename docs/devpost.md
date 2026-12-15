@@ -1,0 +1,27 @@
+# BinAudit
+
+## Inspiration
+
+A hostel warden can put up four bin labels in an afternoon. Finding out which mistake keeps happening on the second floor takes repeated checks. India’s Solid Waste Management Rules, in force since April 2026, require wet, dry, sanitary and special care waste to be separated at source. [CPCB](https://swm.cpcb.gov.in/)
+
+## What it does
+
+Choose the block, floor and intended stream. Scan a sample or upload a photo. The browser outlines the detected waste with coloured masks and suggests where each misplaced item belongs. Review the masks before saving. A floor report turns the last seven days of saved scans into one printable reminder.
+
+## How I built it
+
+I trained two YOLO11n segmentation models on the same CPU budget, exported the selected checkpoint to ONNX and moved inference into the browser. Photos stay on the user’s device. A static Hugging Face Space serves the app and model files.
+
+## Challenges and results
+
+The public data covered few sanitary and special-care objects, so I generated pad and battery shapes. Across 120 synthetic scenes with held-out source assets, adding composites reduced mean absolute contamination error from 41.5 to 2.4 percentage points. On real Open Images photos, dry-item mask AP50 moved from 0.513 to 0.522. That small comparison covers just 11 annotated dry instances. The mixed model incorrectly scored all 24 empty controls. Operators must skip empty bins and reject unreliable masks. Real hostel performance remains unknown.
+
+## Waste problem and measurement
+
+Food and other misplaced waste in dry hostel bins complicate recycling. BinAudit helps residents see a recurring mistake each week. The prototype estimates the share of detected surface area in the wrong stream. In a four-week pilot, I would audit the same dry bins at fixed times for two baseline weeks and two weeks with report cards. I would compare independently weighed wrong-stream waste as a share of total dry-bin waste, alongside a comparison floor where possible.
+
+## What comes next
+
+Validate empty-bin rejection and real-world item recognition before a campus rollout. Shared records across housekeeping devices would require a campus-managed store.
+
+Built with Python, Ultralytics YOLO11, Open Images, ONNX Runtime Web, JavaScript, Canvas and Hugging Face Spaces.
