@@ -275,3 +275,74 @@ header nav .glide{border-radius:13px}
 #scan #plate .folio{font-size:14px}
 #proof>h1,#report>h1{font-size:23px;background:linear-gradient(90deg,#fff0d8 50%,transparent 84%),url(campus.svg) 66% bottom/auto 100%}
 }
+/* One compact work area. Keep reference material within Evidence. */
+#scan>.row{min-height:100px;flex-flow:row nowrap;align-items:center;justify-content:space-between;background-size:cover;padding:18px 28px;margin:16px 0}
+#scan>.row h1{font-size:34px}
+#scan .capture .upload{box-shadow:0 0 0 3px #ffffff91}
+#review>.row.folio:has(#language[hidden]){display:none}
+#review #settings{border:0;padding-bottom:10px}
+#review #guide b{font:600 22px/1.25 "Instrument Sans";letter-spacing:-.025em}
+#scan:not(.uploaded):has(#wipe[hidden]) #review .row:has(#edit){display:none}
+#review .note summary{font-size:14px}
+#review #guide{margin:6px 0}
+#proof>details{border-bottom:1px solid var(--rule)}
+#proof>details>summary,#proof footer summary{margin:0;min-height:52px;padding:14px 0;font-weight:600}
+#proof .figures{gap:30px}
+#proof>.findings{display:flex;flex-direction:column;gap:12px}
+#proof>.findings h2,#proof>.findings p{margin:0}
+#proof>.findings h2{font:600 19px "Instrument Sans";letter-spacing:-.02em}
+#proof>.findings button{align-self:flex-start}
+#proof>.findings .figures b{font-size:29px}
+#gallery .caseHeader h2{font:600 16px "Instrument Sans";letter-spacing:-.02em}
+#gallery .legend{margin:0 0 6px}
+@media(min-width:761px){
+#scan>.grid{grid-template-columns:minmax(0,1.15fr) minmax(340px,1fr);gap:28px}
+#plate,#review{grid-column:auto}
+#review{display:flex;flex-direction:column}
+#review #actions{order:1}
+#review #reading{order:2}
+#review #measure,#review #distribution,#review #benchmark,#review .legend{order:3}
+#review .row:has(#edit),#review #confirm{order:4}
+#review details.note{order:5}
+#scan .sources{display:flex;flex-wrap:wrap}
+#scan #plate .folio{position:absolute;z-index:1;margin:12px;min-height:0;font-size:0;background:#102821cf;padding:6px 10px;border-radius:7px;pointer-events:none}
+#plate #origin{color:white}
+#viewer:after{display:none}
+#review>.folio:first-child{font-size:20px}
+#review .sources{margin-top:0}
+}
+@media(max-width:760px){
+#scan>.row{min-height:0;display:block;margin:10px 0;padding:0;background-image:none}
+#scan>.row h1{display:none}
+#scan .capture{padding:0;background:none}
+#scan .capture .upload{box-shadow:none}
+#scan #review{margin-top:0}
+#scan #review #locationSlot{padding-top:3px}
+#proof>.findings .figures b{font-size:23px}
+}
+#pick{display:none}
+@media(min-width:761px){
+#scan>.row{min-height:128px;background-position:center 58%}
+#pick{display:block;border-bottom:1px solid var(--rule);padding-bottom:16px;margin-bottom:16px}
+#review #pick .folio{min-height:32px;margin:0 0 8px;font-size:20px}
+#review #pick #dropPhoto{display:flex;align-items:center;justify-content:center;gap:12px;background:#f3f8f5;border:1px dashed #73998b;color:#1e5748;width:100%;min-height:98px}
+#dropPhoto svg{width:28px}
+#review #pick #dropPhoto:hover,#scan.dragging #review #pick #dropPhoto{background:#d6f2df;border-color:#215d4f}
+#review .sources{margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#review .sources button{padding:6px;gap:8px;font-size:14px}
+#review .sources button[aria-pressed=true]{background:#e2f1e9;border-color:#39806a;color:#123f38}
+#review .sources img{width:48px;height:48px;border-radius:6px}
+#review:has(#distribution:not([hidden])) #pick{order:6;margin-top:20px}
+#review:has(#distribution:not([hidden])) #dropPhoto{display:none}
+#review:has(#distribution:not([hidden])) #pick .folio{display:none}
+#review:has(#distribution:not([hidden])) #pick{border-bottom:0}
+#review:has(#distribution:not([hidden])) #actions{order:5}
+#review:has(#distribution:not([hidden])) #actions #run{min-height:44px;background:#edf5f0;color:#174434}
+#review:has(#distribution:not([hidden])) #guide{margin:14px 0}
+#review>.folio{min-height:36px}
+#originCaption{display:block;margin-top:10px;font-size:12px}
+}
+@media(min-width:761px) and (max-width:900px){
+#review .sources img{width:34px;height:34px}
+#review .sources button{font-size:12px}
+}

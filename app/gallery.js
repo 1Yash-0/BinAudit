@@ -17,7 +17,7 @@ function galleryCard(row,a,b){
   article.append(caseHeader(heading,row))
   if(paused.has(row.key)){
     const note=document.createElement('p')
-    note.textContent='Scan paused · Review manually. Estimates below show the model before the empty-bin check.'
+    note.textContent='Paused · Raw estimates'
     note.style.color='#9a4214'
     article.append(note)
   }

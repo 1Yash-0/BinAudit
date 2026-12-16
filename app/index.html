@@ -166,17 +166,17 @@ button.primary:hover,#save:hover{background:#004d3a}
 <label>Floor<select id="floor"><option>2</option><option>1</option><option>3</option></select></label>
 <label>Stream<select id="bin"><option>Dry</option><option>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
 <section id="scan">
-<div class="row"><h1>Bin inspection</h1><div class="capture"><label class="camera">Take photo<input id="camera" type="file" accept="image/*" capture="environment"></label><label class="upload"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Choose photo<input id="file" type="file" accept="image/*"></label></div></div>
+<div class="row"><h1>Bin inspection</h1><div class="capture"><label class="camera">Camera<input id="camera" type="file" accept="image/*" capture="environment"></label><label class="upload"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Upload photo<input id="file" type="file" accept="image/*"></label></div></div>
 <div class="grid"><article id="plate">
 <div class="folio">Photo<span id="origin">Loading photo…</span></div><div id="viewer"><canvas id="photo" width="640" height="640" aria-label="Bin photo with editable waste masks"></canvas></div>
 <div id="wipe" hidden><button type="button" id="maskSwitch" role="switch" aria-checked="true">Mask<i></i></button><span>Original</span><span>Overlay</span><input aria-label="Overlay coverage" type="range" min="0" max="100" value="100" id="compare"></div>
 <div id="tools" hidden>
 <div class="row"><select id="brush" aria-label="Paint region"><option>Correct stream</option><option>Misplaced</option><option>Erase</option></select><button id="undo">Undo</button><button id="reset">Clear</button><button id="done">Done</button></div></div>
-<div class="row sources"><button id="realSample"><img alt="" src="field.png">Wet sample</button><button id="next"><img alt="" src="sample0.jpg">Synthetic example</button></div>
-<small id="originCaption">Cropped photo by <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+<div class="row sources"><button id="realSample"><img alt="" src="field.png">Real bin</button><button id="next"><img alt="" src="sample0.jpg">Synthetic bin</button></div>
+<small id="originCaption">Crop · <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
 </article>
-<article id="review"><div class="folio">Bin details</div><div id="locationSlot"></div><div class="row folio"><h2>Sorting check</h2><button hidden id="language" aria-label="Switch correction language">हिन्दी</button></div>
-<div id="guide"><b>Move the wrapper to Dry.</b><p>Check the wet bin for other packaging.</p></div>
+<article id="review"><div id="pick"><div class="folio">Photo</div><button id="dropPhoto" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2zM3 17l5-5 4 4 4-5 5 6"/><circle cx="9" cy="9" r="1.5"/></svg><span>Drop a photo or <u>browse</u></span></button></div><div class="folio">Bin details</div><div id="locationSlot"></div><div class="row folio"><h2>Review</h2><button hidden id="language" aria-label="Switch correction language">हिन्दी</button></div>
+<div id="guide" hidden><b>Move the wrapper to Dry.</b></div>
 <div id="tips"></div><div id="message" role="status"></div>
 <div id="actions"><small id="traffic" hidden></small><button id="run" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M4 12h16"/></svg><span id="runLabel">Scan photo</span><span id="scanStage" hidden></span></button><details id="moreScans" hidden><summary>Other scans</summary><button id="wetRun" hidden>General scan</button><button id="material" hidden>Identify one item</button></details></div>
 <output id="reading"></output>
@@ -184,19 +184,19 @@ button.primary:hover,#save:hover{background:#004d3a}
 <div id="benchmark" hidden>Human estimate <b>32.5%</b></div><div id="distribution" hidden><div></div></div><div class="legend"><span>Misplaced</span><span>Correct stream</span></div>
 <div class="row"><button id="edit">Edit mask</button><button id="empty">Skip bin</button></div>
 <div id="confirm" hidden><label><input id="check" type="checkbox"> Mask checked</label><button id="save" class="primary">Save scan</button></div>
-<details class="note"><summary>How to scan and review</summary><p>Photograph the bin from above. Keep the waste inside the square crop. Check both colors and edit the mask before saving. Skip bins.</p>
-<small>General scans cover bottles, cups and selected foods. Sanitary and battery examples use generated shapes.</small></details>
+<details class="note"><summary>Scan tips</summary><p>Shoot from above. Keep waste in frame. Skip empty bins.</p>
+<small>Orange = misplaced. Green = correct.</small></details>
 </article></div></section>
 <section id="report" hidden><h1>Weekly floor report</h1><div id="reportSlot"></div><div class="grid"><article>
 <div class="row"><button id="samples">Sample history</button><button id="personal">My scans</button></div>
 <p id="summary"></p><div id="trend"></div><button class="primary" id="download">Download report PNG</button>
-<p>Post one correction on the floor notice board. Compare the same bin stream at the same collection time next week.</p><small>Sample history uses model estimates on generated photos. Your own records stay on this device.</small></article>
+</article>
 <canvas id="card" width="1080" height="1350"></canvas></div></section>
 <section id="gallery" hidden>
 <div class="galleryTitle"><h1>Compare masks</h1>
 <div class="find"><button id="openSearch" aria-label="Search photos" aria-expanded="false" aria-controls="query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><input type="search" hidden id="query" aria-label="Search by date or result" placeholder="Date or result"></div>
 <button id="onlySaved" aria-pressed="false">Saved <span>0</span></button></div>
-<p>Orange marks contamination. Green marks organic waste. Select a photo to inspect the masks.</p>
+<div class="legend"><span>Misplaced</span><span>Organic</span></div>
 <div class="tools">
 <label>Photos<select id="cohort"><option value="fresh">24 recent</option><option value="replay">53 earlier</option><option value="all">All 77</option></select></label>
 <label>Compare<select id="pair"><option value="candidate,mirror">Single vs two passes</option><option value="current,candidate">Previous vs single pass</option><option value="original,current">Original vs previous</option><option value="original,candidate">Original vs single pass</option></select></label>
@@ -205,28 +205,28 @@ button.primary:hover,#save:hover{background:#004d3a}
 <label hidden>Order<select id="order"><option>Date</option><option>Biggest gain</option><option>Biggest loss</option></select></label>
 </div>
 <div class="row"><b id="total" role="status">Loading photos…</b><button id="resetGallery">Reset filters</button></div>
-<p id="scope" class="status"></p>
+<small id="scope" hidden></small>
 <div id="cases"></div>
 <div class="pager"><button id="prev">Previous</button><span id="position"></span><button id="forward">Next</button></div>
 <p><small>Photos and masks by <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal, TU Wien</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Cropped and overlaid · <a href="gallery.json">Raw results</a></small></p>
 <dialog id="preview"><div class="row"><h2 id="caption" aria-live="polite"></h2><button id="close">Close</button></div><div class="frames"><div class="frame"><img id="large" alt=""></div></div><div class="row"><button id="backView">← Previous view</button><button id="nextView">Next view →</button></div></dialog>
 </section>
-<section id="proof"  hidden><h1>Field benchmarks</h1>
-<article class="findings"><h2>Wet bin · single vs two passes</h2>
-<div class="figures"><div><b>3.81 → 3.63</b>Mean area error in percentage points</div><div><b>89.13 → 89.27%</b>Organic mask overlap</div></div>
-<p>We scan the original photo and its mirror image, then combine the predictions. These 24 photos were evaluated before. On 47 earlier nonempty bins the error also fell, from 4.62 to 4.48 points. Both groups come from one household. These figures compare masks before the empty-bin check.</p>
+<section id="proof"  hidden><h1>Evidence</h1>
+<article class="findings"><h2>Wet bins · 24 photos</h2>
+<div class="figures"><div><b>3.81 → 3.63</b>Area error (pp)</div><div><b>89.13 → 89.27%</b>Organic mask overlap</div></div>
+<small>Single vs two passes · One household</small>
 <button onclick="document.getElementById('galleryTab').click()">Compare photos →</button></article>
-<article class="findings"><h2>Does the scanner pause on empty bins?</h2>
+<article class="findings"><h2>Empty check · 74 photos</h2>
 <div class="figures"><div><b>22 / 22</b>Empty bins paused</div><div><b>26 / 52</b>Occupied bins also paused</div></div>
-<p>We tested the unchanged detector on 74 real photos from <a href="https://huggingface.co/datasets/akirsch1/waste-bin-dataset">Kirsch and Rexilius</a>. No simulated images were included. The detector paused on half of the occupied bins. If you can see waste, edit the mask by hand.</p>
+<p><a href="https://huggingface.co/datasets/akirsch1/waste-bin-dataset">Kirsch &amp; Rexilius</a> · Independent photos</p>
 <small>Independent camera data · Location unverified · Fill labels only</small></article>
-<article><h2>Packaging from Iserlohn, Germany</h2>
+<details><summary>Packaging · Germany</summary><article><h2>Packaging from Iserlohn, Germany</h2>
 <p>On 84 of 88 test frames from <a href="https://fordatis.fraunhofer.de/handle/fordatis/463.2">Fraunhofer PackWISE v2</a>, the single pass found 58.5% of marked packaging pixels. Two passes found 58.1%. Four frames lacked eligible pixels. These masks show conveyor waste from a German plant. They cannot establish bin accuracy.</p>
-<a href="results/packwise.json">Per-frame results</a></article>
+<a href="results/packwise.json">Per-frame results</a></article></details>
 <details><summary>Training decisions and earlier empty-bin checks</summary>
 <p>We kept the household weights. Adding West Bengal training data raised dry pixel recall on DWSD but reduced organic recall on ReciclAI from 74.4% to 54.7%. With the household weights, two passes reached 74.7% on that same organic task. <a href="results/mirror_transfer.json">Two-pass results</a></p>
 <p>We selected the empty-bin threshold after reviewing seven empty and 71 occupied photos. It paused all seven empties and nine occupied bins. Six of those empty photos appear in Gallery. The independent test above used the same threshold.</p></details>
-<h2>Single pass · 24 previously unseen photos</h2>
+<details><summary>Earlier segmentation results</summary><h2>Single pass · 24 previously unseen photos</h2>
 <p>On 16 contaminated and eight clean photos, mean error fell from 6.61 to 3.81 percentage points. Pooled contaminant overlap rose from 62.6% to 71.1%. The single pass was closer on 18 photos. These are captures from the same household and camera on held-out dates. Eight similar captures were excluded. There were no new empty controls.</p>
 <button id="seeGallery">Compare all photos</button>
 <h2>Collection trucks · independent source</h2><p id="truckResult">On 557 eligible frames from the <a href="https://zenodo.org/records/8248169">Remondis validation folder</a>, the strongest contamination prediction landed inside an annotated plastic-bag box in 28.7% of frames, up from 19.2%. The center pixel scored 14.0%. Seven more frames had no box inside the crop. Video frames can repeat the same scene. <a href="truck.json">Frame results</a> test bag location only. They cannot measure waste area.</p>
@@ -240,12 +240,12 @@ button.primary:hover,#save:hover{background:#004d3a}
 <tr><td>Empty bins scored in error</td><td>6/6</td><td>6/6</td></tr>
 </tbody></table>
 <p>Area error is in percentage points. Overlap and background rates pool pixels across all 53 photos. Empty bins require manual review. <a href="refined.json">Per-photo results and splits</a></p>
-<h2>Wollongong, Australia · single-item identification</h2>
+</details><details id="itemEvidence"><summary>Single items · 1,292 photos</summary><h2>Wollongong, Australia · single-item identification</h2>
 <p>Can the model distinguish food from dry material? We tested the first three complete classes from <a href="https://archive.ics.uci.edu/dataset/908/realwaste">RealWaste</a> at Whyte’s Gully. The new classifier learned from 70 Open Images photos. We chose settings on 15 other photos. The earlier wet model had already been checked on this Australian set, so this comparison is exploratory.</p>
 <table><thead><tr><th>Material</th><th>Correct</th><th>Photos</th><th>Accuracy</th></tr></thead><tbody id="materials"></tbody></table>
-<p>Each photo gets one food or dry label. Scores use ONNX Runtime on CPU with fixed resizing. Browser resizing can change predictions. This test cannot measure the contaminated area inside a bin.</p>
-<h2>Previous wet model · 19 contaminated dates</h2><p id="challenge"></p>
-<p><a href="challenge.json">Date-level results</a> · <a href="material.json">Material results</a></p>
+<p>FP16 weights. Each photo gets one food or dry label. Scores use ONNX Runtime on CPU with fixed resizing. Browser resizing can change predictions. This test cannot measure the contaminated area inside a bin.</p>
+</details><details id="oldEvidence"><summary>Previous models and masks</summary><h2>Previous wet model · 19 contaminated dates</h2><p id="challenge"></p>
+<p><a href="challenge.json">Date-level results</a> · <a href="results/material-half.json">Material results</a></p>
 <p>One household in the TU Wien study. Each date appears once. The camera stayed fixed and the family added some contaminants deliberately. These results cannot establish accuracy in hostels.</p>
 <article><h2>Previous wet model · April subset</h2><p id="wetStats"></p>
 <label>April holdout<select id="april"></select></label>
@@ -257,6 +257,6 @@ button.primary:hover,#save:hover{background:#004d3a}
 <div class="grid"><figure><h2 id="referenceTitle"></h2><img id="reference" alt="Human annotation"></figure><figure><h2 id="predictionTitle"></h2><img id="prediction" alt="Model prediction"></figure></div>
 <p>Orange marks non-organic waste. Green marks organic waste. Both views use the same square crop. A missed nonempty bin costs 100 percentage points. Intervals resample dates within this household.</p>
 <small>Cropped overlays from <a href="https://doi.org/10.48436/27k90-dvw73">Florian Wolling and Gabor Pal, TU Wien</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="wet.json">Download measurements</a></small>
-<h2>Separate synthetic test</h2><p id="sim"></p></section><footer><details><summary>How reliable is this estimate?</summary><p id="evidence"></p><p>The model divides misplaced mask area by all detected area. Scores describe the visible surface. Weekly averages weight each saved scan equally.</p></details>
-<a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/tree/main">Source, model and photo credits</a> · AGPL-3.0</footer></main>
+</details><details><summary>Synthetic tests</summary><p id="sim"></p></details><footer><details><summary>How reliable is this estimate?</summary><p id="evidence"></p><p>The model divides misplaced mask area by all detected area. Scores describe the visible surface. Weekly averages weight each saved scan equally.</p></details>
+<a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/tree/main">Source, model and photo credits</a> · AGPL-3.0</footer></section></main>
 <script src="ort.wasm.min.js"></script><script src="audit.js"></script><script src="gallery.js"></script><script src="interactions.js"></script></body></html>

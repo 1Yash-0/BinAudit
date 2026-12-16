@@ -157,6 +157,7 @@ with sync_playwright() as api:
     assert page.is_hidden("#confirm") and page.inner_text("#number") == "—"
     page.screenshot(path="runs/emptycheck.png")
     page.click("#proofTab")
+    page.click("#oldEvidence summary")
     page.wait_for_function(
         "document.querySelector('#wetView').naturalWidth>0", timeout=60000
     )
@@ -254,6 +255,7 @@ with sync_playwright() as api:
     assert page.is_hidden("#tools")
     assert page.inner_text("#number") == "32.6%"
     print(weights, flush=True)
+    assert "item-head.bin" in weights and "material.onnx" not in weights
     for name in ["occupancy", "pyramid", "model"]:
         assert name + ".onnx" not in weights and any(
             asset.startswith(name + "-") for asset in weights

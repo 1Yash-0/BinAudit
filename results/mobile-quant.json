@@ -1,0 +1,113 @@
+{
+  "metric": "Navigation to mask in seconds. Encoded bytes include model and runtime only. 390x844 Chrome emulation. Slow profile: 3 Mbps down, 1 Mbps up, 150 ms latency.",
+  "runs": {
+    "774b997": {
+      "normal": [
+        {
+          "visit": 0,
+          "seconds": 10.105257200018968,
+          "model_requests": 3,
+          "encoded_bytes": 27603006,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 1,
+          "seconds": 1.9122926999698393,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 2,
+          "seconds": 2.1547011000220664,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        }
+      ],
+      "slow": [
+        {
+          "visit": 0,
+          "seconds": 81.36000929999864,
+          "model_requests": 3,
+          "encoded_bytes": 27603078,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 1,
+          "seconds": 5.847756600007415,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 2,
+          "seconds": 7.490255699958652,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        }
+      ]
+    },
+    "81c7c3f": {
+      "normal": [
+        {
+          "visit": 0,
+          "seconds": 8.787229200010188,
+          "model_requests": 3,
+          "encoded_bytes": 22539498,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 1,
+          "seconds": 1.8202466000220738,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 2,
+          "seconds": 2.053469500038773,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        }
+      ],
+      "slow": [
+        {
+          "visit": 0,
+          "seconds": 67.8658688000287,
+          "model_requests": 3,
+          "encoded_bytes": 22539912,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 1,
+          "seconds": 5.80822890001582,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        },
+        {
+          "visit": 2,
+          "seconds": 5.6289354000473395,
+          "model_requests": 0,
+          "encoded_bytes": 0,
+          "score": "32.6%",
+          "chrome": "158.0.8127.108"
+        }
+      ]
+    }
+  }
+}

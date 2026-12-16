@@ -1,5 +1,10 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 016](iterations/016.md) · [Live scanner](https://neur0n1-binaudit-hosting.static.hf.space/) 81c7c3f
+
+- Shared FP16 classifier weights. Wet and general masks stay FP32. No occupancy decision changes across 78 household and 74 independent photos. RealWaste 1,166 → 1,167 correct out of 1,292. No retraining. Kaggle GPU 0.0 / 10 h.
+- First wet scan 81.36 → 67.87 seconds on 3 Mbps. Warm visits 6.67 → 5.72 s. Compact camera and drop area, report and gallery. Reference material moved to Evidence. Physical phone validation and a smaller wet graph remain open.
+
 16 Dec 2026 · [Iteration 015](iterations/015.md) · [Live campus layout](https://neur0n1-binaudit-hosting.static.hf.space/) 774b997
 
 - Persistent verified model cache. Two return visits averaged 18.55 → 2.03 s unthrottled and 79.90 → 6.67 s at 3 Mbps. No repeat weight or WASM transfers. First slow visit still 81.36 s. Test physical phones and smaller first-download models next.

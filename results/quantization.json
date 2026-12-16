@@ -1,0 +1,102 @@
+{
+  "occupancy": {
+    "original": {
+      "sha": "879d5671d1b7f97d655a97203049aad5fb97795236d3c4f1f2736bc42b0da11a",
+      "size": 11885281,
+      "n": 78,
+      "changed": 0
+    },
+    "int8": {
+      "sha": "7a1c5db5686452cf57edd40d909a2e6b5cb5b33c16ee2b87b8a55ba96e0c4979",
+      "size": 3156392,
+      "n": 78,
+      "changed": 1
+    },
+    "half": {
+      "sha": "3be4c36bb51d787f5565ca36c7f263bc6f36da73925c15a66e5bbd2acf885cfc",
+      "size": 6004119,
+      "n": 78,
+      "changed": 0
+    }
+  },
+  "pyramid": {
+    "original": {
+      "sha": "72490bfa25bb5f4dea74ac67a5eb69036fda1d3cf2973d09e84fbf6468b2430e",
+      "size": 16719558,
+      "fresh": {
+        "mae": 3.633589668861026,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.714362639514392,
+        "wet_iou": 0.8927028215352426,
+        "background_rate": 0.03417491415875581,
+        "changed": 0
+      },
+      "replay": {
+        "mae": 4.479313028017745,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.6007328613611299,
+        "wet_iou": 0.895186230529152,
+        "background_rate": 0.030770812366760814,
+        "changed": 0
+      }
+    },
+    "int8": {
+      "sha": "489a0a526c14d1b761291075410cc704758ff24d1724ec93a7255bcddf9fa7ee",
+      "size": 4487958,
+      "fresh": {
+        "mae": 3.665770247862801,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.7176592388089135,
+        "wet_iou": 0.8956184390689182,
+        "background_rate": 0.03022958324917525,
+        "changed": 24
+      },
+      "replay": {
+        "mae": 4.4106367581207095,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.6013078940749524,
+        "wet_iou": 0.8964574934893511,
+        "background_rate": 0.026674890973822897,
+        "changed": 53
+      }
+    },
+    "half": {
+      "sha": "209f60c809328a7fbb049698dbf06e724cdf017bba860252a8ecf8c20de0939d",
+      "size": 8461970,
+      "fresh": {
+        "mae": 3.6322481146125476,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.7143556360432676,
+        "wet_iou": 0.8926957945483763,
+        "background_rate": 0.034269171211203125,
+        "changed": 10
+      },
+      "replay": {
+        "mae": 4.478998676928481,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.6006614744478822,
+        "wet_iou": 0.8951940850277265,
+        "background_rate": 0.03083033037907563,
+        "changed": 23
+      }
+    }
+  }
+}

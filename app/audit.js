@@ -17,7 +17,8 @@ let engine
 const sessions=new Map()
 const pins={
   "runtime": "71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4",
-  "material": "eaf72be532f65cb502150db3b59ace1d27eda931381641bb6d2a19530ce1c0f4"
+  "occupancy": "3be4c36bb51d787f5565ca36c7f263bc6f36da73925c15a66e5bbd2acf885cfc",
+  "material": "492c7424a88df68224dcf4aa2babdb0f6dd106d81ef4f6770951ff1dcfd175cf"
 }
 const transfers=new Map(),pendingDownloads=new Set()
 function transferStatus(){
@@ -97,7 +98,25 @@ function runtime(){
 }
 let packedIndex
 async function weightsFor(name){
-  if(name==='material')return cached(name,pins.material,()=>bytes('material.onnx'))
+  if(name==='occupancy')return cached(name,pins.occupancy,async()=>{
+    if(window.DecompressionStream){
+      try{
+        const grouped=await unpack('occupancy-half.bin')
+        const raw=new Uint8Array(grouped.length)
+        for(let lane=0,k=0;lane<2;lane++)
+          for(let i=lane;i<raw.length;i+=2)raw[i]=grouped[k++]
+        return raw
+      }catch{}
+    }
+    return bytes('occupancy-half.onnx')
+  })
+  if(name==='material')return cached(name,pins.material,async()=>{
+    // Same backbone, only the final classifier differs. Never mutate the gate's weights.
+    await model('occupancy')
+    const copy=await weightsFor('occupancy')
+    copy.set(await bytes('item-head.bin'),3078261)
+    return copy
+  })
   packedIndex??=fetch('packed.json').then(r=>r.json())
   const {asset,sha}=await packedIndex
     .then(index=>index[name]).catch(()=>{packedIndex=null;return {}})
@@ -176,7 +195,8 @@ async function showPhoto(src,isSample){
     el('next').setAttribute('aria-pressed',isSample&&!field)
     if(isSample&&!field) el('next').querySelector('img').src=src
     sample=isSample
-    el('originCaption').hidden=el('guide').hidden=!field
+    el('originCaption').hidden=!field
+    el('scan').classList.toggle('uploaded',!sample)
     el('moreScans').hidden=el('material').hidden=sample
     el('moreScans').open=false
     el('runLabel').textContent=field||(!sample&&selected()===1)?'Check wet bin':'Scan photo'
@@ -185,7 +205,7 @@ async function showPhoto(src,isSample){
     const side=Math.min(image.width,image.height)
     ctx.drawImage(image,(image.width-side)/2,(image.height-side)/2,side,side,0,0,640,640)
     original=ctx.getImageData(0,0,640,640)
-    el('origin').textContent=field?'TU Wien · 19 April 2024':sample?'Synthetic sample':'Your photo · center crop'
+    el('origin').textContent=field?'Sample · 19 Apr 2024':sample?'Synthetic sample':'Your photo'
     el('wetRun').hidden=selected()!==1||sample
     el('message').textContent=''
     if(!sample)window.scrollTo(0,0)
@@ -608,8 +628,8 @@ el('material').onclick=async()=>{
     if(token===revision) el('reading').textContent='Could not load item classifier. Try again.'
   }finally{el('material').disabled=false}
 }
-fetch('material.json').then(r=>r.json()).then(d=>{
-  const entries=Object.entries(d.external)
+fetch('results/material-half.json').then(r=>r.json()).then(d=>{
+  const entries=Object.entries(d).map(([name,r])=>[name,{correct:r.half,n:r.n}])
   const totals=entries.reduce((a,[,r])=>({n:a.n+r.n,correct:a.correct+r.correct}),{n:0,correct:0})
   for(const [name,r] of [...entries,['Overall',totals]]){
     const row=el('materials').insertRow()
@@ -623,7 +643,28 @@ fetch('challenge.json').then(r=>r.json()).then(d=>{
 
 new MutationObserver(()=>{
   const value=el('number').textContent
+  el('guide').hidden=!field||value==='—'||!!record?.manual
   el('benchmark').hidden=!field||value==='—'
   el('distribution').hidden=value==='—'
   el('distribution').firstElementChild.style.width=value.startsWith('<')?'0.1%':value
 }).observe(el('number'),{childList:true})
+
+const pickerLayout=matchMedia('(min-width:761px)')
+const samplesRow=document.querySelector('.sources')
+function arrangeSamples(){
+  if(pickerLayout.matches)el('pick').append(samplesRow)
+  else el('originCaption').before(samplesRow)
+}
+pickerLayout.addEventListener('change',arrangeSamples)
+arrangeSamples()
+el('dropPhoto').onclick=()=>el('file').click()
+for(const event of ['dragenter','dragover','dragleave','drop']){
+  el('scan').addEventListener(event,e=>{
+    e.preventDefault()
+    el('scan').classList.toggle('dragging',event==='dragenter'||event==='dragover')
+    if(event!=='drop')return
+    const file=e.dataTransfer.files[0]
+    if(file?.type.startsWith('image/'))showPhoto(URL.createObjectURL(file),false)
+    else el('message').textContent='Choose an image file.'
+  })
+}

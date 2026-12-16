@@ -2,11 +2,27 @@
 
 Scan a hostel bin, review misplaced items and download a weekly floor report. [Open the browser demo](https://huggingface.co/spaces/Neur0n1/binaudit-hosting).
 
-Select **Check wet bin** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
+Select **Check wet bin** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic bin**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
+
+## Mobile model release
+
+The scanner uses FP16 storage for large weights in the bin occupancy and single-item classifiers. It restores FP32 values for computation. The wet and general segmentation graphs retain their original precision. Both classifiers share a 5.21 MB compressed download. Identifying one item adds 1,943 bytes of classifier weights. The browser verifies each reconstructed graph before use.
+
+| Replayed evaluation | Before | Shipped |
+|---|---:|---:|
+| Wet area error on 24 photos | 3.634 pp | 3.634 pp |
+| Wet area error on 47 earlier occupied photos | 4.479 pp | 4.479 pp |
+| Empty bins paused, Kirsch | 22/22 | 22/22 |
+| Occupied bins paused in error, Kirsch | 26/52 | 26/52 |
+| Food vs dry correct, RealWaste | 1,166/1,292 | 1,167/1,292 |
+
+The two smaller wet models each regressed on at least one metric. INT8 increased area error on 24 photos to 3.666 pp. FP16 lowered contaminant overlap on the earlier set from 60.0733% to 60.0661%. The INT8 occupancy candidate changed one household decision. Details are in [candidate results](results/quantization.json). These are repeated measurements on known datasets.
+
+To rebuild, use the original model files and data as described below. Run python -m scripts.quantize_scan, python -m scripts.quant_material, python scripts/check_kirsch.py --half and python scripts/pack_shared.py. The last command checks the evaluation gates and emits the binary assets. Before publishing any future models, match the digests and head offset in app/audit.js to results/shared.json. Preserve the original FP32 models for baseline reproduction.
 
 ## Phone capture and first scan
 
-Choose **Take photo** for the rear camera on supported phones or **Choose photo** for an existing image. Check the square crop and the stream, then tap Scan. Touching the picture only paints in **Edit mask** mode. Select Done to return to scrolling. Mask checked enables a reviewed save. A paused scan needs manual review or a skip.
+Choose **Camera** for the rear camera on supported phones or **Upload photo** for an existing image. Check the square crop and the stream, then tap Scan. Touching the picture only paints in **Edit mask** mode. Select Done to return to scrolling. Mask checked enables a reviewed save. A paused scan needs manual review or a skip.
 
 To rebuild the release assets, run python scripts/compress_runtime.py after copying the original ONNX files and ONNX Runtime Web assets into runs/release. This groups the four byte lanes before gzip compression. The loader restores their order and verifies the original SHA-256 digest. Browsers without the required APIs can still use the original files. Opening Inspect starts the shared runtime download. Choosing a photo starts the occupancy and stream models together. Data Saver suppresses speculative model requests when the browser reports that preference.
 
@@ -14,7 +30,7 @@ Run python scripts/time_scan.py LABEL after scripts/check_ui.py has built runs/p
 
 ## Repeat visits
 
-The browser keeps verified model and runtime bytes in Cache Storage under binaudit-models-v1. The wet path uses about 40 MB of local storage. Models for other scan types are saved only when requested. Photos never enter this cache. A changed digest or corrupt entry triggers a replacement. Clearing site data, private browsing, storage eviction and changing browser profiles can all require another download. The HTML, manifest and other site assets still need a connection.
+The browser keeps verified model and runtime bytes in Cache Storage under binaudit-models-v1. The wet path uses about 34 MB of local storage. Models for other scan types are saved only when requested. Photos never enter this cache. A changed digest or corrupt entry triggers a replacement. Clearing site data, private browsing, storage eviction and changing browser profiles can all require another download. The HTML, manifest and other site assets still need a connection.
 
 Run python scripts/repeat_visit.py LABEL normal and repeat with slow. The script opens the public app in a fresh context, then closes and reopens the tab twice without changing the profile. Slow uses Chrome network emulation with 3 Mbps down, 1 Mbps up and 150 ms latency. Each new tab must recreate the inference session. Model transfer counters cover binary weights and the WASM runtime, excluding the HTML, manifest and interface assets.
 

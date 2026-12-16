@@ -81,3 +81,20 @@ def test_packwise_metrics():
     for name, recall in report["recall"].items():
         assert all(0 <= r[name] <= r["pixels"] for r in rows)
         assert sum(r[name] for r in rows) / sum(r["pixels"] for r in rows) == recall
+
+
+def test_quantized_release():
+    stats = read("results/quantization.json")
+    share = read("results/shared.json")
+    assert stats["occupancy"]["half"]["changed"] == 0
+    assert stats["occupancy"]["half"]["sha"] == share["occupancy"]
+    assert (
+        read("results/kirsch-half.json")["rows"] == read("results/kirsch.json")["rows"]
+    )
+    assert all(
+        v["half"] >= v["original"] for v in read("results/material-half.json").values()
+    )
+    assert share["download"] < 6000000 and share["extra"] < 4096
+    assert stats["pyramid"]["original"]["sha"] == read("results/pyramid.json")["sha256"]
+    for cohort in ("fresh", "replay"):
+        assert stats["pyramid"]["original"][cohort]["changed"] == 0
