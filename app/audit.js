@@ -153,7 +153,7 @@ async function scan(wet=false){
       if(record){
         record.manual=false
         record.specialist=true
-        el('message').textContent=record.score?'Check the orange regions against the photo. Two views combined.':'Wet-only estimate. Check for missed contaminants.'
+        el('message').textContent=record.score?'Orange marks packaging. Use the slider to check the edges.':'Wet-only estimate. Check for missed contaminants.'
       }else el('message').textContent='No waste mask. Skip or paint the visible regions.'
       return
     }
@@ -180,6 +180,7 @@ function saved(){
   try{return JSON.parse(localStorage.getItem(storageKey)||'[]')}catch{return []}
 }
 async function report(){
+  el('reportSlot').append(el('settings'))
   closeProof()
   el('bin').disabled=false
   el('report').hidden=false
@@ -212,23 +213,26 @@ async function report(){
   el('samples').setAttribute('aria-current',historyMode)
   el('personal').setAttribute('aria-current',!historyMode)
   const card=el('card').getContext('2d')
-  card.fillStyle='#103e33'
+  card.fillStyle='#172623'
   card.fillRect(0,0,1080,1350)
-  function line(text,y,size,color='white'){
+  card.fillStyle='#ff885d'
+  card.fillRect(72,148,936,5)
+  card.fillRect(72,944,936,3)
+  function line(text,y,size,color='#f6f6f3'){
     card.fillStyle=color
-    card.font='600 '+size+'px Arial'
+    card.font=size>=60?size+'px Georgia':'500 '+size+'px "Instrument Sans",Arial'
     card.fillText(text,72,y,934)
   }
   const date=t=>new Date(t).toLocaleDateString('en-GB')
   line('BinAudit   /   Weekly report',110,48)
-  line(mode,205,40,'#a4e9c3')
+  line(mode,205,40,'#ffd3bc')
   line(title,325,60)
   line(date(now-7*day)+' – '+date(now),395,38)
-  line(value,645,185,'#b0f5b9')
+  line(value,645,185,'#ff936c')
   line('Mean contamination by visible area',720,43)
   line(week.length+' saved scans',785,38)
   line(change===null?'No week-to-week comparison':(change>0?'+':'')+change.toFixed(1)+' pp vs previous week',862,44)
-  line('THIS WEEK’S REMINDER',1035,36,'#a4e9c3')
+  line('THIS WEEK’S REMINDER',1035,36,'#ffd3bc')
   line(tip,1135,70)
   line('Experimental estimate · verify during collection',1265,34)
 }
@@ -247,6 +251,7 @@ el('file').onchange=e=>{
 for(const key of ['floor','bin','block']) el(key).onchange=()=>{clearResult();el('runLabel').textContent=field||(!sample&&selected()===1)?'Check wet bin':'Scan photo';if(!el('report').hidden) report()}
 el('floorTab').onclick=report
 el('scanTab').onclick=()=>{
+  el('locationSlot').append(el('settings'))
   closeProof()
   if(field){el('bin').selectedIndex=1;el('bin').disabled=true}
   el('scan').hidden=false
@@ -400,6 +405,7 @@ fetch('wet.json').then(r=>r.json()).then(({summary,rows})=>{
   el('case').onchange()
 }).catch(()=>{el('mixed').textContent='Measurements unavailable. Refresh to retry.'})
 data.then(d=>{el('sim').textContent=d.evidence})
+el('locationSlot').append(el('settings'))
 showPhoto('field.png',true)
 fetch('specialist.json').then(r=>r.json()).then(({rows,summary,contaminant_iou})=>{
   const m=summary.specialist
@@ -477,6 +483,7 @@ fetch('challenge.json').then(r=>r.json()).then(d=>{
 
 new MutationObserver(()=>{
   const value=el('number').textContent
+  el('benchmark').hidden=!field||value==='—'
   el('distribution').hidden=value==='—'
   el('distribution').firstElementChild.style.width=value.startsWith('<')?'0.1%':value
 }).observe(el('number'),{childList:true})

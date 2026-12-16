@@ -1,5 +1,10 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 013](iterations/013.md) · [Live notebook](https://neur0n1-binaudit-hosting.static.hf.space/) 551e2f7
+
+- Rebuilt the inspection, gallery, evidence and report layouts. Signed-out Chrome 158 passed, including mobile widths, 32.6% sample, saved gallery comparisons and PNG export. Design Taste 0 failures and 0 warnings. 19 tests passed. No model changes. Kaggle 0.0 / 10 GPU hours.
+- First synthetic scan took 9.69 s in the public run. Investigate cold loading and check physical phones next.
+
 16 Dec 2026 · [Iteration 012](iterations/012.md) · [Live workspace](https://neur0n1-binaudit-hosting.static.hf.space/) 6634b0d
 
 - Published scan progress, mask switch, navigation and gallery search, saved comparisons, keyboard sorting and motion preferences. Signed-out Chrome 158 passed including 360 px layout and reload. 19 local tests passed. No new training or video. Kaggle 0.0 / 10 GPU hours.

@@ -44,7 +44,14 @@ with sync_playwright() as api:
     print("Opening", opening, flush=True)
     assert page.is_hidden("#confirm")
     page.wait_for_timeout(350)
+    assert page.evaluate(
+        "document.fonts.check('500 16px \"Instrument Sans\"') && document.querySelector('#locationSlot #settings')!==null"
+    )
     page.screenshot(path="runs/new-mask.png")
+    page.set_viewport_size({"width": 390, "height": 844})
+    page.evaluate("window.scrollTo(0,0)")
+    page.screenshot(path="runs/field-mobile.png")
+    page.set_viewport_size({"width": 1280, "height": 980})
     page.click("#maskSwitch")
     assert page.input_value("#compare") == "0"
     page.keyboard.press("Space")
@@ -73,6 +80,8 @@ with sync_playwright() as api:
     page.keyboard.press("End")
     page.check("#check")
     page.click("#save")
+    page.wait_for_timeout(400)
+    assert page.is_visible("#reportSlot #settings")
     page.screenshot(path="runs/report.png")
     with page.expect_download() as d:
         page.click("#download")
