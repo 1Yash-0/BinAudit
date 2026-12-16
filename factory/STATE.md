@@ -1,5 +1,10 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 012](iterations/012.md) · [Live workspace](https://neur0n1-binaudit-hosting.static.hf.space/) 6634b0d
+
+- Published scan progress, mask switch, navigation and gallery search, saved comparisons, keyboard sorting and motion preferences. Signed-out Chrome 158 passed including 360 px layout and reload. 19 local tests passed. No new training or video. Kaggle 0.0 / 10 GPU hours.
+- Independent site with both bin masks and empty controls remains outstanding.
+
 16 Dec 2026 · [Iteration 011](iterations/011.md) · [Live workspace](https://neur0n1-binaudit-hosting.static.hf.space/) aa7062b
 
 - Shipped two-pass wet inference and rebuilt navigation, report styling, gallery and evidence. Rejected guarded DWSD fine-tune. Replayed 24-photo area error 3.81 → 3.63 pp and 47-photo error 4.62 → 4.48 pp. Both organic overlaps improved.

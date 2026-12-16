@@ -43,7 +43,13 @@ with sync_playwright() as api:
     opening = page.inner_text("#number")
     print("Opening", opening, flush=True)
     assert page.is_hidden("#confirm")
+    page.wait_for_timeout(350)
     page.screenshot(path="runs/new-mask.png")
+    page.click("#maskSwitch")
+    assert page.input_value("#compare") == "0"
+    page.keyboard.press("Space")
+    assert page.input_value("#compare") == "100"
+    assert page.is_hidden("#scanStage")
     page.click("#next")
     page.wait_for_function("!field")
     page.screenshot(path="runs/before.png")
@@ -148,7 +154,31 @@ with sync_playwright() as api:
         timeout=90000,
     )
     assert "24 matching" in page.inner_text("#total")
+    page.wait_for_timeout(350)
     page.screenshot(path="runs/gallery-live.png")
+    assert not page.locator("#cases .loading").count()
+    heart = page.locator(".heart").first
+    heart.click()
+    page.click("#onlySaved")
+    assert page.inner_text("#total").startswith("1 ")
+    page.click("#openSearch")
+    page.fill("#query", "1999")
+    assert "No matches" in page.inner_text("#total")
+    page.keyboard.press("Escape")
+    assert page.inner_text("#total").startswith("1 ")
+    page.click("#sortButton")
+    page.keyboard.press("ArrowDown")
+    page.keyboard.press("Enter")
+    assert page.inner_text("#sortButton") == "Biggest gain"
+    page.reload()
+    page.wait_for_selector(".heart")
+    assert "1" in page.inner_text("#onlySaved")
+    page.click("#onlySaved")
+    heart.click()
+    assert "0" in page.inner_text("#onlySaved")
+    page.click("#resetGallery")
+    page.click("#proofTab")
+    page.click("#galleryTab")
     page.locator("#cases figure div").first.click()
     assert page.is_visible("#preview")
     page.keyboard.press("ArrowRight")
@@ -173,7 +203,18 @@ with sync_playwright() as api:
     page.go_forward()
     assert page.is_visible("#gallery")
     page.set_viewport_size({"width": 360, "height": 800})
+    page.emulate_media(reduced_motion="reduce")
+    page.click("#openSearch")
+    page.click("#sortButton")
+    assert page.evaluate(
+        "document.querySelector('#sortList').getBoundingClientRect().right<=innerWidth"
+    )
     page.screenshot(path="runs/gallery-mobile.png")
+    page.keyboard.press("Escape")
+    assert page.is_hidden("#sortList")
+    assert page.evaluate(
+        "getComputedStyle(document.querySelector('.glide')).transitionDuration==='0s'"
+    )
     for tab in ["galleryTab", "proofTab", "floorTab", "scanTab"]:
         page.click("#" + tab)
         assert page.evaluate("document.documentElement.scrollWidth<=360"), tab

@@ -108,6 +108,8 @@ async function scan(wet=false){
   el('wetRun').disabled=el('run').disabled=true
   el('message').textContent='Running the model on this device…'
   el('review').setAttribute('aria-busy','true')
+  const stage=label=>{el('scanStage').hidden=false;el('scanStage').textContent=label}
+  stage(sample?'Preparing scan…':'Checking bin…')
   try{
     ort.env.wasm.numThreads=1
     if(!sample){
@@ -122,6 +124,7 @@ async function scan(wet=false){
     if(wet) wetSession ||= await ort.InferenceSession.create('pyramid.onnx',{executionProviders:['wasm']})
     else session ||= await ort.InferenceSession.create('model.onnx',{executionProviders:['wasm']})
     if(token!==revision) return
+    stage(wet?'Scanning · 1 of 2':'Scanning…')
     const input=new Float32Array(3*320*320)
     for(let i=0;i<102400;i++){
       const offset=(Math.floor(i/320)*1280+(i%320)*2)*4
@@ -135,6 +138,7 @@ async function scan(wet=false){
     if(wet){
       const logits=Object.values(output)[0].data
       // Undo the reflection before combining logits. Both passes use the same frozen weights.
+      stage('Scanning · 2 of 2')
       const reflected=new Float32Array(input.length)
       for(let i=0;i<input.length;i++) reflected[i]=input[i+319-2*(i%320)]
       const second=await wetSession.run({images:new ort.Tensor('float32',reflected,[1,3,320,320])})
@@ -169,7 +173,7 @@ async function scan(wet=false){
   }catch(error){
     console.error(error)
     el('message').textContent='Unable to load the model. Refresh and try again.'
-  }finally{el('review').removeAttribute('aria-busy');el('wetRun').disabled=el('run').disabled=false}
+  }finally{el('scanStage').hidden=true;el('review').removeAttribute('aria-busy');el('wetRun').disabled=el('run').disabled=false}
 }
 const storageKey='binaudit-v1'
 function saved(){
@@ -305,6 +309,7 @@ el('language').onclick=()=>{
 function paint(){
   ctx.putImageData(original,0,0)
   el('wipe').hidden=false
+  el('maskSwitch').setAttribute('aria-checked',Number(el('compare').value)>0)
   const limit=Number(el('compare').value)*6.4
   regions.forEach((value,i)=>{
     const x=i%80*8
