@@ -15,42 +15,106 @@ const locationKey = () => el('block').value+' · Floor '+el('floor').value
 // requested when a source is chosen. Keep one promise per model, including retries.
 let engine
 const sessions=new Map()
+const pins={
+  "runtime": "71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4",
+  "material": "eaf72be532f65cb502150db3b59ace1d27eda931381641bb6d2a19530ce1c0f4"
+}
+const transfers=new Map(),pendingDownloads=new Set()
+function transferStatus(){
+  const count=[...transfers.values()].reduce((a,b)=>a+b,0)
+  el('traffic').hidden=!transfers.size
+  el('traffic').textContent=count?'Downloading · '+(count/1e6).toFixed(1)+' MB':'Preparing scanner…'
+}
 async function bytes(url){
   const response=await fetch(url)
   if(!response.ok)throw Error('Download failed: '+url)
-  return new Uint8Array(await response.arrayBuffer())
+  if(!response.body)return new Uint8Array(await response.arrayBuffer())
+  const reader=response.body.getReader(),chunks=[]
+  let size=0
+  pendingDownloads.add(url)
+  transfers.set(url,0)
+  transferStatus()
+  try{
+    for(;;){
+      const {value,done}=await reader.read()
+      if(done)break
+      chunks.push(value)
+      size+=value.length
+      if(size-transfers.get(url)>128000){transfers.set(url,size);transferStatus()}
+    }
+    const data=new Uint8Array(size)
+    let offset=0
+    for(const chunk of chunks){data.set(chunk,offset);offset+=chunk.length}
+    return data
+  }finally{
+    transfers.set(url,size)
+    pendingDownloads.delete(url)
+    if(!pendingDownloads.size)transfers.clear()
+    transferStatus()
+  }
+}
+async function verified(data,sha){
+  const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',data))
+  return Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('')===sha
+}
+async function cached(name,sha,loader){
+  if(!crypto.subtle)return loader()
+  const key=new URL('./_models/'+name,location.href).href
+  let storage
+  try{
+    storage=await caches.open('binaudit-models-v1')
+    const hit=await storage.match(key)
+    if(hit?.headers.get('X-Model-Hash')===sha){
+      const local=new Uint8Array(await hit.arrayBuffer())
+      if(await verified(local,sha))return local
+    }
+    if(hit)await storage.delete(key)
+  }catch{ /* Private browsing and quota restrictions must not block inference. */ }
+  const raw=await loader()
+  if(!await verified(raw,sha))throw Error('Model checksum mismatch')
+  if(storage){
+    try{await storage.put(key,new Response(raw,{headers:{'X-Model-Hash':sha}}))}catch{}
+  }
+  return raw
+}
+async function unpack(asset){
+  const packed=await bytes(asset)
+  const stream=new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))
+  return new Uint8Array(await new Response(stream).arrayBuffer())
 }
 function runtime(){
   return engine??=(async()=>{
     ort.env.wasm.numThreads=1
-    if(!window.DecompressionStream)return
     try{
-      const packed=await bytes('runtime-gzip.bin')
-      const stream=new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))
-      ort.env.wasm.wasmBinary=new Uint8Array(await new Response(stream).arrayBuffer())
-    }catch{ /* ORT falls back to its original local WASM. */ }
+      ort.env.wasm.wasmBinary=await cached('runtime',pins.runtime,async()=>{
+        if(window.DecompressionStream){
+          try{return await unpack('runtime-gzip.bin')}catch{}
+        }
+        return bytes('ort-wasm-simd-threaded.wasm')
+      })
+    }catch{ /* Use ORT's standard loader when the optional runtime path fails. */ }
   })()
 }
 let packedIndex
 async function weightsFor(name){
-  if(name==='material'||!window.DecompressionStream||!crypto.subtle)return bytes(name+'.onnx')
-  try{
-    packedIndex??=fetch('packed.json').then(r=>r.json())
-    const {asset,sha}=(await packedIndex)[name]
-    const compressed=await bytes(asset)
-    const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'))
-    const grouped=new Uint8Array(await new Response(stream).arrayBuffer())
-    const raw=new Uint8Array(grouped.length)
-    let k=0
-    for(let lane=0;lane<4;lane++){
-      for(let i=lane;i<raw.length;i+=4)raw[i]=grouped[k++]
+  if(name==='material')return cached(name,pins.material,()=>bytes('material.onnx'))
+  packedIndex??=fetch('packed.json').then(r=>r.json())
+  const {asset,sha}=await packedIndex
+    .then(index=>index[name]).catch(()=>{packedIndex=null;return {}})
+  if(!sha)return bytes(name+'.onnx')
+  return cached(name,sha,async()=>{
+    if(window.DecompressionStream){
+      try{
+        const grouped=await unpack(asset)
+        const raw=new Uint8Array(grouped.length)
+        let k=0
+        for(let lane=0;lane<4;lane++)
+          for(let i=lane;i<raw.length;i+=4)raw[i]=grouped[k++]
+        return raw
+      }catch{}
     }
-    const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',raw))
-    if(Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('')!==sha)throw Error('Bad model checksum')
-    return raw
-  }catch{
     return bytes(name+'.onnx')
-  }
+  })
 }
 function model(name){
   if(!sessions.has(name)){

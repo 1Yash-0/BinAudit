@@ -182,3 +182,96 @@ header{padding:0 18px}
 #review #confirm #save{background:var(--accent)}
 #review #confirm #save:hover{background:#942f16}
 }
+
+/* Campus landscape and inspection surface */
+:root{--paper:#f3f6f2;--ink:#103a35;--accent:#b3391b;--rule:#cad8ce}
+body{background:radial-gradient(ellipse at top left,#fff9eb,transparent 54rem),linear-gradient(155deg,#ebf4f1,#f8f8f3 68%);min-height:100vh}
+header{height:74px;background:#ffffffeb;color:var(--ink);border-bottom:1px solid #183c3117}
+header strong{font-size:26px}
+header strong svg{color:var(--accent)}
+header aside,nav button,nav button[aria-current=true]{color:#365c53}
+header nav .glide{background:#d7eee4;border-radius:24px}
+nav:has(.glide) button[aria-current=true]{background:transparent;color:#064c3e}
+nav button:hover{background:#ecf4ef;color:#064c3e;border-radius:24px}
+header :focus-visible{outline-color:#255b9b}
+#scan>.row,#proof>h1,#report>h1,.galleryTitle{
+ background:#ffefd6 url(campus.svg) center bottom/cover no-repeat;
+ border:none;border-radius:18px;padding:26px 36px;margin:22px 0;
+ min-height:150px;display:flex;align-items:center
+}
+#scan>.row{align-items:flex-start;flex-direction:column;justify-content:center}
+#scan h1,#proof>h1,#report>h1,.galleryTitle h1{font:400 42px/1.05 Georgia,serif;letter-spacing:-.05em}
+.capture .upload{border-radius:30px;padding:10px 20px;background:#123f38}
+#scan>.grid{background:#ffffffed;border:1px solid #dce5db;border-radius:20px;padding:22px;box-shadow:0 12px 36px #214a3910;gap:20px}
+#plate{padding-right:0}
+#viewer,#photo{border-radius:13px}
+#viewer:after{opacity:.45}
+#review{border:none;padding:0 10px 0 16px}
+#plate .folio,#review>.folio:first-child{min-height:44px;padding-bottom:10px}
+.folio,#review h2{font:650 17px "Instrument Sans";letter-spacing:-.03em}
+#settings{padding-bottom:22px;border-color:var(--rule)}
+#settings select,#gallery .tools select,#sortButton,#review button,.sources button,.find,#onlySaved{border-radius:10px;border-color:#c9d7ce;background-color:#fbfcfa}
+#settings label{font-size:13px}
+#review #actions #run,#review #save{background:linear-gradient(105deg,#07594c,#107662);color:white;border:0;border-radius:12px}
+#review #actions #run:hover,#review #save:hover{background:#074c40}
+#review #actions #run:disabled{background:#10483d}
+#guide b{font-size:clamp(29px,3vw,39px);max-width:17ch}
+#review:has(#benchmark:not([hidden])) #guide p{display:none}
+#review .row.folio{margin-top:8px}
+#review .note,#measure{border-color:var(--rule)}
+#traffic:not([hidden]){display:block;margin-top:12px;color:#365b50;font-size:14px}
+#gallery .galleryTitle{justify-content:flex-start;align-items:flex-start;flex-flow:column wrap;gap:12px;position:relative}
+#gallery .galleryTitle h1{margin:0}
+#gallery .galleryTitle .find{background:white}
+#gallery #onlySaved{position:absolute;left:300px;bottom:26px}
+#gallery #onlySaved[aria-pressed=true]{background:var(--ink)}
+#gallery #query{width:165px}
+#proof .findings,#report article,#cases article{background:#fff;border:1px solid #d8e2db;border-radius:16px;padding:22px;margin-bottom:20px}
+#gallery .frames div,#card{border-radius:10px}
+#report article{margin:0}
+#report button[aria-current=true]{background:var(--ink)}
+@media(min-width:761px) and (max-width:960px){
+#scan>.row,#proof>h1,#report>h1,.galleryTitle{background-position:32% bottom}
+#gallery #onlySaved{left:275px}
+#plate,#review{padding:0}
+}
+@media(max-width:760px){
+header{height:58px;background:#fff}
+header strong{font-size:23px}
+header nav{background:#fffffff7;box-shadow:0 -1px 14px #103b3518}
+header nav .glide{border-radius:13px}
+#scan>.row,#proof>h1,#report>h1,.galleryTitle{padding:14px;margin:12px 0;background-size:auto 82px;background-position:66% top;background-color:#fff;border-radius:14px;min-height:0}
+#scan>.row{padding:0;gap:0;background-color:transparent}
+#scan>.row h1,#proof>h1,#report>h1,.galleryTitle h1{display:flex;align-items:center;font:400 25px/1 Georgia;letter-spacing:-.04em;min-height:70px;width:100%;padding:0 12px;text-shadow:0 1px #fff6e6;background:linear-gradient(90deg,#fff0d8 0%,#fff0d8ed 28%,transparent 69%)}
+#report>h1,#proof>h1{background:linear-gradient(90deg,#fff0d8 30%,transparent 80%),url(campus.svg) 66% bottom/auto 100%}
+#scan .capture{padding-top:10px;background:var(--paper)}
+#scan .camera,#scan .capture .upload{border-radius:10px;padding:0}
+#scan .camera{background:var(--ink)}
+#scan .capture .upload{background:#fff}
+#scan>.grid{border:0;box-shadow:none;background:none;padding:0;border-radius:0;gap:0}
+#review{padding:0}
+#plate .folio{min-height:28px;padding-bottom:6px}
+#review .note{margin-bottom:6px}
+#gallery .galleryTitle{padding:0 0 8px;gap:8px;background: url(campus.svg) 66% top/auto 70px no-repeat}
+#gallery #onlySaved{left:auto;right:0;bottom:8px}
+#gallery #query{width:40vw}
+#gallery #cases article,#proof .findings,#report article{padding:12px}
+#review #actions #run{min-height:46px}
+#scan:has(#wipe:not([hidden])) #review #actions #run{color:var(--ink);background:transparent;border:1px solid var(--rule)}
+}
+#gallery .galleryTitle{display:grid;grid-template-columns:max-content max-content;align-content:center;justify-content:start;gap:12px;min-height:150px}
+#gallery .galleryTitle h1{grid-column:1/-1}
+#gallery #onlySaved{position:static;justify-self:start}
+#gallery .find{justify-self:start}
+#gallery .galleryTitle:has(#query[hidden]){grid-template-columns:46px max-content}
+#scan .capture .upload{transition:none}
+#scan #actions:has(#traffic:not([hidden])) #traffic{font-size:13px;font-variant-numeric:tabular-nums;color:#305446}
+@media(max-width:760px){
+#gallery .galleryTitle,#gallery .galleryTitle:has(#query[hidden]){grid-template-columns:1fr auto;min-height:0;gap:8px}
+#gallery .galleryTitle h1,#scan>.row h1{background:linear-gradient(90deg,#fff0d8 16%,#fff0d8f2 48%,transparent 76%)}
+#scan .capture .upload{background:white;color:#103a35}
+#gallery #query{width:min(40vw,160px)}
+#scan #guide b{font-size:24px}
+#scan #plate .folio{font-size:14px}
+#proof>h1,#report>h1{font-size:23px;background:linear-gradient(90deg,#fff0d8 50%,transparent 84%),url(campus.svg) 66% bottom/auto 100%}
+}

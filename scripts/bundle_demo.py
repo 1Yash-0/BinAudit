@@ -33,6 +33,7 @@ with ZipFile(dest, "w", ZIP_DEFLATED) as archive:
             assert path.suffix in {
                 "",
                 ".bin",
+                ".svg",
                 ".ttf",
                 ".css",
                 ".js",

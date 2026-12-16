@@ -12,6 +12,12 @@ To rebuild the release assets, run python scripts/compress_runtime.py after copy
 
 Run python scripts/time_scan.py LABEL after scripts/check_ui.py has built runs/probe.png. Each run uses three pairs of fresh signed-out Chrome contexts. The fixture enters via the photo input and excludes time spent taking the picture. Measurements depend on the network and do not represent physical phone hardware.
 
+## Repeat visits
+
+The browser keeps verified model and runtime bytes in Cache Storage under binaudit-models-v1. The wet path uses about 40 MB of local storage. Models for other scan types are saved only when requested. Photos never enter this cache. A changed digest or corrupt entry triggers a replacement. Clearing site data, private browsing, storage eviction and changing browser profiles can all require another download. The HTML, manifest and other site assets still need a connection.
+
+Run python scripts/repeat_visit.py LABEL normal and repeat with slow. The script opens the public app in a fresh context, then closes and reopens the tab twice without changing the profile. Slow uses Chrome network emulation with 3 Mbps down, 1 Mbps up and 150 ms latency. Each new tab must recreate the inference session. Model transfer counters cover binary weights and the WASM runtime, excluding the HTML, manifest and interface assets.
+
 ## Two-pass wet scanner
 
 Wet uploads now use the same EfficientNet-B0 weights twice. We reverse the horizontal reflection of the second output and add the logits before class selection. A guarded DWSD training run failed the development overlap requirements for organic and contaminant masks and was rejected. On six development photos, a horizontal reflection improved both overlaps and area error. We fixed this choice before the new PackWISE evaluation.

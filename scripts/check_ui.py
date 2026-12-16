@@ -59,6 +59,7 @@ with sync_playwright() as api:
     page.screenshot(path="runs/new-mask.png")
     page.set_viewport_size({"width": 390, "height": 844})
     page.evaluate("window.scrollTo(0,0)")
+    page.wait_for_timeout(350)
     page.screenshot(path="runs/field-mobile.png")
     page.set_viewport_size({"width": 1280, "height": 980})
     page.click("#maskSwitch")
@@ -257,6 +258,33 @@ with sync_playwright() as api:
         assert name + ".onnx" not in weights and any(
             asset.startswith(name + "-") for asset in weights
         )
+    # A reloaded tab must reuse all three wet-scan assets.
+    assert weights.count("runtime-gzip.bin") == 1
+    for prefix in ("occupancy-", "pyramid-"):
+        assert sum(f.startswith(prefix) for f in weights) == 1
+    assert (
+        page.evaluate("""async()=>{
+        const storage=await caches.open('binaudit-models-v1')
+        const paths=(await storage.keys()).map(k=>k.url.split('/').pop()).sort()
+        return paths.join(',')
+    }""")
+        == "material,model,occupancy,pyramid,runtime"
+    )
+    if url == "https://demo.test/":
+        assert page.evaluate("""async()=>{
+          const storage=await caches.open('binaudit-models-v1')
+          const path=new URL('./_models/pyramid',location.href)
+          const response=await storage.match(path)
+          await storage.put(path,new Response('broken',{headers:response.headers}))
+          const recovered=await weightsFor('pyramid')
+          const hash=response.headers.get('X-Model-Hash')
+          if(!await verified(recovered,hash))return false
+          const originalOpen=caches.open
+          try{
+            caches.open=()=>Promise.reject(new Error('Blocked'))
+            return await verified(await weightsFor('pyramid'),hash)
+          }finally{caches.open=originalOpen}
+        }""")
     assert not errors, errors
     results = {
         "url": url,

@@ -1,5 +1,7 @@
-# Field notebook
+# Campus inspection
 
-A photograph and an inspection sheet share a 12-column, 1100 px desktop grid. The first seven columns hold the photograph and the other five hold location, correction and measurement. On phones the photograph leads into the controls and sample choices follow the review. Navigation moves from the masthead to the bottom edge.
+A lightweight illustrated campus panorama anchors the capture, report, evidence and gallery views. The warm sky provides a quiet background for the title. Preserve the full contrast of the uploaded photograph and leave its colors untouched. On phones keep the landscape shallow so camera and file actions stay near the top.
 
-Use Instrument Sans for controls and Georgia for editorial headings. Paper #f6f6f3, ink #172623 and vermilion #b83919 distinguish the scan action from ordinary controls. Keep mask colors consistent across views. Thin rules separate entries. Align all four gallery views by crop and caption. Keep the photo still during editing and honor reduced motion.
+The desktop inspection sheet pairs a large photo with location settings and the next sorting action. On phones the mask controls, score and save action follow the photo. Use the green action button for scanning and keep orange and green consistent for misplaced and correct waste. Download progress shows actual transferred bytes while the models load. Avoid showing a percentage without a known total.
+
+Instrument Sans handles controls and Georgia handles the main editorial headings. Keep motion on the controls, never the review mask. Honor reduced motion.

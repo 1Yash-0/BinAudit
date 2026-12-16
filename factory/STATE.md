@@ -1,5 +1,10 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 015](iterations/015.md) · [Live campus layout](https://neur0n1-binaudit-hosting.static.hf.space/) 774b997
+
+- Persistent verified model cache. Two return visits averaged 18.55 → 2.03 s unthrottled and 79.90 → 6.67 s at 3 Mbps. No repeat weight or WASM transfers. First slow visit still 81.36 s. Test physical phones and smaller first-download models next.
+- New campus panorama and responsive styling. 19 unit tests passed. Local corruption and blocked-storage checks passed. No training. Kaggle GPU 0.0 / 10 h.
+
 16 Dec 2026 · [Iteration 014](iterations/014.md) · [Live scanner](https://neur0n1-binaudit-hosting.static.hf.space/) 35214de
 
 - Wet upload tap-to-mask median 12.85 → 9.03 s, synthetic 7.47 → 3.58 s. Three fresh signed-out Chrome contexts per case per release. Worst final wet tap 22.95 s. Network variability remains high.
