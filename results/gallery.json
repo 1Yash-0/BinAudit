@@ -241,6 +241,15 @@
           "wet_inter": 5916,
           "wet_union": 6109
         },
+        "mirror": {
+          "score": 1.7007358953393295,
+          "inter": 0,
+          "union": 104,
+          "background": 95,
+          "bg_total": 374,
+          "wet_inter": 5918,
+          "wet_union": 6119
+        },
         "image": "gallery/fresh-2024-01-20.webp"
       },
       {
@@ -274,6 +283,15 @@
           "bg_total": 5027,
           "wet_inter": 1329,
           "wet_union": 1455
+        },
+        "mirror": {
+          "score": 1.6140350877192982,
+          "inter": 0,
+          "union": 23,
+          "background": 81,
+          "bg_total": 5027,
+          "wet_inter": 1323,
+          "wet_union": 1452
         },
         "image": "gallery/fresh-2024-01-21.webp"
       },
@@ -309,6 +327,15 @@
           "wet_inter": 1301,
           "wet_union": 1514
         },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 165,
+          "bg_total": 5086,
+          "wet_inter": 1297,
+          "wet_union": 1479
+        },
         "image": "gallery/fresh-2024-01-22.webp"
       },
       {
@@ -342,6 +369,15 @@
           "bg_total": 3208,
           "wet_inter": 3095,
           "wet_union": 3257
+        },
+        "mirror": {
+          "score": 1.4660012476606363,
+          "inter": 0,
+          "union": 62,
+          "background": 73,
+          "bg_total": 3208,
+          "wet_inter": 3081,
+          "wet_union": 3255
         },
         "image": "gallery/fresh-2024-01-24.webp"
       },
@@ -377,6 +413,15 @@
           "wet_inter": 4059,
           "wet_union": 4383
         },
+        "mirror": {
+          "score": 3.5414725069897486,
+          "inter": 0,
+          "union": 152,
+          "background": 59,
+          "bg_total": 2076,
+          "wet_inter": 4083,
+          "wet_union": 4381
+        },
         "image": "gallery/fresh-2024-01-26.webp"
       },
       {
@@ -410,6 +455,15 @@
           "bg_total": 1991,
           "wet_inter": 4341,
           "wet_union": 4464
+        },
+        "mirror": {
+          "score": 0.18198362147406733,
+          "inter": 0,
+          "union": 8,
+          "background": 51,
+          "bg_total": 1991,
+          "wet_inter": 4337,
+          "wet_union": 4460
         },
         "image": "gallery/fresh-2024-01-27.webp"
       },
@@ -445,6 +499,15 @@
           "wet_inter": 2570,
           "wet_union": 2671
         },
+        "mirror": {
+          "score": 0.07535795026375283,
+          "inter": 2,
+          "union": 18,
+          "background": 67,
+          "bg_total": 3791,
+          "wet_inter": 2569,
+          "wet_union": 2674
+        },
         "image": "gallery/fresh-2024-01-29.webp"
       },
       {
@@ -478,6 +541,15 @@
           "bg_total": 3730,
           "wet_inter": 2568,
           "wet_union": 2700
+        },
+        "mirror": {
+          "score": 2.326440177252585,
+          "inter": 31,
+          "union": 78,
+          "background": 67,
+          "bg_total": 3730,
+          "wet_inter": 2563,
+          "wet_union": 2706
         },
         "image": "gallery/fresh-2024-01-30.webp"
       },
@@ -513,6 +585,15 @@
           "wet_inter": 2719,
           "wet_union": 2910
         },
+        "mirror": {
+          "score": 6.313049137650505,
+          "inter": 192,
+          "union": 264,
+          "background": 115,
+          "bg_total": 3393,
+          "wet_inter": 2717,
+          "wet_union": 2907
+        },
         "image": "gallery/fresh-2024-02-01.webp"
       },
       {
@@ -546,6 +627,15 @@
           "bg_total": 3241,
           "wet_inter": 975,
           "wet_union": 1417
+        },
+        "mirror": {
+          "score": 66.02584305074062,
+          "inter": 1717,
+          "union": 2220,
+          "background": 99,
+          "bg_total": 3241,
+          "wet_inter": 968,
+          "wet_union": 1427
         },
         "image": "gallery/fresh-2024-02-03.webp"
       },
@@ -581,6 +671,15 @@
           "wet_inter": 3323,
           "wet_union": 3814
         },
+        "mirror": {
+          "score": 0.6033578174186779,
+          "inter": 8,
+          "union": 268,
+          "background": 215,
+          "bg_total": 2784,
+          "wet_inter": 3348,
+          "wet_union": 3804
+        },
         "image": "gallery/fresh-2024-02-04.webp"
       },
       {
@@ -615,6 +714,15 @@
           "wet_inter": 2737,
           "wet_union": 3437
         },
+        "mirror": {
+          "score": 11.264245958123508,
+          "inter": 363,
+          "union": 954,
+          "background": 139,
+          "bg_total": 2699,
+          "wet_inter": 2736,
+          "wet_union": 3421
+        },
         "image": "gallery/fresh-2024-02-05.webp"
       },
       {
@@ -647,6 +755,15 @@
           "background": 103,
           "bg_total": 3801,
           "wet_inter": 1165,
+          "wet_union": 1464
+        },
+        "mirror": {
+          "score": 47.980369950924874,
+          "inter": 1205,
+          "union": 1418,
+          "background": 112,
+          "bg_total": 3801,
+          "wet_inter": 1161,
           "wet_union": 1464
         },
         "image": "gallery/fresh-2024-02-20.webp"
@@ -683,6 +800,15 @@
           "wet_inter": 400,
           "wet_union": 1008
         },
+        "mirror": {
+          "score": 80.0588668138337,
+          "inter": 3039,
+          "union": 3938,
+          "background": 105,
+          "bg_total": 2137,
+          "wet_inter": 396,
+          "wet_union": 967
+        },
         "image": "gallery/fresh-2024-02-21.webp"
       },
       {
@@ -716,6 +842,15 @@
           "bg_total": 1121,
           "wet_inter": 1555,
           "wet_union": 1786
+        },
+        "mirror": {
+          "score": 69.42604856512142,
+          "inter": 3601,
+          "union": 3784,
+          "background": 178,
+          "bg_total": 1121,
+          "wet_inter": 1547,
+          "wet_union": 1783
         },
         "image": "gallery/fresh-2024-02-22.webp"
       },
@@ -751,6 +886,15 @@
           "wet_inter": 5092,
           "wet_union": 6349
         },
+        "mirror": {
+          "score": 19.608763693270735,
+          "inter": 33,
+          "union": 1253,
+          "background": 15,
+          "bg_total": 25,
+          "wet_inter": 5132,
+          "wet_union": 6347
+        },
         "image": "gallery/fresh-2024-03-01.webp"
       },
       {
@@ -785,6 +929,15 @@
           "wet_inter": 387,
           "wet_union": 508
         },
+        "mirror": {
+          "score": 14.586994727592268,
+          "inter": 0,
+          "union": 83,
+          "background": 185,
+          "bg_total": 5989,
+          "wet_inter": 384,
+          "wet_union": 513
+        },
         "image": "gallery/fresh-2024-03-12.webp"
       },
       {
@@ -815,6 +968,15 @@
           "inter": 2500,
           "union": 2730,
           "background": 198,
+          "bg_total": 3868,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "mirror": {
+          "score": 100.0,
+          "inter": 2507,
+          "union": 2731,
+          "background": 199,
           "bg_total": 3868,
           "wet_inter": 0,
           "wet_union": 0
@@ -853,6 +1015,15 @@
           "wet_inter": 1946,
           "wet_union": 2142
         },
+        "mirror": {
+          "score": 24.97261774370208,
+          "inter": 529,
+          "union": 893,
+          "background": 117,
+          "bg_total": 3641,
+          "wet_inter": 1939,
+          "wet_union": 2137
+        },
         "image": "gallery/fresh-2024-03-19.webp"
       },
       {
@@ -887,6 +1058,15 @@
           "wet_inter": 3177,
           "wet_union": 3353
         },
+        "mirror": {
+          "score": 4.600058599472605,
+          "inter": 76,
+          "union": 188,
+          "background": 87,
+          "bg_total": 3029,
+          "wet_inter": 3170,
+          "wet_union": 3350
+        },
         "image": "gallery/fresh-2024-03-20.webp"
       },
       {
@@ -919,6 +1099,15 @@
           "background": 51,
           "bg_total": 2450,
           "wet_inter": 2905,
+          "wet_union": 3239
+        },
+        "mirror": {
+          "score": 22.295414238662275,
+          "inter": 740,
+          "union": 1017,
+          "background": 58,
+          "bg_total": 2450,
+          "wet_inter": 2901,
           "wet_union": 3239
         },
         "image": "gallery/fresh-2024-03-22.webp"
@@ -955,6 +1144,15 @@
           "wet_inter": 3945,
           "wet_union": 4429
         },
+        "mirror": {
+          "score": 15.412547912043575,
+          "inter": 550,
+          "union": 972,
+          "background": 55,
+          "bg_total": 1432,
+          "wet_inter": 3960,
+          "wet_union": 4443
+        },
         "image": "gallery/fresh-2024-03-24.webp"
       },
       {
@@ -988,6 +1186,15 @@
           "bg_total": 5453,
           "wet_inter": 938,
           "wet_union": 1074
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 134,
+          "bg_total": 5453,
+          "wet_inter": 937,
+          "wet_union": 1081
         },
         "image": "gallery/fresh-2024-04-16.webp"
       },
@@ -1023,6 +1230,15 @@
           "wet_inter": 2408,
           "wet_union": 2547
         },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 67,
+          "bg_total": 3919,
+          "wet_inter": 2413,
+          "wet_union": 2548
+        },
         "image": "gallery/fresh-2024-04-23.webp"
       }
     ],
@@ -1056,6 +1272,16 @@
         "iou": 0.7110698764588115,
         "wet_iou": 0.8912766924125397,
         "background_rate": 0.03472699118023295
+      },
+      "mirror": {
+        "mae": 3.633589668861026,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.714362639514392,
+        "wet_iou": 0.8927028215352426,
+        "background_rate": 0.03417491415875581
       }
     }
   },
@@ -1093,6 +1319,15 @@
           "wet_inter": 0,
           "wet_union": 439
         },
+        "mirror": {
+          "score": 20.107719928186714,
+          "inter": 0,
+          "union": 112,
+          "background": 557,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 445
+        },
         "image": "gallery/replay-2024-01-08.webp"
       },
       {
@@ -1126,6 +1361,15 @@
           "bg_total": 4574,
           "wet_inter": 1806,
           "wet_union": 1995
+        },
+        "mirror": {
+          "score": 2.359882005899705,
+          "inter": 0,
+          "union": 50,
+          "background": 225,
+          "bg_total": 4574,
+          "wet_inter": 1806,
+          "wet_union": 2004
         },
         "image": "gallery/replay-2024-01-09.webp"
       },
@@ -1161,6 +1405,15 @@
           "wet_inter": 2760,
           "wet_union": 2947
         },
+        "mirror": {
+          "score": 3.5046728971962615,
+          "inter": 65,
+          "union": 174,
+          "background": 72,
+          "bg_total": 3451,
+          "wet_inter": 2757,
+          "wet_union": 2949
+        },
         "image": "gallery/replay-2024-01-10.webp"
       },
       {
@@ -1194,6 +1447,15 @@
           "bg_total": 3384,
           "wet_inter": 2854,
           "wet_union": 3041
+        },
+        "mirror": {
+          "score": 0.9003001000333445,
+          "inter": 10,
+          "union": 101,
+          "background": 49,
+          "bg_total": 3384,
+          "wet_inter": 2859,
+          "wet_union": 3045
         },
         "image": "gallery/replay-2024-01-11.webp"
       },
@@ -1229,6 +1491,15 @@
           "wet_inter": 2928,
           "wet_union": 3156
         },
+        "mirror": {
+          "score": 3.0215364834458374,
+          "inter": 8,
+          "union": 117,
+          "background": 34,
+          "bg_total": 3250,
+          "wet_inter": 2968,
+          "wet_union": 3168
+        },
         "image": "gallery/replay-2024-01-12.webp"
       },
       {
@@ -1262,6 +1533,15 @@
           "bg_total": 1891,
           "wet_inter": 3679,
           "wet_union": 4425
+        },
+        "mirror": {
+          "score": 11.963390716931793,
+          "inter": 204,
+          "union": 774,
+          "background": 133,
+          "bg_total": 1891,
+          "wet_inter": 3691,
+          "wet_union": 4429
         },
         "image": "gallery/replay-2024-01-13.webp"
       },
@@ -1297,6 +1577,15 @@
           "wet_inter": 5249,
           "wet_union": 5972
         },
+        "mirror": {
+          "score": 6.200873362445415,
+          "inter": 31,
+          "union": 357,
+          "background": 57,
+          "bg_total": 464,
+          "wet_inter": 5311,
+          "wet_union": 5962
+        },
         "image": "gallery/replay-2024-01-14.webp"
       },
       {
@@ -1329,6 +1618,15 @@
           "background": 91,
           "bg_total": 4751,
           "wet_inter": 1626,
+          "wet_union": 1740
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 91,
+          "bg_total": 4751,
+          "wet_inter": 1627,
           "wet_union": 1740
         },
         "image": "gallery/replay-2024-01-15.webp"
@@ -1365,6 +1663,15 @@
           "wet_inter": 3634,
           "wet_union": 3984
         },
+        "mirror": {
+          "score": 2.4785027819929186,
+          "inter": 0,
+          "union": 98,
+          "background": 227,
+          "bg_total": 2641,
+          "wet_inter": 3630,
+          "wet_union": 3985
+        },
         "image": "gallery/replay-2024-01-16.webp"
       },
       {
@@ -1398,6 +1705,15 @@
           "bg_total": 806,
           "wet_inter": 5456,
           "wet_union": 5703
+        },
+        "mirror": {
+          "score": 0.6884377758164166,
+          "inter": 0,
+          "union": 86,
+          "background": 108,
+          "bg_total": 806,
+          "wet_inter": 5474,
+          "wet_union": 5699
         },
         "image": "gallery/replay-2024-01-17.webp"
       },
@@ -1433,6 +1749,15 @@
           "wet_inter": 5525,
           "wet_union": 5999
         },
+        "mirror": {
+          "score": 5.558337506259389,
+          "inter": 29,
+          "union": 372,
+          "background": 68,
+          "bg_total": 454,
+          "wet_inter": 5551,
+          "wet_union": 5985
+        },
         "image": "gallery/replay-2024-01-18.webp"
       },
       {
@@ -1466,6 +1791,15 @@
           "bg_total": 422,
           "wet_inter": 5748,
           "wet_union": 6053
+        },
+        "mirror": {
+          "score": 3.1612048990400528,
+          "inter": 0,
+          "union": 208,
+          "background": 79,
+          "bg_total": 422,
+          "wet_inter": 5758,
+          "wet_union": 6054
         },
         "image": "gallery/replay-2024-01-19.webp"
       },
@@ -1501,6 +1835,15 @@
           "wet_inter": 5919,
           "wet_union": 6104
         },
+        "mirror": {
+          "score": 1.9498607242339834,
+          "inter": 0,
+          "union": 128,
+          "background": 81,
+          "bg_total": 373,
+          "wet_inter": 5895,
+          "wet_union": 6107
+        },
         "image": "gallery/replay-2024-01-20.webp"
       },
       {
@@ -1534,6 +1877,15 @@
           "bg_total": 5710,
           "wet_inter": 670,
           "wet_union": 764
+        },
+        "mirror": {
+          "score": 3.306878306878307,
+          "inter": 0,
+          "union": 25,
+          "background": 88,
+          "bg_total": 5710,
+          "wet_inter": 663,
+          "wet_union": 758
         },
         "image": "gallery/replay-2024-01-21.webp"
       },
@@ -1569,6 +1921,15 @@
           "wet_inter": 158,
           "wet_union": 1324
         },
+        "mirror": {
+          "score": 34.48275862068966,
+          "inter": 717,
+          "union": 1889,
+          "background": 79,
+          "bg_total": 4353,
+          "wet_inter": 158,
+          "wet_union": 1371
+        },
         "image": "gallery/replay-2024-01-22.webp"
       },
       {
@@ -1602,6 +1963,15 @@
           "bg_total": 3836,
           "wet_inter": 2483,
           "wet_union": 2649
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 47,
+          "background": 83,
+          "bg_total": 3836,
+          "wet_inter": 2477,
+          "wet_union": 2647
         },
         "image": "gallery/replay-2024-01-23.webp"
       },
@@ -1637,6 +2007,15 @@
           "wet_inter": 3119,
           "wet_union": 3237
         },
+        "mirror": {
+          "score": 0.4086765168186105,
+          "inter": 0,
+          "union": 24,
+          "background": 45,
+          "bg_total": 3209,
+          "wet_inter": 3114,
+          "wet_union": 3234
+        },
         "image": "gallery/replay-2024-01-24.webp"
       },
       {
@@ -1670,6 +2049,15 @@
           "bg_total": 3219,
           "wet_inter": 3055,
           "wet_union": 3232
+        },
+        "mirror": {
+          "score": 0.7310870947234583,
+          "inter": 0,
+          "union": 36,
+          "background": 47,
+          "bg_total": 3219,
+          "wet_inter": 3064,
+          "wet_union": 3227
         },
         "image": "gallery/replay-2024-01-25.webp"
       },
@@ -1705,6 +2093,15 @@
           "wet_inter": 3543,
           "wet_union": 3693
         },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 76,
+          "bg_total": 2778,
+          "wet_inter": 3543,
+          "wet_union": 3698
+        },
         "image": "gallery/replay-2024-01-26.webp"
       },
       {
@@ -1738,6 +2135,15 @@
           "bg_total": 2130,
           "wet_inter": 4050,
           "wet_union": 4365
+        },
+        "mirror": {
+          "score": 3.5772357723577235,
+          "inter": 0,
+          "union": 154,
+          "background": 87,
+          "bg_total": 2130,
+          "wet_inter": 4064,
+          "wet_union": 4357
         },
         "image": "gallery/replay-2024-01-27.webp"
       },
@@ -1773,6 +2179,15 @@
           "wet_inter": 4425,
           "wet_union": 4875
         },
+        "mirror": {
+          "score": 6.400665004156276,
+          "inter": 0,
+          "union": 308,
+          "background": 81,
+          "bg_total": 1615,
+          "wet_inter": 4425,
+          "wet_union": 4864
+        },
         "image": "gallery/replay-2024-01-28.webp"
       },
       {
@@ -1806,6 +2221,15 @@
           "bg_total": 3832,
           "wet_inter": 2538,
           "wet_union": 2645
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 84,
+          "bg_total": 3832,
+          "wet_inter": 2539,
+          "wet_union": 2652
         },
         "image": "gallery/replay-2024-01-29.webp"
       },
@@ -1841,6 +2265,15 @@
           "wet_inter": 2577,
           "wet_union": 2680
         },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 16,
+          "background": 64,
+          "bg_total": 3779,
+          "wet_inter": 2577,
+          "wet_union": 2685
+        },
         "image": "gallery/replay-2024-01-30.webp"
       },
       {
@@ -1874,6 +2307,15 @@
           "bg_total": 3678,
           "wet_inter": 2623,
           "wet_union": 2747
+        },
+        "mirror": {
+          "score": 1.5322874863188618,
+          "inter": 29,
+          "union": 57,
+          "background": 57,
+          "bg_total": 3678,
+          "wet_inter": 2627,
+          "wet_union": 2750
         },
         "image": "gallery/replay-2024-01-31.webp"
       },
@@ -1909,6 +2351,15 @@
           "wet_inter": 1100,
           "wet_union": 1365
         },
+        "mirror": {
+          "score": 63.095956547978275,
+          "inter": 1912,
+          "union": 2258,
+          "background": 100,
+          "bg_total": 3073,
+          "wet_inter": 1107,
+          "wet_union": 1364
+        },
         "image": "gallery/replay-2024-02-01.webp"
       },
       {
@@ -1942,6 +2393,15 @@
           "bg_total": 3433,
           "wet_inter": 2647,
           "wet_union": 2937
+        },
+        "mirror": {
+          "score": 0.7554945054945055,
+          "inter": 22,
+          "union": 283,
+          "background": 78,
+          "bg_total": 3433,
+          "wet_inter": 2644,
+          "wet_union": 2930
         },
         "image": "gallery/replay-2024-02-02.webp"
       },
@@ -1977,6 +2437,15 @@
           "wet_inter": 529,
           "wet_union": 911
         },
+        "mirror": {
+          "score": 82.3529411764706,
+          "inter": 2346,
+          "union": 2779,
+          "background": 82,
+          "bg_total": 3133,
+          "wet_inter": 518,
+          "wet_union": 905
+        },
         "image": "gallery/replay-2024-02-03.webp"
       },
       {
@@ -2010,6 +2479,15 @@
           "bg_total": 3139,
           "wet_inter": 1989,
           "wet_union": 2934
+        },
+        "mirror": {
+          "score": 24.778761061946902,
+          "inter": 379,
+          "union": 1250,
+          "background": 122,
+          "bg_total": 3139,
+          "wet_inter": 2017,
+          "wet_union": 2892
         },
         "image": "gallery/replay-2024-02-04.webp"
       },
@@ -2045,6 +2523,15 @@
           "wet_inter": 3281,
           "wet_union": 3749
         },
+        "mirror": {
+          "score": 1.876172607879925,
+          "inter": 54,
+          "union": 249,
+          "background": 221,
+          "bg_total": 2841,
+          "wet_inter": 3286,
+          "wet_union": 3701
+        },
         "image": "gallery/replay-2024-02-05.webp"
       },
       {
@@ -2078,6 +2565,15 @@
           "bg_total": 3758,
           "wet_inter": 1208,
           "wet_union": 1444
+        },
+        "mirror": {
+          "score": 48.974451241453764,
+          "inter": 1297,
+          "union": 1441,
+          "background": 164,
+          "bg_total": 3758,
+          "wet_inter": 1219,
+          "wet_union": 1464
         },
         "image": "gallery/replay-2024-02-20.webp"
       },
@@ -2113,6 +2609,15 @@
           "wet_inter": 1274,
           "wet_union": 1594
         },
+        "mirror": {
+          "score": 35.6472029399755,
+          "inter": 867,
+          "union": 1141,
+          "background": 103,
+          "bg_total": 3948,
+          "wet_inter": 1273,
+          "wet_union": 1620
+        },
         "image": "gallery/replay-2024-02-21.webp"
       },
       {
@@ -2147,6 +2652,15 @@
           "wet_inter": 1755,
           "wet_union": 2340
         },
+        "mirror": {
+          "score": 44.767150726089135,
+          "inter": 1637,
+          "union": 2343,
+          "background": 139,
+          "bg_total": 2344,
+          "wet_inter": 1750,
+          "wet_union": 2320
+        },
         "image": "gallery/replay-2024-02-22.webp"
       },
       {
@@ -2179,6 +2693,15 @@
           "background": 8,
           "bg_total": 8,
           "wet_inter": 5877,
+          "wet_union": 6400
+        },
+        "mirror": {
+          "score": 8.652792990142387,
+          "inter": 0,
+          "union": 553,
+          "background": 8,
+          "bg_total": 8,
+          "wet_inter": 5830,
           "wet_union": 6400
         },
         "image": "gallery/replay-2024-03-01.webp"
@@ -2215,6 +2738,15 @@
           "wet_inter": 0,
           "wet_union": 23
         },
+        "mirror": {
+          "score": 98.53658536585365,
+          "inter": 0,
+          "union": 404,
+          "background": 410,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 6
+        },
         "image": "gallery/replay-2024-03-12.webp"
       },
       {
@@ -2248,6 +2780,15 @@
           "bg_total": 6400,
           "wet_inter": 0,
           "wet_union": 6
+        },
+        "mirror": {
+          "score": 92.72727272727273,
+          "inter": 0,
+          "union": 51,
+          "background": 55,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 4
         },
         "image": "gallery/replay-2024-03-17.webp"
       },
@@ -2283,6 +2824,15 @@
           "wet_inter": 1052,
           "wet_union": 1260
         },
+        "mirror": {
+          "score": 58.0585402000741,
+          "inter": 1389,
+          "union": 1702,
+          "background": 58,
+          "bg_total": 3688,
+          "wet_inter": 1058,
+          "wet_union": 1262
+        },
         "image": "gallery/replay-2024-03-19.webp"
       },
       {
@@ -2316,6 +2866,15 @@
           "bg_total": 3411,
           "wet_inter": 2294,
           "wet_union": 2799
+        },
+        "mirror": {
+          "score": 22.958346999016072,
+          "inter": 219,
+          "union": 720,
+          "background": 90,
+          "bg_total": 3411,
+          "wet_inter": 2297,
+          "wet_union": 2802
         },
         "image": "gallery/replay-2024-03-20.webp"
       },
@@ -2351,6 +2910,15 @@
           "wet_inter": 3137,
           "wet_union": 3310
         },
+        "mirror": {
+          "score": 5.778301886792453,
+          "inter": 89,
+          "union": 214,
+          "background": 76,
+          "bg_total": 3046,
+          "wet_inter": 3134,
+          "wet_union": 3309
+        },
         "image": "gallery/replay-2024-03-21.webp"
       },
       {
@@ -2384,6 +2952,15 @@
           "bg_total": 2810,
           "wet_inter": 1650,
           "wet_union": 1896
+        },
+        "mirror": {
+          "score": 52.61121856866538,
+          "inter": 1724,
+          "union": 1983,
+          "background": 95,
+          "bg_total": 2810,
+          "wet_inter": 1627,
+          "wet_union": 1875
         },
         "image": "gallery/replay-2024-03-22.webp"
       },
@@ -2419,6 +2996,15 @@
           "wet_inter": 3198,
           "wet_union": 3646
         },
+        "mirror": {
+          "score": 13.39820359281437,
+          "inter": 456,
+          "union": 735,
+          "background": 78,
+          "bg_total": 2344,
+          "wet_inter": 3218,
+          "wet_union": 3655
+        },
         "image": "gallery/replay-2024-03-23.webp"
       },
       {
@@ -2452,6 +3038,15 @@
           "bg_total": 2244,
           "wet_inter": 1251,
           "wet_union": 1727
+        },
+        "mirror": {
+          "score": 65.42147947898746,
+          "inter": 2408,
+          "union": 2792,
+          "background": 50,
+          "bg_total": 2244,
+          "wet_inter": 1290,
+          "wet_union": 1735
         },
         "image": "gallery/replay-2024-03-24.webp"
       },
@@ -2487,6 +3082,15 @@
           "wet_inter": 0,
           "wet_union": 2
         },
+        "mirror": {
+          "score": 98.80952380952381,
+          "inter": 0,
+          "union": 83,
+          "background": 84,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 1
+        },
         "image": "gallery/replay-2024-04-12.webp"
       },
       {
@@ -2520,6 +3124,15 @@
           "bg_total": 6400,
           "wet_inter": 0,
           "wet_union": 30
+        },
+        "mirror": {
+          "score": 34.21052631578947,
+          "inter": 0,
+          "union": 13,
+          "background": 38,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 25
         },
         "image": "gallery/replay-2024-04-15.webp"
       },
@@ -2555,6 +3168,15 @@
           "wet_inter": 0,
           "wet_union": 2
         },
+        "mirror": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 92,
+          "background": 92,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
         "image": "gallery/replay-2024-04-16.webp"
       },
       {
@@ -2588,6 +3210,15 @@
           "bg_total": 5240,
           "wet_inter": 515,
           "wet_union": 592
+        },
+        "mirror": {
+          "score": 60.46841731724627,
+          "inter": 607,
+          "union": 858,
+          "background": 251,
+          "bg_total": 5240,
+          "wet_inter": 514,
+          "wet_union": 590
         },
         "image": "gallery/replay-2024-04-18.webp"
       },
@@ -2623,6 +3254,15 @@
           "wet_inter": 821,
           "wet_union": 980
         },
+        "mirror": {
+          "score": 32.64580369843528,
+          "inter": 366,
+          "union": 506,
+          "background": 155,
+          "bg_total": 5136,
+          "wet_inter": 824,
+          "wet_union": 974
+        },
         "image": "gallery/replay-2024-04-19.webp"
       },
       {
@@ -2656,6 +3296,15 @@
           "bg_total": 4440,
           "wet_inter": 1887,
           "wet_union": 2039
+        },
+        "mirror": {
+          "score": 2.814167879670063,
+          "inter": 10,
+          "union": 79,
+          "background": 141,
+          "bg_total": 4440,
+          "wet_inter": 1889,
+          "wet_union": 2043
         },
         "image": "gallery/replay-2024-04-21.webp"
       },
@@ -2691,6 +3340,15 @@
           "wet_inter": 1931,
           "wet_union": 2058
         },
+        "mirror": {
+          "score": 0.4921259842519685,
+          "inter": 4,
+          "union": 24,
+          "background": 83,
+          "bg_total": 4407,
+          "wet_inter": 1931,
+          "wet_union": 2066
+        },
         "image": "gallery/replay-2024-04-22.webp"
       },
       {
@@ -2724,6 +3382,15 @@
           "bg_total": 4408,
           "wet_inter": 1918,
           "wet_union": 2050
+        },
+        "mirror": {
+          "score": 1.7725258493353029,
+          "inter": 7,
+          "union": 52,
+          "background": 88,
+          "bg_total": 4408,
+          "wet_inter": 1915,
+          "wet_union": 2049
         },
         "image": "gallery/replay-2024-04-23.webp"
       },
@@ -2759,6 +3426,15 @@
           "wet_inter": 1836,
           "wet_union": 2415
         },
+        "mirror": {
+          "score": 15.735167669819432,
+          "inter": 0,
+          "union": 366,
+          "background": 51,
+          "bg_total": 3999,
+          "wet_inter": 1940,
+          "wet_union": 2421
+        },
         "image": "gallery/replay-2024-04-24.webp"
       },
       {
@@ -2792,6 +3468,15 @@
           "bg_total": 3676,
           "wet_inter": 2621,
           "wet_union": 2785
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 58,
+          "bg_total": 3676,
+          "wet_inter": 2620,
+          "wet_union": 2782
         },
         "image": "gallery/replay-2024-04-25.webp"
       },
@@ -2827,6 +3512,15 @@
           "wet_inter": 2718,
           "wet_union": 2821
         },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 69,
+          "bg_total": 3647,
+          "wet_inter": 2719,
+          "wet_union": 2822
+        },
         "image": "gallery/replay-2024-04-26.webp"
       },
       {
@@ -2861,6 +3555,15 @@
           "wet_inter": 2717,
           "wet_union": 2824
         },
+        "mirror": {
+          "score": 0.17889087656529518,
+          "inter": 0,
+          "union": 5,
+          "background": 76,
+          "bg_total": 3645,
+          "wet_inter": 2718,
+          "wet_union": 2827
+        },
         "image": "gallery/replay-2024-04-27.webp"
       }
     ],
@@ -2894,6 +3597,16 @@
         "iou": 0.5897120786516854,
         "wet_iou": 0.8928490206669131,
         "background_rate": 0.031506671428107653
+      },
+      "mirror": {
+        "mae": 4.479313028017745,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.6007328613611299,
+        "wet_iou": 0.895186230529152,
+        "background_rate": 0.030770812366760814
       }
     }
   }

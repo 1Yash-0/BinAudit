@@ -23,6 +23,7 @@ function clearResult(){
   el('reading').textContent=''
   record=null
   el('number').textContent='—'
+  el('language').hidden=true
   el('tips').replaceChildren()
   el('confirm').hidden=true
   el('check').checked=false
@@ -39,10 +40,13 @@ async function showPhoto(src,isSample){
     await image.decode()
     if(token!==revision) return
     field=src==='field.png'
+    el('realSample').setAttribute('aria-pressed',field)
+    el('next').setAttribute('aria-pressed',isSample&&!field)
+    if(isSample&&!field) el('next').querySelector('img').src=src
     sample=isSample
     el('originCaption').hidden=el('guide').hidden=!field
     el('material').hidden=sample
-    el('run').textContent=field?'Check wet bin':'Scan photo'
+    el('runLabel').textContent=field||(!sample&&selected()===1)?'Check wet bin':'Scan photo'
     el('bin').disabled=field
     if(field) el('bin').selectedIndex=1
     const side=Math.min(image.width,image.height)
@@ -51,7 +55,11 @@ async function showPhoto(src,isSample){
     el('origin').textContent=field?'TU Wien · 19 April 2024':sample?'Synthetic sample':'Your photo · center crop'
     el('wetRun').hidden=selected()!==1||sample
     el('message').textContent=field?'':'Scan to highlight misplaced items in orange.'
-    if(!sample) el('edit').click()
+    if(!sample){
+      el('tools').hidden=false
+      el('photo').classList.add('edit')
+      el('message').textContent='Scan the photo or mark the waste by hand.'
+    }
   }catch{
     el('message').textContent='Unable to open photo. Try a JPEG or PNG.'
   }finally{if(!isSample) URL.revokeObjectURL(src)}
@@ -99,6 +107,7 @@ async function scan(wet=false){
   const token=revision
   el('wetRun').disabled=el('run').disabled=true
   el('message').textContent='Running the model on this device…'
+  el('review').setAttribute('aria-busy','true')
   try{
     ort.env.wasm.numThreads=1
     if(!sample){
@@ -125,6 +134,13 @@ async function scan(wet=false){
     if(token!==revision) return
     if(wet){
       const logits=Object.values(output)[0].data
+      // Undo the reflection before combining logits. Both passes use the same frozen weights.
+      const reflected=new Float32Array(input.length)
+      for(let i=0;i<input.length;i++) reflected[i]=input[i+319-2*(i%320)]
+      const second=await wetSession.run({images:new ort.Tensor('float32',reflected,[1,3,320,320])})
+      if(token!==revision)return
+      const other=Object.values(second)[0].data
+      for(let i=0;i<logits.length;i++) logits[i]+=other[i+79-2*(i%80)]
       for(let i=0;i<6400;i++){
         const a=logits[i], b=logits[i+6400], c=logits[i+12800]
         regions[i]=c>Math.max(a,b)?2:Number(b>a)
@@ -133,7 +149,7 @@ async function scan(wet=false){
       if(record){
         record.manual=false
         record.specialist=true
-        el('message').textContent=record.score?'Check orange regions for non-organic waste. Wet-only estimate.':'Wet-only estimate. Check for missed contaminants.'
+        el('message').textContent=record.score?'Check the orange regions against the photo. Two views combined.':'Wet-only estimate. Check for missed contaminants.'
       }else el('message').textContent='No waste mask. Skip or paint the visible regions.'
       return
     }
@@ -153,7 +169,7 @@ async function scan(wet=false){
   }catch(error){
     console.error(error)
     el('message').textContent='Unable to load the model. Refresh and try again.'
-  }finally{el('wetRun').disabled=el('run').disabled=false}
+  }finally{el('review').removeAttribute('aria-busy');el('wetRun').disabled=el('run').disabled=false}
 }
 const storageKey='binaudit-v1'
 function saved(){
@@ -212,8 +228,8 @@ async function report(){
   line(tip,1135,70)
   line('Experimental estimate · verify during collection',1265,34)
 }
-el('run').onclick=()=>scan(field)
-el('wetRun').onclick=()=>scan(true)
+el('run').onclick=()=>scan(field||(!sample&&selected()===1))
+el('wetRun').onclick=()=>scan(false)
 el('next').onclick=()=>{
   if(field) el('bin').selectedIndex=0
   showPhoto('sample'+(++index%5)+'.jpg',true)
@@ -224,7 +240,7 @@ el('file').onchange=e=>{
   if(file) showPhoto(URL.createObjectURL(file),false)
   e.target.value=''
 }
-for(const key of ['floor','bin','block']) el(key).onchange=()=>{clearResult();if(!el('report').hidden) report()}
+for(const key of ['floor','bin','block']) el(key).onchange=()=>{clearResult();el('runLabel').textContent=field||(!sample&&selected()===1)?'Check wet bin':'Scan photo';if(!el('report').hidden) report()}
 el('floorTab').onclick=report
 el('scanTab').onclick=()=>{
   closeProof()
@@ -262,6 +278,7 @@ let corrections=[], hindi=false
 const namesHi=['बोतल','पन्नी','रैपर','कागज़','कप','धातु','काँच','फोम','खाना','सैनिटरी वस्तु','बैटरी','सूखा कचरा']
 const streamsHi=['सूखे','गीले','सैनिटरी','विशेष देखभाल वाले']
 function tips(){
+  el('language').hidden=!corrections.length
   el('tips').replaceChildren()
   const source=document.createElement('canvas')
   source.width=source.height=640
@@ -303,6 +320,7 @@ el('empty').onclick=()=>{
 }
 function manual(){
   corrections=[]
+  el('language').hidden=true
   el('tips').replaceChildren()
   el('check').checked=false
   const area=regions.filter(Boolean).length
@@ -451,3 +469,9 @@ fetch('challenge.json').then(r=>r.json()).then(d=>{
   const m=d.summary.original
   el('challenge').textContent='All '+m.n+' new photos contained contaminants. The model flagged '+m.flagged+' but missed much of the area. Average error was '+m.mae.toFixed(1)+' percentage points. Contaminant mask overlap was '+percent(m.iou*100)+'. This set has no clean or empty controls.'
 }).catch(()=>{el('challenge').textContent='Measurements unavailable.'})
+
+new MutationObserver(()=>{
+  const value=el('number').textContent
+  el('distribution').hidden=value==='—'
+  el('distribution').firstElementChild.style.width=value.startsWith('<')?'0.1%':value
+}).observe(el('number'),{childList:true})

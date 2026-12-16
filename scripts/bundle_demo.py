@@ -32,6 +32,7 @@ with ZipFile(dest, "w", ZIP_DEFLATED) as archive:
         ):
             assert path.suffix in {
                 "",
+                ".css",
                 ".js",
                 ".mjs",
                 ".wasm",

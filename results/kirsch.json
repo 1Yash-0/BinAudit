@@ -1,0 +1,376 @@
+{
+  "revision": "b2a470de0d0c48ff56d714696db37339a6cc4e91",
+  "model": "879d5671d1b7f97d655a97203049aad5fb97795236d3c4f1f2736bc42b0da11a",
+  "rows": [
+    {
+      "image": "empty/image_20251119_113449981_cropped.png",
+      "sha256": "10ba6b69fc64c99653b63e86ce7825180bf99188012dd40d33a04129e5ec3a80",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_113647260_cropped.png",
+      "sha256": "d74689dda97aff342b59387ebc46056df9d9ea0a58ec98400ba2490293d063b7",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_113851315_cropped.png",
+      "sha256": "3f11d71d34157e4569b2dc79295bd120f6d751bb19c790df3b232e07d0279780",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_115325965_cropped.png",
+      "sha256": "5b8419b3a7e198abca01bfa53b04f54007061fde11e69aa6d73c6204664b949e",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_115343302_cropped.png",
+      "sha256": "f280beec3ae5ce6c060b600be1e4280b94b5dac86ed25a2a8347e17ea0fc5dde",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_115703553_cropped.png",
+      "sha256": "3fa822631ad8a2b55e3ed5a762d6333a2616b5938871ef53ec9f1f1ec0ae903a",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_115739916_cropped.png",
+      "sha256": "83faf3b2da837c63df3cd57c2dc49319c8e6708840b7855cd2382ddcb9cce136",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_120546956_cropped.png",
+      "sha256": "5dcbe5f98480a6c064035046784249ce4222f6852155ce6178e52c4bb0dfe183",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_120557988_cropped.png",
+      "sha256": "e76112e661c261254cefc75b6df4317f930e05948040ef935e9b3aa5468b8ac7",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_121026209_cropped.png",
+      "sha256": "8c58ed73a438aa4cfd9c98a8eb1363f09996730a075f8408fa0e1e281094bc38",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_121125451_cropped.png",
+      "sha256": "577c4ba029f7dd62f92ec828f1ad2429ff544103c18c689a59ff45e34f3253a9",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_122406263_cropped.png",
+      "sha256": "66051eb8b2df0d0a7186d62dba2c04c053b9e320ee46301e991eeeeebbc86494",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_122647433_cropped.png",
+      "sha256": "4f3701bb242b83340deb46ed989cbcfaf61e38249406a755773c0aa6e68829f5",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_122803217_cropped.png",
+      "sha256": "e82e5066309df31c2d45016f83209357d42ed3411ead7a2255024cdd64a2e88c",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_123531236_cropped.png",
+      "sha256": "93634110382cf8e2a1515fba24f9eca45a7aeebefb6b91bdd658df8554bb0561",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_123634926_cropped.png",
+      "sha256": "30a2ce5014ae6b59da6cc099be77c43a954f23e4e3e1343362456e870214ec39",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_144314975_cropped.png",
+      "sha256": "5cf196076cd023587d56d0093cda76582468e9e69d5a37d1dc765eb2f6ddc8d2",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_144433242_cropped.png",
+      "sha256": "e94202c717e65e0316743c3b011414503fe1ee86b7da16f4b305ae99d8a05055",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_144942956_cropped.png",
+      "sha256": "c70ff55c26c52bb155430253a40b81d76d9a0420e733c894e861016d37bc102d",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251119_144952601_cropped.png",
+      "sha256": "f82a2fe1bd52938b69b5e62d8308bc4d52c1d72d54b066cf76d1342748ef5179",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251120_165839148_cropped.png",
+      "sha256": "6127cf4ad882e5f9ed3348f626dc2d7477825b7a8802047c150a1feec5c598ad",
+      "present": false
+    },
+    {
+      "image": "empty/image_20251120_170002507_cropped.png",
+      "sha256": "887f483147afef67be9c76d31f47df8b698487db585f54587ecfe543823a3989",
+      "present": false
+    },
+    {
+      "image": "full/image_20251119_113511521_cropped.png",
+      "sha256": "5c8ec9519d90afe9e166f043efd3fc3242d4531a652022cce305324d8537d314",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_113537773_cropped.png",
+      "sha256": "a16e5d7b2929858d2842051a2d5df3e20e0b84f682c7043143a3ecda14fa57a0",
+      "present": false
+    },
+    {
+      "image": "full/image_20251119_113929425_cropped.png",
+      "sha256": "3c0b0c25ed62aac3b00bca8d2f158a96c1cfd6ab07b9b3ec9754ee1d56dd9aef",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_115219351_cropped.png",
+      "sha256": "995e6e77aaf15cbde7f068b610cc1fb0dd9e071d3578e0f81d2dbb3fa3c78ce7",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_115729158_cropped.png",
+      "sha256": "84ae20a9509bc3d87f4fb5069dde300f1600a48e62ebbb9a0b0f5fd2b9ceeacf",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_120710274_cropped.png",
+      "sha256": "63b24675cb706627482735791044b0f62f2da7bdd30458a148ef54192bdba2ca",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_120723215_cropped.png",
+      "sha256": "d6bf592ae5db17b9bfe139a8918bc4f7449b6894162719accfea3c02b1dba535",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_121040558_cropped.png",
+      "sha256": "5b821d4f5739ceea99ca88eb51c824e2cdcea074eeaddadc4c4e886cb9d404d8",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_121058286_cropped.png",
+      "sha256": "6a3364acda3f0b689c847379ebbc9c1a7f5565fede81689c18ac64be41e856f9",
+      "present": false
+    },
+    {
+      "image": "full/image_20251119_122657174_cropped.png",
+      "sha256": "25a336b9056f6700cbcc3dcdd8b3693c759441839ba7dca8928ff9b824d55430",
+      "present": false
+    },
+    {
+      "image": "full/image_20251119_122730655_cropped.png",
+      "sha256": "6969323d9071cc6d53af418f105441683c626bf3f505a0f02eb42d3c2eb247fe",
+      "present": false
+    },
+    {
+      "image": "full/image_20251119_123543192_cropped.png",
+      "sha256": "8c962e30d6c0656c2ebfa15185f979a2385046342318465e2c483c443e84f234",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_123558378_cropped.png",
+      "sha256": "5f4b8154c92485a44945ae514fa7e7d97d3238820af06b6dc71b9dd288b721db",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_123714898_cropped.png",
+      "sha256": "4158bc26a0ce6903982c806dd2edbcda4a48f879f425c704b903e68d6e96eac3",
+      "present": false
+    },
+    {
+      "image": "full/image_20251119_144354639_cropped.png",
+      "sha256": "7f622384169adb77a7aac1fd2bbe3077eea50f526fa8214659464b3db4db727f",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_144407290_cropped.png",
+      "sha256": "595f612facbbe928daacda64b5dfb52e848596c3bae70307ed8cb976e7c2fc4a",
+      "present": true
+    },
+    {
+      "image": "full/image_20251119_144928180_cropped.png",
+      "sha256": "97413be1eb689887a0f67ee9f50553ec817506e0dc5a664deab93af41956f04e",
+      "present": true
+    },
+    {
+      "image": "full/image_20251120_165948404_cropped.png",
+      "sha256": "0b4259fbf2e7ceff788496a1ef91d8ec9a55c3c5b5592a8664d45421627d6a39",
+      "present": true
+    },
+    {
+      "image": "full/image_20251120_170058451_cropped.png",
+      "sha256": "455cb22c352196a55c5f22ac902e21f28dbe8248172f8104ea753373a83ed568",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_113831258_cropped.png",
+      "sha256": "db40c39540b719484ad51018265d26be83039dfbfb2557ec566d06f2950a7b09",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_113903913_cropped.png",
+      "sha256": "37a6b63e5545703226a52babde1cc26ecd690e1e43dfee794c922c5138c61f8c",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_115202956_cropped.png",
+      "sha256": "83a27615f0c15bd4cef3b8a74dbc3446ae947d65ab34c44441f9a6f0527f0966",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_115237230_cropped.png",
+      "sha256": "8070f1c1ec731ec8e96e994e8f8b83f14b06aac0d2af9a361706d7231cf08354",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_115253028_cropped.png",
+      "sha256": "83e560c727d09082fb7cc814b7d92f730d9bab6cf7ed6a42044dfae7482a3eac",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_115306312_cropped.png",
+      "sha256": "aa1d569ce3ca514c95899bf2b1951c93bde617660f18d4020cda9a388ad26c3a",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_115653129_cropped.png",
+      "sha256": "b264ba094f35d134cb968ed466a7fc56b4dda990ba0ff9e65b2919a19a396f85",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_115716031_cropped.png",
+      "sha256": "1347b583afc7f1639565d7ea09ae5c4edcbbfa71dd34a2cf11d09f2a1c611ed9",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_115808042_cropped.png",
+      "sha256": "f55fc92df67bfdd66414bfae86f6941dd35c85c51b2aefcd710f99c9a78ed8ea",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_115854442_cropped.png",
+      "sha256": "67e6d716154943ba3b6412886430295c56a273ec881feef30ad1d015fc29fab7",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_120635028_cropped.png",
+      "sha256": "ecbdc0055bbcd99d025b503d2c3c28222349aac679d36d75ee91d4904299a331",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_120647298_cropped.png",
+      "sha256": "c997165eb195cd0990c556addb3c5e14bbca1e36c2e77df134ccb83980872008",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_120657467_cropped.png",
+      "sha256": "c778142c9d0b2f793ba3acbcc2127638fdc67ccf6f05c3a7b01f5e20d7adad11",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_120929548_cropped.png",
+      "sha256": "b7c3522587cba047e9eaaa9b55501744861bbe18c220e578532090e889cec573",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_120944430_cropped.png",
+      "sha256": "e8c00066a133f38800712744bfc8a34339bbbbc0c446b3edc5355ad932504660",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_121014822_cropped.png",
+      "sha256": "75021afdb26ae7180708a93e86b83fbae0b26a81dad12ba75cb37220a68cf188",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_121112040_cropped.png",
+      "sha256": "b278cb3910c7b7716ec69b7e7621c008bc6ef6075c0a3568d9c0eacac58bca44",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_122341016_cropped.png",
+      "sha256": "b7f5b8d4abb7de509db71985eefd3e847c1490c0eaef0b5a618552948b272335",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_122355449_cropped.png",
+      "sha256": "a609ad63af7fccdd233cec6ad1a8e0030671bc6a02ac50cf9bd0e9651e8051f2",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_122419604_cropped.png",
+      "sha256": "e6c464521552591151531999e0dfae42b930a2e2eb8051fb667b55e8d3c88527",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_122633616_cropped.png",
+      "sha256": "fe3c6bdab291dc80653cd121b6bf479a6c6b2238a501b18ffca1002d97883dff",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_122715164_cropped.png",
+      "sha256": "5f948101dd893221307cd12efa4fdcb47f3db430e04633fe4cd04b4b5a6af528",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_122740837_cropped.png",
+      "sha256": "5529501f1df76a5d0b71a910e06c6036ed8f2ff6c33ab429c501829f3c7bd2ff",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_123614631_cropped.png",
+      "sha256": "9e0aa76942a33ba93b2ea50b7c636936bcd9041cfd6d556c3a5836885bfbc8f5",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_123659334_cropped.png",
+      "sha256": "32d966de490963176fba26a1f93c4ea6992a02644bcaad6b3b03fbc9ed54a9ab",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_144329042_cropped.png",
+      "sha256": "dff4693c46ea56c9feb3b392b8adde0b434f361455b41cf41e876e8644a76217",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_144341380_cropped.png",
+      "sha256": "d81a808b86f56c3fdd5dbe63b26730cca4193f65d25d09c2bbd9f4e507e7b5bc",
+      "present": true
+    },
+    {
+      "image": "halffull/image_20251119_144420235_cropped.png",
+      "sha256": "05096c109d4e98683489bab26747d7494098e5c845a69c5bb4b1607386baf972",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_144826813_cropped.png",
+      "sha256": "0c866fe9a3c8084322bafed40d7c1ca75fb74d07536e658e17c3de1498da5b28",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_144839482_cropped.png",
+      "sha256": "64018653107629fb22eb11d2e44fba8afe4cc867e342297c45a97f880aef56cd",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251119_144913513_cropped.png",
+      "sha256": "5b8d12ee00a8b5395b583899331ee315b8b590035ea0d35314603c0524a7b5bf",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251120_165907266_cropped.png",
+      "sha256": "c732da0090f084da804d058f205ade109f541901576d790d394c960c46060121",
+      "present": false
+    },
+    {
+      "image": "halffull/image_20251120_170018272_cropped.png",
+      "sha256": "84d3a6de7c485d0001d38d366eed101308a9c930138922681b0cad6ef1dc6604",
+      "present": false
+    }
+  ]
+}

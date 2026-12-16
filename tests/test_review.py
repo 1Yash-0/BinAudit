@@ -39,3 +39,45 @@ def test_dwsd_training_sources():
     test = {r["image"]["sha256"] for r in assets if r["publisher_split"] == "Test"}
     assert len(set(selected)) == len(selected) == 341
     assert test and test.isdisjoint(train[key] for key in selected)
+
+
+def test_independent_bin_review():
+    report = read("results/kirsch.json")
+    assert report["model"] == read("results/occupancy.json")["sha256"]
+    rows = report["rows"]
+    assert len({r["sha256"] for r in rows}) == 74
+    for category, count, paused in [
+        ("empty", 22, 22),
+        ("full", 19, 6),
+        ("halffull", 33, 20),
+    ]:
+        subset = [r for r in rows if r["image"].startswith(category + "/")]
+        assert len(subset) == count
+        assert sum(not r["present"] for r in subset) == paused
+
+
+def test_wet_replay_preserved():
+    gallery = read("results/gallery.json")
+    for group in ("fresh", "replay"):
+        stats = gallery[group]["stats"]
+        for metric in ("wet_iou", "iou"):
+            assert stats["mirror"][metric] >= stats["candidate"][metric]
+        assert stats["mirror"]["mae"] < stats["candidate"]["mae"]
+        assert stats["mirror"]["scored"] == stats["candidate"]["scored"]
+    transfer = read("results/mirror_transfer.json")["ReciclAI"]
+    assert transfer["n"] == 2470
+    assert (
+        transfer["pyramid"]["1"]["recall"]
+        >= read("results/transfer.json")["ReciclAI"]["pyramid"]["1"]["recall"]
+    )
+
+
+def test_packwise_metrics():
+    report = read("results/packwise.json")
+    assert report["model"] == read("results/pyramid.json")["sha256"]
+    assert report["total"] == 88
+    rows = report["rows"]
+    assert len({r["id"] for r in rows}) == len(rows) == 84
+    for name, recall in report["recall"].items():
+        assert all(0 <= r[name] <= r["pixels"] for r in rows)
+        assert sum(r[name] for r in rows) / sum(r["pixels"] for r in rows) == recall

@@ -43,10 +43,12 @@ def fresh():
 
 
 def networks():
+    pyramid = load(work / "pyramid.onnx", choice["sha256"])
     return {
         "original": load(release / "wet.onnx", baseline["baseline"]),
         "current": load(release / "refined.onnx", baseline["choice"]["sha256"]),
-        "candidate": load(work / "pyramid.onnx", choice["sha256"]),
+        "candidate": pyramid,
+        "mirror": pyramid,
     }
 
 
@@ -70,7 +72,17 @@ def evaluate(items, nets, group):
         )
         views = [Image.fromarray(photo)]
         for name, net in nets.items():
-            out = net.run(None, {"images": x})[0][0]
+            if name == "mirror":
+                out = (
+                    single
+                    + net.run(None, {"images": x[:, :, :, ::-1].copy()})[0][0][
+                        :, :, ::-1
+                    ]
+                )
+            else:
+                out = net.run(None, {"images": x})[0][0]
+                if name == "candidate":
+                    single = out
             mask = out.argmax(0).astype(np.uint8)
             if name == "original":
                 a, b, c = out
@@ -81,7 +93,7 @@ def evaluate(items, nets, group):
         if group == "replay":
             ref = next(r for r in baseline["rows"] if r["key"] == stem)
             assert row["current"] == ref["after"] and row["original"] == ref["before"]
-        sprite = Image.new("RGB", (5 * 416, 416))
+        sprite = Image.new("RGB", (6 * 416, 416))
         for j, view in enumerate(views):
             sprite.paste(view.resize((416, 416)), (416 * j, 0))
         row["image"] = f"gallery/{group}-{item['date']}.webp"

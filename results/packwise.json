@@ -1,0 +1,521 @@
+{
+  "archive": "026f5ac422c6a52994311b2a2dd6f28d977e60e7db7a39a718720709b95e37f7",
+  "model": "72490bfa25bb5f4dea74ac67a5eb69036fda1d3cf2973d09e84fbf6468b2430e",
+  "excluded": [
+    "textile",
+    "tissue",
+    "undefined",
+    "wood"
+  ],
+  "total": 88,
+  "recall": {
+    "single": 0.5848453871709686,
+    "mirror": 0.5812085946254104
+  },
+  "rows": [
+    {
+      "id": 1,
+      "pixels": 389,
+      "single": 345,
+      "mirror": 322
+    },
+    {
+      "id": 6,
+      "pixels": 3551,
+      "single": 2809,
+      "mirror": 2836
+    },
+    {
+      "id": 22,
+      "pixels": 594,
+      "single": 157,
+      "mirror": 179
+    },
+    {
+      "id": 30,
+      "pixels": 1887,
+      "single": 1061,
+      "mirror": 1068
+    },
+    {
+      "id": 33,
+      "pixels": 1508,
+      "single": 599,
+      "mirror": 634
+    },
+    {
+      "id": 36,
+      "pixels": 471,
+      "single": 87,
+      "mirror": 78
+    },
+    {
+      "id": 59,
+      "pixels": 2020,
+      "single": 691,
+      "mirror": 639
+    },
+    {
+      "id": 64,
+      "pixels": 679,
+      "single": 275,
+      "mirror": 265
+    },
+    {
+      "id": 67,
+      "pixels": 1396,
+      "single": 839,
+      "mirror": 865
+    },
+    {
+      "id": 73,
+      "pixels": 1500,
+      "single": 627,
+      "mirror": 606
+    },
+    {
+      "id": 81,
+      "pixels": 860,
+      "single": 706,
+      "mirror": 682
+    },
+    {
+      "id": 84,
+      "pixels": 416,
+      "single": 261,
+      "mirror": 260
+    },
+    {
+      "id": 86,
+      "pixels": 589,
+      "single": 584,
+      "mirror": 587
+    },
+    {
+      "id": 96,
+      "pixels": 400,
+      "single": 23,
+      "mirror": 18
+    },
+    {
+      "id": 97,
+      "pixels": 1896,
+      "single": 1255,
+      "mirror": 1203
+    },
+    {
+      "id": 104,
+      "pixels": 2008,
+      "single": 686,
+      "mirror": 695
+    },
+    {
+      "id": 113,
+      "pixels": 1556,
+      "single": 1201,
+      "mirror": 1176
+    },
+    {
+      "id": 114,
+      "pixels": 1525,
+      "single": 652,
+      "mirror": 651
+    },
+    {
+      "id": 117,
+      "pixels": 419,
+      "single": 187,
+      "mirror": 167
+    },
+    {
+      "id": 120,
+      "pixels": 43,
+      "single": 43,
+      "mirror": 43
+    },
+    {
+      "id": 127,
+      "pixels": 2721,
+      "single": 1853,
+      "mirror": 1765
+    },
+    {
+      "id": 141,
+      "pixels": 306,
+      "single": 275,
+      "mirror": 276
+    },
+    {
+      "id": 142,
+      "pixels": 903,
+      "single": 563,
+      "mirror": 567
+    },
+    {
+      "id": 154,
+      "pixels": 735,
+      "single": 560,
+      "mirror": 526
+    },
+    {
+      "id": 179,
+      "pixels": 705,
+      "single": 524,
+      "mirror": 519
+    },
+    {
+      "id": 183,
+      "pixels": 1643,
+      "single": 1032,
+      "mirror": 1013
+    },
+    {
+      "id": 187,
+      "pixels": 966,
+      "single": 776,
+      "mirror": 717
+    },
+    {
+      "id": 200,
+      "pixels": 2953,
+      "single": 1662,
+      "mirror": 1748
+    },
+    {
+      "id": 204,
+      "pixels": 1138,
+      "single": 1131,
+      "mirror": 1123
+    },
+    {
+      "id": 213,
+      "pixels": 2614,
+      "single": 1896,
+      "mirror": 1875
+    },
+    {
+      "id": 218,
+      "pixels": 472,
+      "single": 395,
+      "mirror": 402
+    },
+    {
+      "id": 230,
+      "pixels": 681,
+      "single": 646,
+      "mirror": 646
+    },
+    {
+      "id": 252,
+      "pixels": 1494,
+      "single": 407,
+      "mirror": 359
+    },
+    {
+      "id": 269,
+      "pixels": 1151,
+      "single": 490,
+      "mirror": 505
+    },
+    {
+      "id": 275,
+      "pixels": 476,
+      "single": 466,
+      "mirror": 465
+    },
+    {
+      "id": 276,
+      "pixels": 808,
+      "single": 286,
+      "mirror": 304
+    },
+    {
+      "id": 278,
+      "pixels": 968,
+      "single": 877,
+      "mirror": 886
+    },
+    {
+      "id": 279,
+      "pixels": 1276,
+      "single": 1231,
+      "mirror": 1239
+    },
+    {
+      "id": 296,
+      "pixels": 407,
+      "single": 388,
+      "mirror": 389
+    },
+    {
+      "id": 330,
+      "pixels": 1242,
+      "single": 851,
+      "mirror": 869
+    },
+    {
+      "id": 334,
+      "pixels": 1047,
+      "single": 640,
+      "mirror": 686
+    },
+    {
+      "id": 352,
+      "pixels": 2229,
+      "single": 1114,
+      "mirror": 1093
+    },
+    {
+      "id": 355,
+      "pixels": 1603,
+      "single": 997,
+      "mirror": 956
+    },
+    {
+      "id": 359,
+      "pixels": 1472,
+      "single": 1082,
+      "mirror": 988
+    },
+    {
+      "id": 364,
+      "pixels": 632,
+      "single": 552,
+      "mirror": 550
+    },
+    {
+      "id": 371,
+      "pixels": 2010,
+      "single": 1703,
+      "mirror": 1717
+    },
+    {
+      "id": 377,
+      "pixels": 600,
+      "single": 582,
+      "mirror": 582
+    },
+    {
+      "id": 385,
+      "pixels": 281,
+      "single": 233,
+      "mirror": 222
+    },
+    {
+      "id": 390,
+      "pixels": 243,
+      "single": 240,
+      "mirror": 240
+    },
+    {
+      "id": 391,
+      "pixels": 1327,
+      "single": 1008,
+      "mirror": 971
+    },
+    {
+      "id": 392,
+      "pixels": 609,
+      "single": 404,
+      "mirror": 424
+    },
+    {
+      "id": 398,
+      "pixels": 437,
+      "single": 195,
+      "mirror": 224
+    },
+    {
+      "id": 406,
+      "pixels": 1354,
+      "single": 1122,
+      "mirror": 1134
+    },
+    {
+      "id": 416,
+      "pixels": 1773,
+      "single": 839,
+      "mirror": 873
+    },
+    {
+      "id": 417,
+      "pixels": 552,
+      "single": 220,
+      "mirror": 221
+    },
+    {
+      "id": 420,
+      "pixels": 212,
+      "single": 126,
+      "mirror": 123
+    },
+    {
+      "id": 438,
+      "pixels": 1120,
+      "single": 861,
+      "mirror": 866
+    },
+    {
+      "id": 444,
+      "pixels": 1677,
+      "single": 534,
+      "mirror": 527
+    },
+    {
+      "id": 445,
+      "pixels": 356,
+      "single": 239,
+      "mirror": 229
+    },
+    {
+      "id": 447,
+      "pixels": 973,
+      "single": 394,
+      "mirror": 397
+    },
+    {
+      "id": 449,
+      "pixels": 1040,
+      "single": 621,
+      "mirror": 643
+    },
+    {
+      "id": 456,
+      "pixels": 1782,
+      "single": 676,
+      "mirror": 714
+    },
+    {
+      "id": 461,
+      "pixels": 177,
+      "single": 177,
+      "mirror": 176
+    },
+    {
+      "id": 465,
+      "pixels": 1136,
+      "single": 811,
+      "mirror": 774
+    },
+    {
+      "id": 479,
+      "pixels": 1146,
+      "single": 345,
+      "mirror": 355
+    },
+    {
+      "id": 482,
+      "pixels": 1166,
+      "single": 896,
+      "mirror": 911
+    },
+    {
+      "id": 484,
+      "pixels": 528,
+      "single": 257,
+      "mirror": 265
+    },
+    {
+      "id": 486,
+      "pixels": 666,
+      "single": 558,
+      "mirror": 560
+    },
+    {
+      "id": 500,
+      "pixels": 1013,
+      "single": 287,
+      "mirror": 269
+    },
+    {
+      "id": 502,
+      "pixels": 1376,
+      "single": 560,
+      "mirror": 533
+    },
+    {
+      "id": 503,
+      "pixels": 927,
+      "single": 401,
+      "mirror": 398
+    },
+    {
+      "id": 510,
+      "pixels": 1237,
+      "single": 731,
+      "mirror": 668
+    },
+    {
+      "id": 514,
+      "pixels": 1104,
+      "single": 1022,
+      "mirror": 1038
+    },
+    {
+      "id": 524,
+      "pixels": 1006,
+      "single": 823,
+      "mirror": 831
+    },
+    {
+      "id": 531,
+      "pixels": 716,
+      "single": 321,
+      "mirror": 398
+    },
+    {
+      "id": 532,
+      "pixels": 730,
+      "single": 602,
+      "mirror": 613
+    },
+    {
+      "id": 538,
+      "pixels": 2166,
+      "single": 959,
+      "mirror": 975
+    },
+    {
+      "id": 545,
+      "pixels": 1160,
+      "single": 772,
+      "mirror": 761
+    },
+    {
+      "id": 548,
+      "pixels": 2467,
+      "single": 1329,
+      "mirror": 1241
+    },
+    {
+      "id": 550,
+      "pixels": 2238,
+      "single": 289,
+      "mirror": 274
+    },
+    {
+      "id": 559,
+      "pixels": 2420,
+      "single": 820,
+      "mirror": 907
+    },
+    {
+      "id": 568,
+      "pixels": 2598,
+      "single": 1587,
+      "mirror": 1572
+    },
+    {
+      "id": 569,
+      "pixels": 2001,
+      "single": 713,
+      "mirror": 679
+    },
+    {
+      "id": 576,
+      "pixels": 3065,
+      "single": 1462,
+      "mirror": 1386
+    }
+  ]
+}

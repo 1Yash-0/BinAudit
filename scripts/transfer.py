@@ -58,9 +58,9 @@ def reciclai():
 
 
 @torch.no_grad()
-def main():
+def main(mirror=False):
     models = {}
-    for k in ["pyramid", "joint"]:
+    for k in ["pyramid"] if mirror else ["pyramid", "joint"]:
         net = Pyramid()
         net.load_state_dict(
             torch.load(work / (k + ".pt"), weights_only=True, map_location="cpu")
@@ -96,7 +96,10 @@ def main():
                     .float()
                     / 255
                 )
-                pred.extend(model(x).argmax(1).cpu().numpy())
+                out = model(x)
+                if mirror:
+                    out += model(x.flip([-1])).flip([-1])
+                pred.extend(out.argmax(1).cpu().numpy())
             pr = np.stack(pred)
             results[name][k] = {
                 str(c): {
@@ -107,8 +110,12 @@ def main():
                 if (y == c).any()
             }
         print(name, results[name], flush=True)
-    Path("results/transfer.json").write_text(json.dumps(results, indent=2))
+    Path(
+        "results/mirror_transfer.json" if mirror else "results/transfer.json"
+    ).write_text(json.dumps(results, indent=2))
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main("--mirror" in sys.argv)

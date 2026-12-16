@@ -40,7 +40,8 @@ with sync_playwright() as api:
         page.screenshot(path=f"runs/inspect-{width}.png", full_page=True)
     page.click("#run")
     page.wait_for_function("record && record.specialist", timeout=120000)
-    assert page.inner_text("#number") == "33.3%"
+    opening = page.inner_text("#number")
+    print("Opening", opening, flush=True)
     assert page.is_hidden("#confirm")
     page.screenshot(path="runs/new-mask.png")
     page.click("#next")
@@ -108,19 +109,20 @@ with sync_playwright() as api:
     )
     page.set_input_files("#file", "runs/probe.png")
     page.wait_for_selector("#tools")
-    page.click("#wetRun")
+    page.click("#run")
     page.wait_for_selector("#confirm", timeout=90000)
     score = float(page.inner_text("#number").strip("%"))
     expected = next(
-        r["candidate"]["score"]
+        r["mirror"]["score"]
         for r in json.loads(Path("results/gallery.json").read_text())["replay"]["rows"]
         if r["key"] == key
     )
+    assert abs(float(opening.strip("%")) - expected) < 0.2
     assert abs(score - expected) < 0.2, (score, expected)
     empty = "runs/tuw/extra-2024-03-12_16%3A48%3A15.583574-images.png"
     page.set_input_files("#file", empty)
     page.wait_for_selector("#tools")
-    page.click("#wetRun")
+    page.click("#run")
     page.wait_for_function(
         "document.querySelector('#message').innerText.includes('Possibly empty')",
         timeout=25000,
@@ -142,13 +144,17 @@ with sync_playwright() as api:
     assert "Empty" in page.inner_text("#referenceTitle")
     page.click("#galleryTab")
     page.wait_for_function(
-        "document.querySelectorAll('#cases article').length===6 && Array.from(document.querySelectorAll('#cases img')).every(i=>i.naturalWidth===2080)",
+        "document.querySelectorAll('#cases article').length===6 && Array.from(document.querySelectorAll('#cases img')).every(i=>i.naturalWidth===2496)",
         timeout=90000,
     )
     assert "24 matching" in page.inner_text("#total")
     page.screenshot(path="runs/gallery-live.png")
     page.locator("#cases figure div").first.click()
     assert page.is_visible("#preview")
+    page.keyboard.press("ArrowRight")
+    assert "Single pass" in page.inner_text("#caption")
+    page.click("#nextView")
+    assert "Two passes" in page.inner_text("#caption")
     page.click("#close")
     page.click("#forward")
     assert "7–12" in page.inner_text("#position")

@@ -4,7 +4,27 @@ Scan a hostel bin, review misplaced items and download a weekly floor report. [O
 
 Select **Check wet bin** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
 
-## Transfer and empty-bin review
+## Two-pass wet scanner
+
+Wet uploads now use the same EfficientNet-B0 weights twice. We reverse the horizontal reflection of the second output and add the logits before class selection. A guarded DWSD training run failed the development overlap requirements for organic and contaminant masks and was rejected. On six development photos, a horizontal reflection improved both overlaps and area error. We fixed this choice before the new PackWISE evaluation.
+
+| Previously evaluated photos | Area error, single → two passes | Organic IoU | Contaminant IoU |
+|---|---:|---:|---:|
+| 24 recent | 3.81 → 3.63 pp | 89.13 → 89.27% | 71.11 → 71.44% |
+| 53 earlier | 4.62 → 4.48 pp | 89.28 → 89.52% | 58.97 → 60.07% |
+
+Area error uses full-resolution reference percentages on occupied bins. IoU includes empty controls. Both compare raw masks before occupancy review. The development script uses downsampled masks for exploratory comparisons. [ONNX gallery results](results/gallery.json) are authoritative. ReciclAI organic pixel recall rose from 74.37% to 74.68%. Dry recall slipped from 77.71% to 77.52% there and from 47.83% to 47.24% on DWSD.
+
+### Two new external checks
+
+- [Roming et al., PackWISE v2](https://fordatis.fraunhofer.de/handle/fordatis/463.2), CC BY 4.0. The material came from Lobbe RSW GmbH in Iserlohn, Germany. No PackWISE images entered training or development. Among 88 publisher test frames, 84 had eligible masks after excluding undefined, tissue, wood and textile. At 80 × 80 resolution, recall over the marked packaging pixels fell from 58.48% to 58.12%. This is a conveyor test with documented material origin. It has no whole-bin contamination labels. [Results](results/packwise.json)
+- [André Kirsch and Jan Rexilius, Vision-Based Autonomous Waste Bin Fill-Level Monitoring with a Micro Aerial Vehicle](https://doi.org/10.1109/IE69249.2026.11539031), [dataset](https://huggingface.co/datasets/akirsch1/waste-bin-dataset), CC BY-SA 4.0. A frozen browser check paused 22/22 empty, 20/33 half-full and 6/19 full real photos. All simulated photos were excluded. No images are republished. The source does not establish a location for this test. [Results](results/kirsch.json)
+
+We still need an independent site with both real empty bins and pixel masks for occupied bins. The two checks above cannot be pooled to answer that question.
+
+With the existing model cache, run python -m training.views, python -m scripts.field_gallery and python -m scripts.transfer --mirror. Place PackWISE_dataset_v2.zip at runs/packwise.zip and run python -m scripts.packwise with pycocotools. Put the real subset at runs/kirsch/real and run python scripts/check_kirsch.py with Playwright and Chrome. For the rejected training run use python -m training.joint --guarded.
+
+## Single-pass transfer and empty-bin review
 
 The deployed wet model still uses the TU Wien training photos. A second model used 58 household photos and 341 eligible [DWSD](https://data.mendeley.com/datasets/gr99ny6b8p/1) training images. DWSD includes synthetic and real examples. We used [documented labels](https://pmc.ncbi.nlm.nih.gov/articles/PMC11848783/) 1–14 as dry supervision and ignored 0 and undocumented 15. We retained masks with at least 1,500 marked pixels. The joint model scored 0.540 on development versus 0.560 for the deployed model.
 
@@ -16,13 +36,13 @@ The deployed wet model still uses the TU Wien training photos. A second model us
 
 Only the deployed model had never trained on West Bengal data. [ReciclAI v3](https://zenodo.org/records/15638987) by Mario Campos Mocholí was held out from both models. Its bin labels approximate material type. We could not verify the capture locations. Neither test measures whole-bin contamination error. Both datasets use CC BY 4.0. See [transfer results](results/transfer.json).
 
-The new upload check paused all seven empty photos and nine of 71 occupied photos. We selected the threshold after seeing these examples. Use **Gallery → All 77 → Paused** to inspect 15 cases. The seventh empty photo is outside the gallery. The raw model scores below predate this check. It needs fresh validation.
+The new upload check paused all seven empty photos and nine of 71 occupied photos. We selected the threshold after seeing these examples. Use **Gallery → All 77 → Paused** to inspect 15 cases. The seventh empty photo is outside the gallery. The raw model scores below predate this check. See the independent fill-level test above.
 
 Run modules training.joint, scripts.transfer and training.occupancy with the prior wet-model inputs, data/raw/DSWD.zip and runs/reciclai.zip. To rebuild the film, run scripts/narrate.py, scripts/capture.py and scripts/edit_film.py in order with Kokoro, Chrome, Playwright and FFmpeg installed.
 
-## Latest wet model and gallery
+## Earlier single-pass benchmark
 
-Open **Gallery** for the 24 unseen captures, 53 earlier photos or all 77. Choose a model pair and filter by improvement, regression, tie or empty control. Tap a panel to enlarge it. Original, Previous and Latest refer to the frozen ResNet head, fine-tuned ResNet and EfficientNet-B0 feature pyramid respectively. Green indicates organic waste in these wet-bin examples.
+Open **Gallery** for the 24 recent captures, 53 earlier photos or all 77. Choose a model pair and filter by improvement, regression, tie or empty control. Tap a panel to enlarge it. Original, Previous and Single pass refer to the frozen ResNet head, fine-tuned ResNet and EfficientNet-B0 feature pyramid respectively. Green indicates organic waste in these wet-bin examples.
 
 The new model uses the same 58 training photos and six development photos as the previous model. Weighted development IoU selected epoch 41 of 60. The new test list was locked before training. Eight of 32 unused images were excluded at perceptual hash distance seven or less from existing or already accepted crops. The 24 remaining photos were unseen by the model and share the same household, camera and test dates with earlier work. None share a date with training or development.
 

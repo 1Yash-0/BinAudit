@@ -1,19 +1,19 @@
 // One image strip per photo keeps the four comparison views in sync.
-const models={original:'Original',current:'Previous',candidate:'Latest'}
-let paused, galleryData, pageIndex=0
+const models={original:'Original',current:'Previous',candidate:'Single pass',mirror:'Two passes'}
+let changeView, paused, galleryData, pageIndex=0
 const perPage=6
 const filters=['cohort','pair','outcome','order']
 
 function showFrame(img,src,index,label){
   img.alt=label
-  img.style.transform='translateX(-'+index*20+'%)'
+  img.style.transform='translateX(-'+index*100/6+'%)'
   img.src=src
 }
 function galleryCard(row,a,b){
   const article=document.createElement('article')
   const heading=document.createElement('h2')
-  const difference=row.state==='Empty'?'No score expected':row.state+' · '+Math.abs(row.change).toFixed(3)+' pp'
-  heading.textContent=row.date+' · '+(row.group==='fresh'?'Unseen':'Earlier')+' · '+difference
+  const difference=row.state==='Empty'?'No score expected':row.state+' · '+Math.abs(row.change).toFixed(2)+' pp'
+  heading.textContent=row.date+' · '+(row.group==='fresh'?'Recent':'Earlier')+' · '+difference
   article.append(heading)
   if(paused.has(row.key)){
     const note=document.createElement('p')
@@ -24,7 +24,7 @@ function galleryCard(row,a,b){
   const frames=document.createElement('div')
   frames.className='frames'
   const entries=[['Photo',0,null],[models[a],1+Object.keys(models).indexOf(a),row[a].score],
-    [models[b],1+Object.keys(models).indexOf(b),row[b].score],['Human',4,row.truth]]
+    [models[b],1+Object.keys(models).indexOf(b),row[b].score],['Human',5,row.truth]]
   for(const [name,index,value] of entries){
     const figure=document.createElement('figure')
     const caption=document.createElement('figcaption')
@@ -36,8 +36,15 @@ function galleryCard(row,a,b){
     const label=row.date+' · '+name+' '+score.textContent
     showFrame(img,row.image,index,label)
     const zoom=()=>{
-      el('caption').textContent=label
-      showFrame(el('large'),row.image,index,label)
+      let position=entries.findIndex(entry=>entry[1]===index)
+      changeView=step=>{
+        position=(position+step+entries.length)%entries.length
+        const [title,frame,n]=entries[position]
+        const text=row.date+' · '+title+(n===null?'':n<0?' · Empty':' · '+n.toFixed(2)+'%')
+        el('caption').textContent=text
+        showFrame(el('large'),row.image,frame,text)
+      }
+      changeView(0)
       el('preview').showModal()
     }
     box.tabIndex=0
@@ -116,3 +123,12 @@ el('seeGallery').onclick=()=>el('galleryTab').click()
 window.addEventListener('popstate',restoreRoute)
 if(!Object.hasOwn(routes,location.hash.slice(1))) history.replaceState(null,'','#inspect')
 else restoreRoute()
+
+el('backView').onclick=()=>changeView(-1)
+el('nextView').onclick=()=>changeView(1)
+el('preview').onkeydown=e=>{
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+    e.preventDefault()
+    changeView(e.key==='ArrowRight'?1:-1)
+  }
+}

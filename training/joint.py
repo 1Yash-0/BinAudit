@@ -51,7 +51,8 @@ def india():
     )
 
 
-def main():
+def main(conservative=False):
+    name = "guarded" if conservative else "joint"
     torch.manual_seed(210)
     torch.set_num_threads(3)
     rows = json.loads(Path("results/refined.json").read_text())["manifest"]
@@ -62,7 +63,8 @@ def main():
     net = Pyramid().cuda()
     net.load_state_dict(torch.load(work / "pyramid.pt", weights_only=True))
     opt = torch.optim.AdamW(
-        [p for p in net.parameters() if p.requires_grad], lr=0.000075
+        [p for p in net.parameters() if p.requires_grad],
+        lr=0.000024 if conservative else 0.000075,
     )
     # Negative patches contain only background from training masks.
     empty = []
@@ -71,6 +73,11 @@ def main():
             if not mask[top : top + 24, left : left + 24].any():
                 empty.append(im[:, top * 4 : top * 4 + 96, left * 4 : left * 4 + 96])
     bg = F.interpolate(torch.stack(empty), size=320, mode="bilinear")
+    if conservative:
+        from copy import deepcopy
+
+        teacher = deepcopy(net).eval().requires_grad_(False)
+        baseline = json.loads(Path("results/pyramid.json").read_text())["dev_iou"]
     best = -1
     for epoch in range(1, 26):
         net.eval()
@@ -82,7 +89,23 @@ def main():
             labels = torch.cat([b, torch.zeros_like(b[:2])])
             loss = F.cross_entropy(out[:-5], labels, weight=x.new_tensor([0.6, 1, 2]))
             aux = -out[-5:].log_softmax(1)[:, 2]
-            loss += 0.12 * (aux * iy[j]).sum() / iy[j].sum().clamp(min=1)
+            if conservative:
+                # Anchor predictions on augmented household photos to the original wet model.
+                loss += (
+                    1.5
+                    * F.kl_div(
+                        out[: len(a)].log_softmax(1),
+                        teacher(a).softmax(1),
+                        reduction="none",
+                    )
+                    .sum(1)
+                    .mean()
+                )
+            loss += (
+                (0.012 if conservative else 0.12)
+                * (aux * iy[j]).sum()
+                / iy[j].sum().clamp(min=1)
+            )
             opt.zero_grad()
             loss.backward()
             opt.step()
@@ -93,7 +116,9 @@ def main():
                 for c in range(3)
             ]
             q = (iou[0] + iou[1] + 2 * iou[2]) / 4
-            if q > best:
+            if q > best and (
+                not conservative or iou[1] >= baseline[1] and iou[2] >= baseline[2]
+            ):
                 best = q
                 choice = dict(
                     epoch=epoch,
@@ -102,9 +127,14 @@ def main():
                     background_patches=len(bg),
                     india_ids=ids,
                 )
-                torch.save(net.state_dict(), work / "joint.pt")
-    net.load_state_dict(torch.load(work / "joint.pt", weights_only=True))
-    dst = work / "joint.onnx"
+                torch.save(net.state_dict(), work / f"{name}.pt")
+    if best < 0:
+        Path(f"results/{name}.json").write_text(
+            json.dumps(dict(rejected=True, seconds=time.perf_counter() - start))
+        )
+        return
+    net.load_state_dict(torch.load(work / f"{name}.pt", weights_only=True))
+    dst = work / f"{name}.onnx"
     torch.onnx.export(
         net.cpu(),
         v[:1].cpu(),
@@ -117,9 +147,11 @@ def main():
         seconds=time.perf_counter() - start,
         sha256=hashlib.sha256(dst.read_bytes()).hexdigest(),
     )
-    Path("results/joint.json").write_text(json.dumps(choice, indent=2))
+    Path(f"results/{name}.json").write_text(json.dumps(choice, indent=2))
     print(best, choice["epoch"], len(ids), len(bg))
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main("--guarded" in sys.argv)

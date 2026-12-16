@@ -1,5 +1,11 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 011](iterations/011.md) · [Live workspace](https://neur0n1-binaudit-hosting.static.hf.space/) aa7062b
+
+- Shipped two-pass wet inference and rebuilt navigation, report styling, gallery and evidence. Rejected guarded DWSD fine-tune. Replayed 24-photo area error 3.81 → 3.63 pp and 47-photo error 4.62 → 4.48 pp. Both organic overlaps improved.
+- New German-source PackWISE recall 58.48 → 58.12% on 84 eligible frames. Independent Kirsch occupancy paused 22/22 empty and 26/52 occupied. No single verified bin site with both masks and empty controls. Keep both new tests out of tuning.
+- 19 tests passed. Signed-out Chrome 158 verified 32.6% wet result, upload, empty pause, report, gallery and responsive layout. Local training 25.08 s. Kaggle 0.0 / 10 GPU hours. No video work or submission.
+
 16 Dec 2026 · [Iteration 010](iterations/010.md) · [Live gallery](https://neur0n1-binaudit-hosting.static.hf.space/#gallery) dfce112
 
 - Kept the existing wet model after joint training on 58 TU Wien and 341 DWSD samples. ReciclAI transfer was worse for organics. No verified third-location whole-bin masks yet.
