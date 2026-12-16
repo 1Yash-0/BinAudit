@@ -12,6 +12,15 @@ with sync_playwright() as api:
     browser = api.chromium.launch(channel="chrome")
     page = browser.new_page(viewport={"width": 1280, "height": 980})
     errors = []
+    weights = []
+    page.on(
+        "request",
+        lambda req: (
+            weights.append(req.url.split("/")[-1])
+            if req.url.endswith((".bin", ".onnx"))
+            else None
+        ),
+    )
     page.on("pageerror", lambda e: errors.append(str(e)))
     if url == "local":
         url = "https://demo.test/"
@@ -94,13 +103,15 @@ with sync_playwright() as api:
     assert page.is_hidden("#confirm")
     page.set_input_files("#file", "runs/release/sample1.jpg")
     page.wait_for_function("!sample")
-    assert page.is_visible("#tools")
+    assert page.is_hidden("#tools")
+    page.click("#moreScans summary")
     page.click("#material")
     page.wait_for_function(
         "document.querySelector('#reading').innerText.includes('Likely')",
         timeout=120000,
     )
     assert page.is_hidden("#confirm")
+    page.click("#edit")
     page.click("#photo")
     assert page.inner_text("#number") == "0.0%"
     page.select_option("#brush", index=1)
@@ -123,7 +134,7 @@ with sync_playwright() as api:
         "runs/probe.png", cv2.resize(crop, (640, 640), interpolation=cv2.INTER_AREA)
     )
     page.set_input_files("#file", "runs/probe.png")
-    page.wait_for_selector("#tools")
+    page.wait_for_function("!sample && !photoLoading")
     page.click("#run")
     page.wait_for_selector("#confirm", timeout=90000)
     score = float(page.inner_text("#number").strip("%"))
@@ -136,7 +147,7 @@ with sync_playwright() as api:
     assert abs(score - expected) < 0.2, (score, expected)
     empty = "runs/tuw/extra-2024-03-12_16%3A48%3A15.583574-images.png"
     page.set_input_files("#file", empty)
-    page.wait_for_selector("#tools")
+    page.wait_for_function("!sample && !photoLoading")
     page.click("#run")
     page.wait_for_function(
         "document.querySelector('#message').innerText.includes('Possibly empty')",
@@ -227,6 +238,25 @@ with sync_playwright() as api:
     for tab in ["galleryTab", "proofTab", "floorTab", "scanTab"]:
         page.click("#" + tab)
         assert page.evaluate("document.documentElement.scrollWidth<=360"), tab
+    assert page.get_attribute("#camera", "capture") == "environment"
+    page.set_input_files("#camera", "runs/probe.png")
+    page.wait_for_function("!photoLoading && !sample")
+    assert page.is_hidden("#tools")
+    page.select_option("#bin", index=1)
+    page.click("#run")
+    page.wait_for_selector("#confirm")
+    assert page.inner_text("#number") == "32.6%"
+    page.screenshot(path="runs/review14.png")
+    page.click("#edit")
+    assert page.is_visible("#tools")
+    page.click("#done")
+    assert page.is_hidden("#tools")
+    assert page.inner_text("#number") == "32.6%"
+    print(weights, flush=True)
+    for name in ["occupancy", "pyramid", "model"]:
+        assert name + ".onnx" not in weights and any(
+            asset.startswith(name + "-") for asset in weights
+        )
     assert not errors, errors
     results = {
         "url": url,

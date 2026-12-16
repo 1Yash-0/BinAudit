@@ -11,8 +11,71 @@ const exampleScans=[]
 const selected = () => el('bin').selectedIndex
 const locationKey = () => el('block').value+' · Floor '+el('floor').value
 
+// Start only the shared runtime on the inspection route. Model weights are
+// requested when a source is chosen. Keep one promise per model, including retries.
+let engine
+const sessions=new Map()
+async function bytes(url){
+  const response=await fetch(url)
+  if(!response.ok)throw Error('Download failed: '+url)
+  return new Uint8Array(await response.arrayBuffer())
+}
+function runtime(){
+  return engine??=(async()=>{
+    ort.env.wasm.numThreads=1
+    if(!window.DecompressionStream)return
+    try{
+      const packed=await bytes('runtime-gzip.bin')
+      const stream=new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))
+      ort.env.wasm.wasmBinary=new Uint8Array(await new Response(stream).arrayBuffer())
+    }catch{ /* ORT falls back to its original local WASM. */ }
+  })()
+}
+let packedIndex
+async function weightsFor(name){
+  if(name==='material'||!window.DecompressionStream||!crypto.subtle)return bytes(name+'.onnx')
+  try{
+    packedIndex??=fetch('packed.json').then(r=>r.json())
+    const {asset,sha}=(await packedIndex)[name]
+    const compressed=await bytes(asset)
+    const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'))
+    const grouped=new Uint8Array(await new Response(stream).arrayBuffer())
+    const raw=new Uint8Array(grouped.length)
+    let k=0
+    for(let lane=0;lane<4;lane++){
+      for(let i=lane;i<raw.length;i+=4)raw[i]=grouped[k++]
+    }
+    const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',raw))
+    if(Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('')!==sha)throw Error('Bad model checksum')
+    return raw
+  }catch{
+    return bytes(name+'.onnx')
+  }
+}
+function model(name){
+  if(!sessions.has(name)){
+    const pending=Promise.all([weightsFor(name),runtime()])
+      .then(([weights])=>ort.InferenceSession.create(weights,{executionProviders:['wasm']}))
+    sessions.set(name,pending)
+    pending.catch(()=>sessions.delete(name))
+  }
+  return sessions.get(name)
+}
+if(!location.hash||location.hash==='#inspect')runtime()
+function preparePhoto(){
+  if(navigator.connection?.saveData)return
+  model('occupancy')
+  model(selected()===1?'pyramid':'model')
+}
+function framePhoto(){
+  if(matchMedia('(max-width:760px)').matches&&!el('scan').hidden){
+    el('viewer').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+  }
+}
+
 function clearResult(){
   revision++
+  if(photoLoading){photoLoading=false;el("run").disabled=false}
   el("wetRun").hidden=selected()!==1||sample
   regions.fill(0)
   strokes.length=0
@@ -27,12 +90,17 @@ function clearResult(){
   el('tips').replaceChildren()
   el('confirm').hidden=true
   el('check').checked=false
-  el('message').textContent=field?'':'Scan to highlight misplaced items in orange.'
+  el('message').textContent=''
   if(original) ctx.putImageData(original,0,0)
 }
+let photoLoading=false
 async function showPhoto(src,isSample){
   clearResult()
+  photoLoading=true
   const token=revision
+  el('run').disabled=true
+  if(!isSample)preparePhoto()
+  else if(src.startsWith('sample')&&!navigator.connection?.saveData)model('model')
   try{
     const image=new Image()
     if(isSample) image.crossOrigin='anonymous'
@@ -45,7 +113,8 @@ async function showPhoto(src,isSample){
     if(isSample&&!field) el('next').querySelector('img').src=src
     sample=isSample
     el('originCaption').hidden=el('guide').hidden=!field
-    el('material').hidden=sample
+    el('moreScans').hidden=el('material').hidden=sample
+    el('moreScans').open=false
     el('runLabel').textContent=field||(!sample&&selected()===1)?'Check wet bin':'Scan photo'
     el('bin').disabled=field
     if(field) el('bin').selectedIndex=1
@@ -54,15 +123,11 @@ async function showPhoto(src,isSample){
     original=ctx.getImageData(0,0,640,640)
     el('origin').textContent=field?'TU Wien · 19 April 2024':sample?'Synthetic sample':'Your photo · center crop'
     el('wetRun').hidden=selected()!==1||sample
-    el('message').textContent=field?'':'Scan to highlight misplaced items in orange.'
-    if(!sample){
-      el('tools').hidden=false
-      el('photo').classList.add('edit')
-      el('message').textContent='Scan the photo or mark the waste by hand.'
-    }
+    el('message').textContent=''
+    if(!sample)window.scrollTo(0,0)
   }catch{
     el('message').textContent='Unable to open photo. Try a JPEG or PNG.'
-  }finally{if(!isSample) URL.revokeObjectURL(src)}
+  }finally{if(token===revision){photoLoading=false;el('run').disabled=false}if(!isSample) URL.revokeObjectURL(src)}
 }
 function overlap(a,b){
   const width=Math.max(0,Math.min(a.right,b.right)-Math.max(a.x,b.x))
@@ -102,27 +167,28 @@ function decode(raw,proto){
 }
 let wetSession
 async function scan(wet=false){
-  if(!original) return
+  if(!original||photoLoading)return
   clearResult()
   const token=revision
   el('wetRun').disabled=el('run').disabled=true
-  el('message').textContent='Running the model on this device…'
+  el('message').textContent=''
   el('review').setAttribute('aria-busy','true')
   const stage=label=>{el('scanStage').hidden=false;el('scanStage').textContent=label}
   stage(sample?'Preparing scan…':'Checking bin…')
   try{
     ort.env.wasm.numThreads=1
+    const ready=model(wet?'pyramid':'model')
     if(!sample){
-      el('message').textContent='Checking for visible waste…'
+      el('message').textContent=''
       const present=await occupied()
       if(token!==revision) return
       if(!present){
-        el('message').textContent='Possibly empty or unclear. No score saved. Skip this bin or use Edit mask if waste is visible.'
+        el('message').textContent='Possibly empty. Skip or edit the mask.'
         return
       }
     }
-    if(wet) wetSession ||= await ort.InferenceSession.create('pyramid.onnx',{executionProviders:['wasm']})
-    else session ||= await ort.InferenceSession.create('model.onnx',{executionProviders:['wasm']})
+    if(wet) wetSession ||= await ready
+    else session ||= await ready
     if(token!==revision) return
     stage(wet?'Scanning · 1 of 2':'Scanning…')
     const input=new Float32Array(3*320*320)
@@ -153,7 +219,7 @@ async function scan(wet=false){
       if(record){
         record.manual=false
         record.specialist=true
-        el('message').textContent=record.score?'Orange marks packaging. Use the slider to check the edges.':'Wet-only estimate. Check for missed contaminants.'
+        el('message').textContent=record.score?'':'Wet-only estimate. Check for missed contaminants.'
       }else el('message').textContent='No waste mask. Skip or paint the visible regions.'
       return
     }
@@ -173,7 +239,7 @@ async function scan(wet=false){
   }catch(error){
     console.error(error)
     el('message').textContent='Unable to load the model. Refresh and try again.'
-  }finally{el('scanStage').hidden=true;el('review').removeAttribute('aria-busy');el('wetRun').disabled=el('run').disabled=false}
+  }finally{if(token===revision&&record)framePhoto();el('scanStage').hidden=true;el('review').removeAttribute('aria-busy');el('wetRun').disabled=el('run').disabled=false}
 }
 const storageKey='binaudit-v1'
 function saved(){
@@ -243,10 +309,13 @@ el('next').onclick=()=>{
   showPhoto('sample'+(++index%5)+'.jpg',true)
 }
 el('realSample').onclick=()=>showPhoto('field.png',true)
-el('file').onchange=e=>{
+for(const picker of [el('camera'),el('file')]){
+  picker.addEventListener('click',()=>{runtime();if(!navigator.connection?.saveData)model('occupancy')})
+  picker.onchange=e=>{
   const file=e.target.files[0]
   if(file) showPhoto(URL.createObjectURL(file),false)
   e.target.value=''
+  }
 }
 for(const key of ['floor','bin','block']) el(key).onchange=()=>{clearResult();el('runLabel').textContent=field||(!sample&&selected()===1)?'Check wet bin':'Scan photo';if(!el('report').hidden) report()}
 el('floorTab').onclick=report
@@ -338,16 +407,23 @@ function manual(){
   record=area?{manual:true,score,wrong:[],bin:selected(),floor:locationKey(),time:Date.now()}:null
   el('confirm').hidden=field||!record
   el('number').textContent=area?percent(score):'—'
-  el('message').textContent='Manual review · Paint correct and misplaced waste. Item suggestions are off.'
+  el('message').textContent='Edited by hand.'
   el('compare').value=100
   paint()
 }
 el('edit').onclick=()=>{
-  if(!original) return
+  if(!original||photoLoading||el('run').disabled) return
   revision++
   el('tools').hidden=false
   el('photo').classList.add('edit')
-  manual()
+  el('compare').value=100
+  paint()
+  framePhoto()
+}
+el('done').onclick=()=>{
+  el('photo').classList.remove('edit')
+  el('tools').hidden=true
+  if(!record)el('wipe').hidden=true
 }
 el('reset').onclick=()=>{strokes.push(regions.slice());regions.fill(0);manual()}
 el('undo').onclick=()=>{if(strokes.length){regions.set(strokes.pop());manual()}}
@@ -441,7 +517,7 @@ function photoTensor(){
 let occupancySession
 async function occupied(){
   ort.env.wasm.numThreads=1
-  occupancySession ||= await ort.InferenceSession.create('occupancy.onnx',{executionProviders:['wasm']})
+  occupancySession ||= await model('occupancy')
   const answer=await occupancySession.run({images:new ort.Tensor('float32',photoTensor(),[1,3,224,224])})
   return Object.values(answer)[0].data[0]>=Math.log(9)
 }
@@ -453,7 +529,7 @@ el('material').onclick=async()=>{
   el('reading').textContent='Checking the main item…'
   try{
     ort.env.wasm.numThreads=1
-    materialSession ||= await ort.InferenceSession.create('material.onnx',{executionProviders:['wasm']})
+    materialSession ||= await model('material')
     if(token!==revision) return
     const x=photoTensor()
     if(!await occupied()){

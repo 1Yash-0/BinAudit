@@ -1,5 +1,10 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 014](iterations/014.md) · [Live scanner](https://neur0n1-binaudit-hosting.static.hf.space/) 35214de
+
+- Wet upload tap-to-mask median 12.85 → 9.03 s, synthetic 7.47 → 3.58 s. Three fresh signed-out Chrome contexts per case per release. Worst final wet tap 22.95 s. Network variability remains high.
+- Verified compressed weights, mobile camera input with fixture, explicit brush mode, review, report download and gallery. 19 tests passed. No training. Kaggle 0.0 / 10 GPU hours. Physical phone shutter and network checks remain.
+
 16 Dec 2026 · [Iteration 013](iterations/013.md) · [Live notebook](https://neur0n1-binaudit-hosting.static.hf.space/) 551e2f7
 
 - Rebuilt the inspection, gallery, evidence and report layouts. Signed-out Chrome 158 passed, including mobile widths, 32.6% sample, saved gallery comparisons and PNG export. Design Taste 0 failures and 0 warnings. 19 tests passed. No model changes. Kaggle 0.0 / 10 GPU hours.

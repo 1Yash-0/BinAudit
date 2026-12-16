@@ -4,6 +4,14 @@ Scan a hostel bin, review misplaced items and download a weekly floor report. [O
 
 Select **Check wet bin** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
 
+## Phone capture and first scan
+
+Choose **Take photo** for the rear camera on supported phones or **Choose photo** for an existing image. Check the square crop and the stream, then tap Scan. Touching the picture only paints in **Edit mask** mode. Select Done to return to scrolling. Mask checked enables a reviewed save. A paused scan needs manual review or a skip.
+
+To rebuild the release assets, run python scripts/compress_runtime.py after copying the original ONNX files and ONNX Runtime Web assets into runs/release. This groups the four byte lanes before gzip compression. The loader restores their order and verifies the original SHA-256 digest. Browsers without the required APIs can still use the original files. Opening Inspect starts the shared runtime download. Choosing a photo starts the occupancy and stream models together. Data Saver suppresses speculative model requests when the browser reports that preference.
+
+Run python scripts/time_scan.py LABEL after scripts/check_ui.py has built runs/probe.png. Each run uses three pairs of fresh signed-out Chrome contexts. The fixture enters via the photo input and excludes time spent taking the picture. Measurements depend on the network and do not represent physical phone hardware.
+
 ## Two-pass wet scanner
 
 Wet uploads now use the same EfficientNet-B0 weights twice. We reverse the horizontal reflection of the second output and add the logits before class selection. A guarded DWSD training run failed the development overlap requirements for organic and contaminant masks and was rejected. On six development photos, a horizontal reflection improved both overlaps and area error. We fixed this choice before the new PackWISE evaluation.

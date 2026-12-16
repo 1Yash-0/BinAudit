@@ -124,3 +124,61 @@ header{padding:0 18px}
 #origin{font-size:12px}
 #plate .folio{font-size:13px}
 }
+.capture{display:flex;gap:8px}
+.camera{display:none}
+#moreScans summary{padding:12px 0;font-size:14px;margin:0}
+#tools{background:transparent;padding:0;margin:6px 0}
+#tools .row{gap:5px;margin:6px 0}
+#tools button,#tools select{font-size:14px;padding:6px}
+#done{background:var(--ink);color:white}
+#viewer{scroll-margin-top:8px}
+#message:empty{display:none}
+#review:has(#confirm:not([hidden])) #confirm{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#confirm label{display:flex;align-items:center;gap:6px;min-height:44px}
+#confirm #save{flex:1;min-width:130px;margin:0}
+@media(max-width:760px){
+#scan>.row{padding:12px 0}
+#scan>.row h1{display:none}
+.capture{width:100%}
+.camera,.capture .upload{display:flex;justify-content:center;align-items:center;position:relative;flex:1;font:600 15px "Instrument Sans";min-height:46px;border-radius:4px}
+.camera{background:var(--ink);color:white}
+.camera:focus-within{outline:3px solid #2371db}
+.capture .upload{background:white;border:1px solid var(--rule);color:var(--ink)}
+.capture svg{display:none}
+#plate,#scan>.grid,#review{display:flex;flex-direction:column;gap:0}
+#plate{display:contents}
+#viewer{order:1;width:100%}
+#wipe{order:2;margin-top:2px}
+#tools{order:3}
+#review{order:4;margin-top:8px}
+#plate .sources,#originCaption{order:5}
+#plate .sources{margin-top:15px}
+#guide p,#review>.folio,#review>.row.folio{display:none}
+#guide b{font-size:25px}
+#settings{padding:8px 0;border:0}
+#actions #run{margin-top:4px}
+#tools select{min-width:0;flex:1}
+#scan:has(#wipe:not([hidden])) #review{border-top:0}
+#review:has(#distribution:not([hidden])) #measure{order:-7;margin:0;padding:4px 0;border:none}
+#review:has(#distribution:not([hidden])) #distribution{order:-6}
+#review:has(#distribution:not([hidden])) .legend{order:-5;margin:2px 0}
+#review:has(#distribution:not([hidden])) .row:has(#edit){order:-4;margin:10px 0}
+#confirm{order:-3;margin-top:0;padding:6px 0}
+#review:has(#distribution:not([hidden])) #locationSlot{order:2}
+#review .note{order:3}
+#number{font-size:34px}
+#scan:has(.edit) #edit{display:none}
+}
+@media(max-width:760px){
+#scan .capture .upload:hover,#scan .capture .upload:active{background:#e8e9e4;color:#172623}
+#plate .folio{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px}
+#plate #origin{margin-left:auto;text-align:right}
+#scan:has(.edit) #wipe{display:none}
+#scan:has(.edit) #viewer{outline:2px solid var(--accent)}
+#scan #tools button{min-width:44px}
+}
+@media(max-width:760px){
+#review:has(#distribution:not([hidden])) #actions #run{background:transparent;color:var(--ink);border:1px solid var(--rule);font-weight:500}
+#review #confirm #save{background:var(--accent)}
+#review #confirm #save:hover{background:#942f16}
+}

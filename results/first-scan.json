@@ -1,0 +1,663 @@
+{
+  "units": "seconds, resource offsets and durations in ms",
+  "viewport": [
+    390,
+    844
+  ],
+  "runs": {
+    "551e2f7": [
+      {
+        "kind": "upload",
+        "rep": 0,
+        "scan": 12.948199999988079,
+        "total": 15.087959700031206,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            363,
+            310,
+            48627
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            2134,
+            258,
+            21156
+          ],
+          [
+            "ort-wasm-simd-threaded.wasm",
+            2399,
+            3227,
+            0
+          ],
+          [
+            "occupancy.onnx",
+            5706,
+            3647,
+            0
+          ],
+          [
+            "pyramid.onnx",
+            9545,
+            5091,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 0,
+        "scan": 26.36169999998808,
+        "total": 30.216641000006348,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            422,
+            424,
+            48627
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            3850,
+            326,
+            21156
+          ],
+          [
+            "ort-wasm-simd-threaded.wasm",
+            4182,
+            20615,
+            0
+          ],
+          [
+            "model.onnx",
+            24924,
+            4898,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "upload",
+        "rep": 1,
+        "scan": 12.848700000047684,
+        "total": 14.76964199997019,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            361,
+            256,
+            48627
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            1918,
+            270,
+            21156
+          ],
+          [
+            "ort-wasm-simd-threaded.wasm",
+            2196,
+            3407,
+            0
+          ],
+          [
+            "occupancy.onnx",
+            5680,
+            3216,
+            0
+          ],
+          [
+            "pyramid.onnx",
+            9092,
+            5266,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 1,
+        "scan": 7.465600000023842,
+        "total": 9.543857500015292,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            341,
+            308,
+            48627
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            2075,
+            267,
+            21156
+          ],
+          [
+            "ort-wasm-simd-threaded.wasm",
+            2355,
+            3221,
+            0
+          ],
+          [
+            "model.onnx",
+            5641,
+            3594,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "upload",
+        "rep": 2,
+        "scan": 12.337600000023842,
+        "total": 14.205684999993537,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            368,
+            401,
+            48627
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            1863,
+            278,
+            21156
+          ],
+          [
+            "ort-wasm-simd-threaded.wasm",
+            2150,
+            3034,
+            0
+          ],
+          [
+            "occupancy.onnx",
+            5276,
+            3653,
+            0
+          ],
+          [
+            "pyramid.onnx",
+            9160,
+            4631,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 2,
+        "scan": 6.848,
+        "total": 8.880333899985999,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            358,
+            309,
+            48627
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            2029,
+            258,
+            21156
+          ],
+          [
+            "ort-wasm-simd-threaded.wasm",
+            2297,
+            3043,
+            0
+          ],
+          [
+            "model.onnx",
+            5426,
+            3162,
+            0
+          ]
+        ]
+      }
+    ],
+    "d59f3b8": [
+      {
+        "kind": "upload",
+        "rep": 0,
+        "scan": 8.945600000023841,
+        "total": 11.2290248000063,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            391,
+            298,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            797,
+            2838,
+            0
+          ],
+          [
+            "occupancy.onnx",
+            2201,
+            7290,
+            0
+          ],
+          [
+            "pyramid.onnx",
+            2201,
+            8630,
+            0
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            9526,
+            261,
+            21156
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 0,
+        "scan": 17.2805,
+        "total": 20.62267430004431,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            359,
+            315,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            699,
+            5978,
+            0
+          ],
+          [
+            "model.onnx",
+            2785,
+            17143,
+            0
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            19960,
+            295,
+            21156
+          ]
+        ]
+      },
+      {
+        "kind": "upload",
+        "rep": 1,
+        "scan": 8.385399999976158,
+        "total": 10.31624409998767,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            338,
+            366,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            714,
+            1677,
+            0
+          ],
+          [
+            "occupancy.onnx",
+            1866,
+            7105,
+            0
+          ],
+          [
+            "pyramid.onnx",
+            1866,
+            8054,
+            0
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            9007,
+            276,
+            21156
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 1,
+        "scan": 7.363399999976158,
+        "total": 11.924848399998154,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            400,
+            390,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            833,
+            5781,
+            0
+          ],
+          [
+            "model.onnx",
+            4156,
+            7073,
+            0
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            11263,
+            295,
+            21156
+          ]
+        ]
+      },
+      {
+        "kind": "upload",
+        "rep": 2,
+        "scan": 8.577800000011921,
+        "total": 10.62910840002587,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            384,
+            458,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            906,
+            1647,
+            0
+          ],
+          [
+            "occupancy.onnx",
+            1980,
+            6946,
+            0
+          ],
+          [
+            "pyramid.onnx",
+            1980,
+            8141,
+            0
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            8961,
+            341,
+            21156
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 2,
+        "scan": 3.76,
+        "total": 6.070493599982001,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort.wasm.min.js",
+            408,
+            313,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            782,
+            1578,
+            0
+          ],
+          [
+            "model.onnx",
+            1907,
+            3514,
+            0
+          ],
+          [
+            "ort-wasm-simd-threaded.mjs",
+            5454,
+            260,
+            21156
+          ]
+        ]
+      }
+    ],
+    "35214de": [
+      {
+        "kind": "upload",
+        "rep": 0,
+        "scan": 9.027100000023841,
+        "total": 11.416791900002863,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort-wasm-simd-threaded.mjs",
+            627,
+            294,
+            21156
+          ],
+          [
+            "ort.wasm.min.js",
+            627,
+            319,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            985,
+            2287,
+            0
+          ],
+          [
+            "occupancy-879d5671d1b7.bin",
+            2298,
+            7905,
+            0
+          ],
+          [
+            "pyramid-72490bfa25bb.bin",
+            2298,
+            8528,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 0,
+        "scan": 9.385299999952316,
+        "total": 13.133683699998073,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort-wasm-simd-threaded.mjs",
+            572,
+            483,
+            21156
+          ],
+          [
+            "ort.wasm.min.js",
+            572,
+            497,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            1077,
+            4207,
+            0
+          ],
+          [
+            "model-80093b9aea60.bin",
+            3394,
+            9269,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "upload",
+        "rep": 1,
+        "scan": 22.946,
+        "total": 35.330443599959835,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort-wasm-simd-threaded.mjs",
+            358,
+            343,
+            21156
+          ],
+          [
+            "ort.wasm.min.js",
+            358,
+            386,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            779,
+            26567,
+            0
+          ],
+          [
+            "occupancy-879d5671d1b7.bin",
+            12310,
+            21325,
+            0
+          ],
+          [
+            "pyramid-72490bfa25bb.bin",
+            12311,
+            22432,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 1,
+        "scan": 3.584,
+        "total": 5.976944800000638,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort-wasm-simd-threaded.mjs",
+            346,
+            337,
+            21156
+          ],
+          [
+            "ort.wasm.min.js",
+            346,
+            294,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            714,
+            1742,
+            0
+          ],
+          [
+            "model-80093b9aea60.bin",
+            2032,
+            3457,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "upload",
+        "rep": 2,
+        "scan": 7.974699999988079,
+        "total": 10.008072800002992,
+        "score": "32.6%",
+        "resources": [
+          [
+            "ort-wasm-simd-threaded.mjs",
+            339,
+            655,
+            21156
+          ],
+          [
+            "ort.wasm.min.js",
+            339,
+            310,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            698,
+            1629,
+            0
+          ],
+          [
+            "occupancy-879d5671d1b7.bin",
+            1955,
+            6248,
+            0
+          ],
+          [
+            "pyramid-72490bfa25bb.bin",
+            1955,
+            7462,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "synthetic",
+        "rep": 2,
+        "scan": 3.2385999999642374,
+        "total": 5.968978999997489,
+        "score": "44.1%",
+        "resources": [
+          [
+            "ort-wasm-simd-threaded.mjs",
+            364,
+            286,
+            21156
+          ],
+          [
+            "ort.wasm.min.js",
+            365,
+            314,
+            48627
+          ],
+          [
+            "runtime-gzip.bin",
+            729,
+            1543,
+            0
+          ],
+          [
+            "model-80093b9aea60.bin",
+            2401,
+            3105,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -26,7 +26,7 @@ with sync_playwright() as api:
     page.wait_for_function("original !== undefined")
     for f in files:
         page.set_input_files("#file", f)
-        page.wait_for_selector("#tools")
+        page.wait_for_function("!sample && !photoLoading")
         present = page.evaluate("occupied()")
         rows.append(
             dict(
