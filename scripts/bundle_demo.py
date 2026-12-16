@@ -8,6 +8,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 root = Path("runs/release")
 dest = Path("runs/BinAudit-demo.zip")
 for name, sha in [
+    ("occupancy", json.loads(Path("results/occupancy.json").read_text())["sha256"]),
     ("pyramid", json.loads(Path("results/pyramid.json").read_text())["sha256"]),
     (
         "refined",
@@ -50,7 +51,7 @@ with ZipFile(dest, "w", ZIP_DEFLATED) as archive:
     archive.write("docs/devpost.md", "devpost.md")
     archive.writestr(
         "START.txt",
-        "Extract the ZIP. In the extracted folder run python -m http.server 8000 --bind 127.0.0.1 --directory demo\nOpen http://127.0.0.1:8000/ in Chrome. Select Run wet model for the opening photo or Benchmarks for real photos.\n",
+        "Extract the ZIP. In the extracted folder run python -m http.server 8000 --bind 127.0.0.1 --directory demo\nOpen http://127.0.0.1:8000/ in Chrome. Select Check wet bin for the opening photo or Gallery for real photos.\n",
     )
 with ZipFile(dest) as archive:
     assert archive.testzip() is None

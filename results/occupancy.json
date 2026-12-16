@@ -1,0 +1,397 @@
+{
+  "positive": 58,
+  "negative": 74,
+  "rows": [
+    {
+      "key": "background-2024-01-08",
+      "empty": true,
+      "logit": 0.7255178093910217
+    },
+    {
+      "key": "background-2024-03-12",
+      "empty": true,
+      "logit": 0.6912328004837036
+    },
+    {
+      "key": "background-2024-03-17",
+      "empty": true,
+      "logit": 0.2511323094367981
+    },
+    {
+      "key": "background-2024-04-12",
+      "empty": true,
+      "logit": -0.03843808174133301
+    },
+    {
+      "key": "background-2024-04-15",
+      "empty": true,
+      "logit": 0.2641317844390869
+    },
+    {
+      "key": "background-2024-04-16",
+      "empty": true,
+      "logit": -0.17309632897377014
+    },
+    {
+      "key": "non-organic-2024-01-09",
+      "empty": false,
+      "logit": 3.8715484142303467
+    },
+    {
+      "key": "non-organic-2024-01-10",
+      "empty": false,
+      "logit": 7.204736232757568
+    },
+    {
+      "key": "non-organic-2024-01-11",
+      "empty": false,
+      "logit": 4.312699317932129
+    },
+    {
+      "key": "non-organic-2024-01-12",
+      "empty": false,
+      "logit": 7.506241798400879
+    },
+    {
+      "key": "non-organic-2024-01-13",
+      "empty": false,
+      "logit": 3.526459217071533
+    },
+    {
+      "key": "non-organic-2024-01-14",
+      "empty": false,
+      "logit": 1.1038885116577148
+    },
+    {
+      "key": "non-organic-2024-01-17",
+      "empty": false,
+      "logit": 5.76570463180542
+    },
+    {
+      "key": "non-organic-2024-01-18",
+      "empty": false,
+      "logit": 3.5542852878570557
+    },
+    {
+      "key": "non-organic-2024-01-19",
+      "empty": false,
+      "logit": 4.114416599273682
+    },
+    {
+      "key": "non-organic-2024-01-20",
+      "empty": false,
+      "logit": 1.4279711246490479
+    },
+    {
+      "key": "non-organic-2024-01-22",
+      "empty": false,
+      "logit": 4.183096885681152
+    },
+    {
+      "key": "non-organic-2024-01-23",
+      "empty": false,
+      "logit": 3.3123507499694824
+    },
+    {
+      "key": "organic-2024-01-15",
+      "empty": false,
+      "logit": 6.304984092712402
+    },
+    {
+      "key": "organic-2024-01-16",
+      "empty": false,
+      "logit": 4.5120062828063965
+    },
+    {
+      "key": "organic-2024-01-21",
+      "empty": false,
+      "logit": 3.192115306854248
+    },
+    {
+      "key": "organic-2024-01-26",
+      "empty": false,
+      "logit": 3.5486245155334473
+    },
+    {
+      "key": "organic-2024-01-27",
+      "empty": false,
+      "logit": 4.898960113525391
+    },
+    {
+      "key": "organic-2024-01-28",
+      "empty": false,
+      "logit": 6.944355010986328
+    },
+    {
+      "key": "organic-2024-01-29",
+      "empty": false,
+      "logit": 3.595752716064453
+    },
+    {
+      "key": "organic-2024-03-01",
+      "empty": false,
+      "logit": 4.3855366706848145
+    },
+    {
+      "key": "non-organic-2024-01-24",
+      "empty": false,
+      "logit": 3.406888008117676
+    },
+    {
+      "key": "non-organic-2024-01-25",
+      "empty": false,
+      "logit": 3.2586913108825684
+    },
+    {
+      "key": "non-organic-2024-01-30",
+      "empty": false,
+      "logit": 2.201054811477661
+    },
+    {
+      "key": "non-organic-2024-01-31",
+      "empty": false,
+      "logit": 1.1309473514556885
+    },
+    {
+      "key": "non-organic-2024-02-01",
+      "empty": false,
+      "logit": 5.959780693054199
+    },
+    {
+      "key": "non-organic-2024-02-02",
+      "empty": false,
+      "logit": 4.019299030303955
+    },
+    {
+      "key": "non-organic-2024-02-03",
+      "empty": false,
+      "logit": 4.3780975341796875
+    },
+    {
+      "key": "non-organic-2024-02-04",
+      "empty": false,
+      "logit": 6.85678768157959
+    },
+    {
+      "key": "non-organic-2024-02-05",
+      "empty": false,
+      "logit": 3.1852073669433594
+    },
+    {
+      "key": "non-organic-2024-02-20",
+      "empty": false,
+      "logit": 4.053789138793945
+    },
+    {
+      "key": "non-organic-2024-02-21",
+      "empty": false,
+      "logit": 4.5409979820251465
+    },
+    {
+      "key": "non-organic-2024-02-22",
+      "empty": false,
+      "logit": 6.096159934997559
+    },
+    {
+      "key": "non-organic-2024-03-19",
+      "empty": false,
+      "logit": 6.260928153991699
+    },
+    {
+      "key": "non-organic-2024-03-20",
+      "empty": false,
+      "logit": 8.036529541015625
+    },
+    {
+      "key": "non-organic-2024-03-21",
+      "empty": false,
+      "logit": 8.195968627929688
+    },
+    {
+      "key": "non-organic-2024-03-22",
+      "empty": false,
+      "logit": 5.605254173278809
+    },
+    {
+      "key": "non-organic-2024-03-23",
+      "empty": false,
+      "logit": 4.680089950561523
+    },
+    {
+      "key": "non-organic-2024-03-24",
+      "empty": false,
+      "logit": 3.736532211303711
+    },
+    {
+      "key": "non-organic-2024-04-18",
+      "empty": false,
+      "logit": 3.3897671699523926
+    },
+    {
+      "key": "organic-2024-04-27",
+      "empty": false,
+      "logit": 2.581270694732666
+    },
+    {
+      "key": "organic-2024-04-26",
+      "empty": false,
+      "logit": 1.6627991199493408
+    },
+    {
+      "key": "organic-2024-04-25",
+      "empty": false,
+      "logit": 3.953702449798584
+    },
+    {
+      "key": "organic-2024-04-24",
+      "empty": false,
+      "logit": 3.599386692047119
+    },
+    {
+      "key": "non-organic-2024-04-23",
+      "empty": false,
+      "logit": 4.353481769561768
+    },
+    {
+      "key": "non-organic-2024-04-22",
+      "empty": false,
+      "logit": 4.219776153564453
+    },
+    {
+      "key": "non-organic-2024-04-21",
+      "empty": false,
+      "logit": 2.9954893589019775
+    },
+    {
+      "key": "non-organic-2024-04-19",
+      "empty": false,
+      "logit": 5.046728134155273
+    },
+    {
+      "key": "extra-2024-04-23_13%3A35%3A33.102301",
+      "empty": false,
+      "logit": 2.606114387512207
+    },
+    {
+      "key": "extra-2024-04-16_15%3A10%3A46.253206",
+      "empty": false,
+      "logit": 1.0787603855133057
+    },
+    {
+      "key": "extra-2024-03-12_19%3A35%3A28.208736",
+      "empty": false,
+      "logit": 2.5265841484069824
+    },
+    {
+      "key": "extra-2024-01-27_19%3A50%3A05.555480",
+      "empty": false,
+      "logit": 4.304017543792725
+    },
+    {
+      "key": "extra-2024-01-26_19%3A55%3A20.703909",
+      "empty": false,
+      "logit": 5.997433662414551
+    },
+    {
+      "key": "extra-2024-01-22_06%3A13%3A34.676221",
+      "empty": false,
+      "logit": 1.7624597549438477
+    },
+    {
+      "key": "extra-2024-01-21_19%3A51%3A12.396540",
+      "empty": false,
+      "logit": 0.9168843030929565
+    },
+    {
+      "key": "extra-2024-01-20_10%3A41%3A48.365175",
+      "empty": false,
+      "logit": 1.64644193649292
+    },
+    {
+      "key": "extra-2024-03-24_12%3A19%3A18.256154",
+      "empty": false,
+      "logit": 4.67804479598999
+    },
+    {
+      "key": "extra-2024-03-22_13%3A50%3A02.802704",
+      "empty": false,
+      "logit": 4.219371795654297
+    },
+    {
+      "key": "extra-2024-03-20_12%3A35%3A34.239386",
+      "empty": false,
+      "logit": 5.453108787536621
+    },
+    {
+      "key": "extra-2024-03-19_17%3A34%3A20.604525",
+      "empty": false,
+      "logit": 4.501209259033203
+    },
+    {
+      "key": "extra-2024-03-17_20%3A23%3A49.640150",
+      "empty": false,
+      "logit": 5.664031028747559
+    },
+    {
+      "key": "extra-2024-03-01_17%3A59%3A23.271066",
+      "empty": false,
+      "logit": 5.423226833343506
+    },
+    {
+      "key": "extra-2024-02-22_19%3A38%3A46.481860",
+      "empty": false,
+      "logit": 5.75826358795166
+    },
+    {
+      "key": "extra-2024-02-21_17%3A00%3A57.978431",
+      "empty": false,
+      "logit": 5.216070175170898
+    },
+    {
+      "key": "extra-2024-02-20_20%3A54%3A04.504411",
+      "empty": false,
+      "logit": 3.3138270378112793
+    },
+    {
+      "key": "extra-2024-02-05_13%3A56%3A14.537799",
+      "empty": false,
+      "logit": 3.55365252494812
+    },
+    {
+      "key": "extra-2024-02-04_18%3A02%3A47.623657",
+      "empty": false,
+      "logit": 4.3925933837890625
+    },
+    {
+      "key": "extra-2024-02-03_19%3A15%3A32.164616",
+      "empty": false,
+      "logit": 4.361107349395752
+    },
+    {
+      "key": "extra-2024-02-01_17%3A27%3A02.429189",
+      "empty": false,
+      "logit": 4.625583648681641
+    },
+    {
+      "key": "extra-2024-01-30_11%3A40%3A15.721228",
+      "empty": false,
+      "logit": 1.5959711074829102
+    },
+    {
+      "key": "extra-2024-01-29_14%3A57%3A32.236278",
+      "empty": false,
+      "logit": 2.8560452461242676
+    },
+    {
+      "key": "extra-2024-01-24_07%3A54%3A56.770164",
+      "empty": false,
+      "logit": 5.2113142013549805
+    },
+    {
+      "key": "extra-2024-03-12_16%3A48%3A15.583574",
+      "empty": true,
+      "logit": 0.5378748178482056
+    }
+  ],
+  "sha256": "879d5671d1b7f97d655a97203049aad5fb97795236d3c4f1f2736bc42b0da11a"
+}

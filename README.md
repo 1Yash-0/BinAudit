@@ -2,7 +2,23 @@
 
 Scan a hostel bin, review misplaced items and download a weekly floor report. [Open the browser demo](https://huggingface.co/spaces/Neur0n1/binaudit-hosting).
 
-Select **Run wet model** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
+Select **Check wet bin** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
+
+## Transfer and empty-bin review
+
+The deployed wet model still uses the TU Wien training photos. A second model used 58 household photos and 341 eligible [DWSD](https://data.mendeley.com/datasets/gr99ny6b8p/1) training images. DWSD includes synthetic and real examples. We used [documented labels](https://pmc.ncbi.nlm.nih.gov/articles/PMC11848783/) 1–14 as dry supervision and ignored 0 and undocumented 15. We retained masks with at least 1,500 marked pixels. The joint model scored 0.540 on development versus 0.560 for the deployed model.
+
+| Labelled pixel recall | Deployed | Joint candidate |
+| --- | ---: | ---: |
+| DWSD dry, 83 eligible publisher test crops | 47.8% | 98.9% |
+| ReciclAI brown bin, 2,470 eligible crops overall | 74.4% | 54.7% |
+| ReciclAI blue, green and yellow bins | 77.7% | 89.3% |
+
+Only the deployed model had never trained on West Bengal data. [ReciclAI v3](https://zenodo.org/records/15638987) by Mario Campos Mocholí was held out from both models. Its bin labels approximate material type. We could not verify the capture locations. Neither test measures whole-bin contamination error. Both datasets use CC BY 4.0. See [transfer results](results/transfer.json).
+
+The new upload check paused all seven empty photos and nine of 71 occupied photos. We selected the threshold after seeing these examples. Use **Gallery → All 77 → Paused** to inspect 15 cases. The seventh empty photo is outside the gallery. The raw model scores below predate this check. It needs fresh validation.
+
+Run modules training.joint, scripts.transfer and training.occupancy with the prior wet-model inputs, data/raw/DSWD.zip and runs/reciclai.zip. To rebuild the film, run scripts/narrate.py, scripts/capture.py and scripts/edit_film.py in order with Kokoro, Chrome, Playwright and FFmpeg installed.
 
 ## Latest wet model and gallery
 

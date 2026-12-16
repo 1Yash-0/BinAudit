@@ -110,9 +110,56 @@ select,button,.upload{padding:9px;font-size:14px}
 nav button{font-size:13px;padding:5px}
 #gallery .row{gap:3px}
 }
+
+:root{--ink:#102e28;--line:#d4ded8;--accent:#00674e}
+body{color:var(--ink);background:#f4f6f3;font-family:"Segoe UI",system-ui,sans-serif}
+main,header{width:min(1184px,92%)}
+header{height:72px;border:0;position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 0 0 100vmax white;clip-path:inset(0 -100vmax)}
+strong svg{color:var(--accent)}
+nav{height:100%;gap:16px}nav button,nav button[aria-current=true]{background:none;border:0;border-radius:0;height:100%;color:#51655e;padding:0 12px}
+nav button[aria-current=true]{box-shadow:inset 0 -3px var(--accent);color:var(--accent)}
+nav button:hover{color:var(--accent);background:#eff6f2}
+#settings{padding:10px 0;border-bottom:1px solid var(--line);gap:22px;margin:8px 0 18px}
+#settings select{min-height:38px;border:1px solid var(--line);border-radius:7px}
+#settings:after{content:"On-device processing";margin-left:auto;color:#486459;font-size:14px}
+#scan>.grid{grid-template-columns:1.08fr 1fr;gap:36px;margin:18px 0 28px}
+#review,#report article{padding:26px 28px;background:white;border:1px solid var(--line);border-radius:16px}
+h1{letter-spacing:-.035em;font-weight:650}h2{font-size:21px}
+button,select,.upload{color:var(--ink);border-color:var(--line);transition:background .16s ease}
+button.primary,#save{background:var(--accent);border-color:var(--accent);color:white}
+button.primary:hover,#save:hover{background:#004d3a}
+.upload{background:white;color:var(--accent);border-color:#97b8ad}
+.upload:hover{background:#e5f1eb}
+#viewer{overflow:hidden;border-radius:16px}
+#origin{border-radius:6px;background:#102e28e6;color:white}
+#guide{padding:14px 16px;background:#fff5e8;border-left:3px solid #d96623;border-radius:0 9px 9px 0;color:#69340e}
+#guide p{margin-top:6px;font-size:14px}
+#measure{margin:22px 0 4px;padding:16px 0 0;border-color:var(--line);font-weight:600}
+#number{font-size:36px;color:#a44110}
+#actions button{min-height:48px}
+#tools{background:#f1f6f3;padding:14px;border-radius:10px;border:0}
+#gallery .frames div,#proof img{background:#e3eae5}
+#gallery .tools{border-bottom:1px solid var(--line);padding-bottom:18px}
+#gallery .tools select{max-width:100%;width:100%}
+#proof h2{max-width:760px}
+#proof p{line-height:1.7}
+#proof table{background:white}
+#proof td,#proof th{padding:12px}
+#proof th{color:#476158}
+#report{padding-top:6px}
+#report .grid{gap:28px}
+#report #card{max-width:480px}
+#trend{max-height:320px;overflow:auto}
+#trend div{padding:12px 0}
+#scan,#report,#proof,#gallery{animation:appear .22s ease-out}
+@keyframes appear{from{opacity:.65;transform:translateY(4px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:850px){#settings:after{display:none}#review,#report article{padding:18px}#scan>.grid{gap:16px}nav{gap:4px}}
+@media(max-width:760px){header{height:auto;padding:12px 0 0;gap:6px}nav{height:46px;gap:0}nav button,nav button[aria-current=true]{padding:0 5px;font-size:13px}
+#scan>.grid{grid-template-columns:1fr}#settings{gap:6px;margin-top:4px}#originCaption{font-size:12px}#proof td,#proof th{padding:7px 3px}#settings select{min-width:0}#settings label{min-width:0}#gallery select{font-size:13px}#review{padding:16px}}
 </style></head>
 <body><header><strong><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8M10 10h12l-1 13H11ZM8 10h16M13 6h6"/></svg>BinAudit</strong>
-<nav><button aria-current="true" id="scanTab">Inspect</button><button id="floorTab">Floor report</button><button id="proofTab">Benchmarks</button><button id="galleryTab">Gallery</button></nav></header>
+<nav><button aria-current="true" id="scanTab">Inspect</button><button id="floorTab">Floor report</button><button id="proofTab">Evidence</button><button id="galleryTab">Gallery</button></nav></header>
 <main><div id="settings" class="row"><label>Block<select id="block"><option>A</option><option>B</option></select></label>
 <label>Floor<select id="floor"><option>2</option><option>1</option><option>3</option></select></label>
 <label>Stream<select id="bin"><option>Dry</option><option>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
@@ -135,7 +182,7 @@ nav button{font-size:13px;padding:5px}
 <div id="tools" hidden>Paint visible waste. Leave the background clear.
 <div class="row"><select id="brush" aria-label="Paint region"><option>Correct stream</option><option>Misplaced</option><option>Erase</option></select><button id="undo">Undo</button><button id="reset">Clear masks</button></div></div>
 <div id="confirm" hidden><label><input id="check" type="checkbox"> I checked the mask against the photo.</label><button id="save" class="primary">Save to floor report</button></div>
-<p class="note">Photos stay in this browser. For one item, frame it tightly. For mixed waste, check every mask. Skip empty bins. All three wet models falsely scored all six empty test photos.</p>
+<p class="note">Photos stay in this browser. For one item, frame it tightly. For mixed waste, check every mask. Skip empty bins. Uncertain uploads pause for manual review. Confirm visible waste before saving.</p>
 <small>General scans cover bottles, cups and selected foods. Sanitary and battery examples use generated shapes.</small>
 </article></div></section>
 <section id="report" hidden><h1>Weekly floor report</h1><div class="grid"><article>
@@ -149,7 +196,7 @@ nav button{font-size:13px;padding:5px}
 <div class="tools">
 <label>Photos<select id="cohort"><option value="fresh">24 unseen</option><option value="replay">53 earlier</option><option value="all">All 77</option></select></label>
 <label>Compare<select id="pair"><option value="current,candidate">Previous vs latest</option><option value="original,current">Original vs previous</option><option value="original,candidate">Original vs latest</option></select></label>
-<label>Result<select id="outcome"><option>All</option><option>Better</option><option>Worse</option><option>Tie</option><option>Empty</option></select></label>
+<label>Result<select id="outcome"><option>All</option><option>Better</option><option>Worse</option><option>Tie</option><option>Empty</option><option>Paused</option></select></label>
 <label>Order<select id="order"><option>Date</option><option>Biggest gain</option><option>Biggest loss</option></select></label>
 </div>
 <div class="row"><b id="total" role="status">Loading photos…</b><button id="resetGallery">Reset filters</button></div>
@@ -160,6 +207,11 @@ nav button{font-size:13px;padding:5px}
 <dialog id="preview"><div class="row"><h2 id="caption"></h2><button id="close">Close</button></div><div class="frames"><div class="frame"><img id="large" alt=""></div></div></dialog>
 </section>
 <section id="proof"  hidden><h1>Field benchmarks</h1>
+<details><summary>Other datasets and empty bins</summary>
+<p>We kept the previous wet model. Adding West Bengal training data raised dry pixel recall on DWSD from 47.8% to 98.9% across 83 test crops, but organic recall on 2,470 independent ReciclAI crops fell from 74.4% to 54.7%. These checks measure labelled material pixels only. ReciclAI capture locations are unverified.</p>
+<p>We adjusted the empty-bin threshold after reviewing these pictures. It paused 7 of 7 empty photos and 9 of 71 occupied photos. Six of those empty photos appear in Gallery. This check still needs independent testing.</p></details>
+<h2>Empty-bin check</h2><p>After reviewing earlier failures, we added a separate occupancy check. It paused all seven empty examples and nine of 71 occupied photos in a retrospective check. An operator can still paint a mask. These numbers need independent validation.</p>
+<h2>Across datasets</h2><p>We trained a candidate on TU Wien images and 341 images from West Bengal. It recognized more marked dry pixels but fewer food pixels on a separate municipal dataset. The deployed model retains the stronger household validation result. <a href="transfer.json">Pixel recall by dataset</a></p>
 <h2>Latest wet model · 24 previously unseen photos</h2>
 <p>On 16 contaminated and eight clean photos, mean error fell from 6.61 to 3.81 percentage points. Pooled contaminant overlap rose from 62.6% to 71.1%. The latest model was closer on 18 photos. These are new captures from the same household and camera on held-out dates. Eight similar captures were excluded. There were no new empty controls.</p>
 <button id="seeGallery">Compare all photos</button>

@@ -1,6 +1,6 @@
 // One image strip per photo keeps the four comparison views in sync.
 const models={original:'Original',current:'Previous',candidate:'Latest'}
-let galleryData, pageIndex=0
+let paused, galleryData, pageIndex=0
 const perPage=6
 const filters=['cohort','pair','outcome','order']
 
@@ -15,6 +15,12 @@ function galleryCard(row,a,b){
   const difference=row.state==='Empty'?'No score expected':row.state+' · '+Math.abs(row.change).toFixed(3)+' pp'
   heading.textContent=row.date+' · '+(row.group==='fresh'?'Unseen':'Earlier')+' · '+difference
   article.append(heading)
+  if(paused.has(row.key)){
+    const note=document.createElement('p')
+    note.textContent='Scan paused · Review manually. Estimates below show the model before the empty-bin check.'
+    note.style.color='#9a4214'
+    article.append(note)
+  }
   const frames=document.createElement('div')
   frames.className='frames'
   const entries=[['Photo',0,null],[models[a],1+Object.keys(models).indexOf(a),row[a].score],
@@ -58,7 +64,7 @@ function renderGallery(){
     const error=m=>r[m].score===null?100:Math.abs(r[m].score-r.truth)
     const change=error(a)-error(b)
     const state=r.truth<0?'Empty':change>0?'Better':change<0?'Worse':'Tie'
-    if(el('outcome').value==='All'||el('outcome').value===state) matches.push({...r,state,change})
+    if(el('outcome').value==='All'||el('outcome').value===state||(el('outcome').value==='Paused'&&paused.has(r.key))) matches.push({...r,state,change})
   }
   const order=el('order').selectedIndex
   matches.sort((x,y)=>order?(order===1?1:-1)*(y.change-x.change):x.date.localeCompare(y.date))
@@ -86,9 +92,27 @@ el('galleryTab').onclick=el('seeGallery').onclick=async()=>{
   el('gallery').hidden=false
   window.scrollTo(0,0)
   try{
+    if(!paused){
+      const checks=await fetch('occupancy.json').then(r=>r.json())
+      paused=new Set(checks.rows.filter(r=>r.logit<Math.log(9)).map(r=>r.key))
+    }
     galleryData ||= await fetch('gallery.json').then(r=>r.json())
     renderGallery()
   }catch{el('total').textContent='Gallery unavailable. Press Gallery to retry.'}
 }
 
-if(location.hash==='#gallery') el('galleryTab').click()
+const routes={inspect:'scanTab',report:'floorTab',evidence:'proofTab',gallery:'galleryTab'}
+function restoreRoute(){
+  const id=routes[location.hash.slice(1)]||'scanTab'
+  el(id).click()
+}
+for(const [route,id] of Object.entries(routes)){
+  el(id).addEventListener('click',()=>{
+    if(location.hash!=='#'+route) history.pushState(null,'','#'+route)
+    window.scrollTo(0,0)
+  })
+}
+el('seeGallery').onclick=()=>el('galleryTab').click()
+window.addEventListener('popstate',restoreRoute)
+if(!Object.hasOwn(routes,location.hash.slice(1))) history.replaceState(null,'','#inspect')
+else restoreRoute()

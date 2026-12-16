@@ -30,6 +30,8 @@ Food and other misplaced waste in dry hostel bins complicate recycling. BinAudit
 
 ## What comes next
 
+A new check paused seven empty photos, but also paused nine occupied bins. I chose its threshold after reviewing those examples. In a separate experiment, adding DWSD images reduced organic recall on ReciclAI, so I kept the previous segmentation model.
+
 Validate empty-bin rejection and real-world item recognition before a campus rollout. Shared records across housekeeping devices would require a campus-managed store.
 
 Built with Python, Ultralytics YOLO11, Open Images, ONNX Runtime Web, JavaScript, Canvas and Hugging Face Spaces.

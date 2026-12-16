@@ -42,7 +42,7 @@ async function showPhoto(src,isSample){
     sample=isSample
     el('originCaption').hidden=el('guide').hidden=!field
     el('material').hidden=sample
-    el('run').textContent=field?'Run wet model':'Scan photo'
+    el('run').textContent=field?'Check wet bin':'Scan photo'
     el('bin').disabled=field
     if(field) el('bin').selectedIndex=1
     const side=Math.min(image.width,image.height)
@@ -101,6 +101,15 @@ async function scan(wet=false){
   el('message').textContent='Running the model on this device…'
   try{
     ort.env.wasm.numThreads=1
+    if(!sample){
+      el('message').textContent='Checking for visible waste…'
+      const present=await occupied()
+      if(token!==revision) return
+      if(!present){
+        el('message').textContent='Possibly empty or unclear. No score saved. Skip this bin or use Edit mask if waste is visible.'
+        return
+      }
+    }
     if(wet) wetSession ||= await ort.InferenceSession.create('pyramid.onnx',{executionProviders:['wasm']})
     else session ||= await ort.InferenceSession.create('model.onnx',{executionProviders:['wasm']})
     if(token!==revision) return
@@ -210,7 +219,11 @@ el('next').onclick=()=>{
   showPhoto('sample'+(++index%5)+'.jpg',true)
 }
 el('realSample').onclick=()=>showPhoto('field.png',true)
-el('file').onchange=e=>{if(e.target.files[0]) showPhoto(URL.createObjectURL(e.target.files[0]),false)}
+el('file').onchange=e=>{
+  const file=e.target.files[0]
+  if(file) showPhoto(URL.createObjectURL(file),false)
+  e.target.value=''
+}
 for(const key of ['floor','bin','block']) el(key).onchange=()=>{clearResult();if(!el('report').hidden) report()}
 el('floorTab').onclick=report
 el('scanTab').onclick=()=>{
@@ -231,7 +244,7 @@ el('save').onclick=()=>{
     catch{el('message').textContent='Storage unavailable. Allow site data to save.';return}
   }
   el('confirm').hidden=true
-  report()
+  el('floorTab').click()
 }
 el('samples').onclick=()=>{historyMode=true;report()}
 el('personal').onclick=()=>{historyMode=false;report()}
@@ -379,16 +392,7 @@ fetch('specialist.json').then(r=>r.json()).then(({rows,summary,contaminant_iou})
   el('april').selectedIndex=rows.length-1
   el('april').onchange()
 }).catch(()=>{el('wetStats').textContent='April measurements unavailable. Refresh to retry.'})
-let materialSession
-el('material').onclick=async()=>{
-  if(!original||sample) return
-  const token=revision
-  el('material').disabled=true
-  el('reading').textContent='Checking the main item…'
-  try{
-    ort.env.wasm.numThreads=1
-    materialSession ||= await ort.InferenceSession.create('material.onnx',{executionProviders:['wasm']})
-    if(token!==revision) return
+function photoTensor(){
     const source=document.createElement('canvas')
     source.width=source.height=640
     source.getContext('2d').putImageData(original,0,0)
@@ -401,6 +405,31 @@ el('material').onclick=async()=>{
     const x=new Float32Array(3*224*224)
     for(let i=0;i<50176;i++){
       for(let c=0;c<3;c++) x[c*50176+i]=rgb[4*i+c]/255
+    }
+
+    return x
+}
+let occupancySession
+async function occupied(){
+  ort.env.wasm.numThreads=1
+  occupancySession ||= await ort.InferenceSession.create('occupancy.onnx',{executionProviders:['wasm']})
+  const answer=await occupancySession.run({images:new ort.Tensor('float32',photoTensor(),[1,3,224,224])})
+  return Object.values(answer)[0].data[0]>=Math.log(9)
+}
+let materialSession
+el('material').onclick=async()=>{
+  if(!original||sample) return
+  const token=revision
+  el('material').disabled=true
+  el('reading').textContent='Checking the main item…'
+  try{
+    ort.env.wasm.numThreads=1
+    materialSession ||= await ort.InferenceSession.create('material.onnx',{executionProviders:['wasm']})
+    if(token!==revision) return
+    const x=photoTensor()
+    if(!await occupied()){
+      if(token===revision) el('reading').textContent='Possibly empty or unclear. Try a closer photo.'
+      return
     }
     const outputs=await materialSession.run({images:new ort.Tensor('float32',x,[1,3,224,224])})
     if(token!==revision) return

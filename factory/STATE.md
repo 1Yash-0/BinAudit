@@ -1,5 +1,11 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 010](iterations/010.md) · [Live gallery](https://neur0n1-binaudit-hosting.static.hf.space/#gallery) dfce112
+
+- Kept the existing wet model after joint training on 58 TU Wien and 341 DWSD samples. ReciclAI transfer was worse for organics. No verified third-location whole-bin masks yet.
+- New empty check paused 7/7 empties and 9/71 occupied photos retrospectively. Signed-out Chrome checked the uploaded empty photo, mobile widths, 77 gallery records, paused filter and report. 16 tests passed locally.
+- Local CUDA joint run 23.65 s. Kaggle GPU 0.0 / 10 h. Rebuilt 134 s narrated screen demo and ZIP. No submission. Next collect independent full-bin masks and empty controls with site IDs.
+
 16 Dec 2026 · [Iteration 009](iterations/009.md) · [Live gallery](https://neur0n1-binaudit-hosting.static.hf.space/#gallery) 3ef6c53
 
 - EfficientNet wet model shipped. Mean area error 3.81 pp on 24 unseen captures from the same household, versus 6.61 pp previously. All six earlier empty controls still failed. Independent Remondis bag pointing 28.7% on 557 eligible frames. Cross-site area validation still needed.

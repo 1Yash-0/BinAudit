@@ -117,6 +117,16 @@ with sync_playwright() as api:
         if r["key"] == key
     )
     assert abs(score - expected) < 0.2, (score, expected)
+    empty = "runs/tuw/extra-2024-03-12_16%3A48%3A15.583574-images.png"
+    page.set_input_files("#file", empty)
+    page.wait_for_selector("#tools")
+    page.click("#wetRun")
+    page.wait_for_function(
+        "document.querySelector('#message').innerText.includes('Possibly empty')",
+        timeout=25000,
+    )
+    assert page.is_hidden("#confirm") and page.inner_text("#number") == "—"
+    page.screenshot(path="runs/emptycheck.png")
     page.click("#proofTab")
     page.wait_for_function(
         "document.querySelector('#wetView').naturalWidth>0", timeout=60000
@@ -150,6 +160,12 @@ with sync_playwright() as api:
     page.click("#resetGallery")
     page.select_option("#cohort", "all")
     assert "77 matching" in page.inner_text("#total")
+    page.select_option("#outcome", "Paused")
+    assert "15 matching" in page.inner_text("#total"), page.inner_text("#total")
+    page.go_back()
+    assert page.is_visible("#proof")
+    page.go_forward()
+    assert page.is_visible("#gallery")
     page.set_viewport_size({"width": 360, "height": 800})
     page.screenshot(path="runs/gallery-mobile.png")
     for tab in ["galleryTab", "proofTab", "floorTab", "scanTab"]:
