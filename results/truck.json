@@ -1,0 +1,3947 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.8248169",
+  "frames": 564,
+  "eligible": 557,
+  "stats": {
+    "box_share": 0.12671254045038455,
+    "center": 0.1400359066427289,
+    "current": 0.19210053859964094,
+    "candidate": 0.2872531418312388
+  },
+  "rows": [
+    {
+      "id": "1001",
+      "box_share": 0.11227864583333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1003",
+      "box_share": 0.05496961805555556,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1005",
+      "box_share": 0.0,
+      "center": 0
+    },
+    {
+      "id": "1006",
+      "box_share": 0.09765190972222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1007",
+      "box_share": 0.046015625,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1008",
+      "box_share": 0.014895833333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1011",
+      "box_share": 0.07677517361111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1013",
+      "box_share": 0.07448350694444444,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1015",
+      "box_share": 0.21286458333333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1016",
+      "box_share": 0.036458333333333336,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1017",
+      "box_share": 0.08223090277777778,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1018",
+      "box_share": 0.26141927083333333,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1021",
+      "box_share": 0.03453125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1023",
+      "box_share": 0.12128472222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1029",
+      "box_share": 0.03753472222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1030",
+      "box_share": 0.049192708333333335,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1032",
+      "box_share": 0.031822916666666666,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1033",
+      "box_share": 0.131484375,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1035",
+      "box_share": 0.15477864583333334,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "1037",
+      "box_share": 0.029010416666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1049",
+      "box_share": 0.03986979166666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1050",
+      "box_share": 0.0,
+      "center": 0
+    },
+    {
+      "id": "1051",
+      "box_share": 0.053415798611111114,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1052",
+      "box_share": 0.0815625,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1053",
+      "box_share": 0.1210373263888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1055",
+      "box_share": 0.0875,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1058",
+      "box_share": 0.15221354166666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1060",
+      "box_share": 0.08932291666666667,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1062",
+      "box_share": 0.04980034722222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1063",
+      "box_share": 0.08142361111111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1064",
+      "box_share": 0.051883680555555554,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1065",
+      "box_share": 0.016770833333333332,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1066",
+      "box_share": 0.01918402777777778,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1067",
+      "box_share": 0.03244791666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1068",
+      "box_share": 0.02064670138888889,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1069",
+      "box_share": 0.018949652777777777,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1071",
+      "box_share": 0.013606770833333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1074",
+      "box_share": 0.03275173611111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1076",
+      "box_share": 0.03203125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1078",
+      "box_share": 0.15400607638888889,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1080",
+      "box_share": 0.0203125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1081",
+      "box_share": 0.13463541666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1082",
+      "box_share": 0.14045572916666665,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1083",
+      "box_share": 0.010846354166666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1084",
+      "box_share": 0.008125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1085",
+      "box_share": 0.015190972222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1086",
+      "box_share": 0.09572916666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1087",
+      "box_share": 0.10885416666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1089",
+      "box_share": 0.21885416666666666,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1094",
+      "box_share": 0.086875,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1096",
+      "box_share": 0.0,
+      "center": 0
+    },
+    {
+      "id": "1097",
+      "box_share": 0.021393229166666666,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1098",
+      "box_share": 0.031549479166666665,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "1099",
+      "box_share": 0.03661458333333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1104",
+      "box_share": 0.1368359375,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1106",
+      "box_share": 0.0668142361111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1108",
+      "box_share": 0.112265625,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1109",
+      "box_share": 0.0095703125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1110",
+      "box_share": 0.01984375,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "1116",
+      "box_share": 0.029340277777777778,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "880",
+      "box_share": 0.11772569444444445,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "881",
+      "box_share": 0.00026041666666666666,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "882",
+      "box_share": 0.06963541666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "883",
+      "box_share": 0.13125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "885",
+      "box_share": 0.0759375,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "886",
+      "box_share": 0.09691840277777777,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "887",
+      "box_share": 0.07583333333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "888",
+      "box_share": 0.02703125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "890",
+      "box_share": 0.017473958333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "894",
+      "box_share": 0.0,
+      "center": 0
+    },
+    {
+      "id": "895",
+      "box_share": 0.021440972222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "897",
+      "box_share": 0.03962239583333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "899",
+      "box_share": 0.11993489583333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "900",
+      "box_share": 0.15016493055555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "901",
+      "box_share": 0.055434027777777777,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "902",
+      "box_share": 0.03854166666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "904",
+      "box_share": 0.28295572916666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "906",
+      "box_share": 0.0101171875,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "907",
+      "box_share": 0.02,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "908",
+      "box_share": 0.07964409722222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "909",
+      "box_share": 0.01453125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "910",
+      "box_share": 0.016631944444444446,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "911",
+      "box_share": 0.02588107638888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "914",
+      "box_share": 0.26196180555555554,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "916",
+      "box_share": 0.09650173611111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "917",
+      "box_share": 0.0244921875,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "918",
+      "box_share": 0.014097222222222223,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "920",
+      "box_share": 0.1841796875,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "921",
+      "box_share": 0.01546875,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "927",
+      "box_share": 0.0205078125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "929",
+      "box_share": 0.01869357638888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "930",
+      "box_share": 0.15724826388888888,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "931",
+      "box_share": 0.033328993055555554,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "933",
+      "box_share": 0.05821614583333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "934",
+      "box_share": 0.06380208333333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "935",
+      "box_share": 0.020338541666666668,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "936",
+      "box_share": 0.04083767361111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "937",
+      "box_share": 0.19211805555555556,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "938",
+      "box_share": 0.057734375,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "941",
+      "box_share": 0.1258159722222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "942",
+      "box_share": 0.0,
+      "center": 0
+    },
+    {
+      "id": "943",
+      "box_share": 0.1996050347222222,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "948",
+      "box_share": 0.18668836805555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "949",
+      "box_share": 0.08302083333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "950",
+      "box_share": 0.04610243055555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "951",
+      "box_share": 0.056827256944444446,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "952",
+      "box_share": 0.038802083333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "953",
+      "box_share": 0.01361111111111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "956",
+      "box_share": 0.07648003472222223,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "957",
+      "box_share": 0.11657986111111111,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "958",
+      "box_share": 0.14473958333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "960",
+      "box_share": 0.11854600694444445,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "961",
+      "box_share": 0.13552083333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "962",
+      "box_share": 0.0,
+      "center": 0
+    },
+    {
+      "id": "963",
+      "box_share": 0.04108506944444444,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "964",
+      "box_share": 0.05393229166666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "965",
+      "box_share": 0.09401475694444444,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "966",
+      "box_share": 0.04568142361111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "967",
+      "box_share": 0.05137152777777778,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "968",
+      "box_share": 0.0,
+      "center": 0
+    },
+    {
+      "id": "970",
+      "box_share": 0.016080729166666665,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "971",
+      "box_share": 0.08864583333333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "973",
+      "box_share": 0.0700173611111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "974",
+      "box_share": 0.016575520833333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "975",
+      "box_share": 0.021666666666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "977",
+      "box_share": 0.04848090277777778,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "978",
+      "box_share": 0.036223958333333334,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "979",
+      "box_share": 0.1363454861111111,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "980",
+      "box_share": 0.030837673611111113,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "981",
+      "box_share": 0.030907118055555554,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "982",
+      "box_share": 0.22871961805555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "983",
+      "box_share": 0.02243923611111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "984",
+      "box_share": 0.12555989583333332,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "986",
+      "box_share": 0.031996527777777777,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "989",
+      "box_share": 0.011284722222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "990",
+      "box_share": 0.31080729166666665,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "991",
+      "box_share": 0.07092013888888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "992",
+      "box_share": 0.04502604166666667,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "993",
+      "box_share": 0.0836328125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "995",
+      "box_share": 0.015412326388888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "996",
+      "box_share": 0.046440972222222224,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "997",
+      "box_share": 0.04757378472222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "998",
+      "box_share": 0.209375,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "999",
+      "box_share": 0.014131944444444445,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h07m39s689",
+      "box_share": 0.18781828703703704,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h07m47s829",
+      "box_share": 0.12750385802469136,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h07m48s853",
+      "box_share": 0.11654706790123456,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h07m52s746",
+      "box_share": 0.07960648148148149,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h07m55s666",
+      "box_share": 0.07251157407407408,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h07m58s489",
+      "box_share": 0.26580439814814816,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m01s277",
+      "box_share": 0.17942515432098766,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m02s841",
+      "box_share": 0.0884375,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m03s866",
+      "box_share": 0.14335648148148147,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m05s601",
+      "box_share": 0.16239776234567901,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m07s923",
+      "box_share": 0.14505979938271604,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m09s294",
+      "box_share": 0.23829475308641976,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m10s332",
+      "box_share": 0.10844521604938272,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m11s650",
+      "box_share": 0.13463927469135803,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m12s746",
+      "box_share": 0.161514274691358,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m14s237",
+      "box_share": 0.17222608024691358,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m15s557",
+      "box_share": 0.07517746913580246,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m23s064",
+      "box_share": 0.04703317901234568,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m27s023",
+      "box_share": 0.08257137345679012,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m33s034",
+      "box_share": 0.0654861111111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m36s060",
+      "box_share": 0.2636574074074074,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m37s922",
+      "box_share": 0.1267457561728395,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m39s791",
+      "box_share": 0.09589891975308643,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m41s491",
+      "box_share": 0.07880015432098765,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m44s711",
+      "box_share": 0.05286458333333333,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m51s083",
+      "box_share": 0.14580439814814813,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m53s141",
+      "box_share": 0.07046296296296296,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m54s525",
+      "box_share": 0.13360532407407408,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h08m56s038",
+      "box_share": 0.03265625,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m00s374",
+      "box_share": 0.21468364197530865,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m02s029",
+      "box_share": 0.08674382716049382,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m04s244",
+      "box_share": 0.31960648148148146,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m06s475",
+      "box_share": 0.28193287037037035,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m12s645",
+      "box_share": 0.08482253086419753,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m15s222",
+      "box_share": 0.13616512345679013,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m16s659",
+      "box_share": 0.18202546296296296,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m17s709",
+      "box_share": 0.14469328703703704,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m22s418",
+      "box_share": 0.07470100308641975,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m24s599",
+      "box_share": 0.14748456790123457,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m26s808",
+      "box_share": 0.1080883487654321,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m28s697",
+      "box_share": 0.03995177469135802,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m29s583",
+      "box_share": 0.24472993827160494,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m30s792",
+      "box_share": 0.16791087962962964,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m31s986",
+      "box_share": 0.2245582561728395,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m34s465",
+      "box_share": 0.12756172839506172,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m36s927",
+      "box_share": 0.10970486111111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m38s672",
+      "box_share": 0.15051311728395061,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m39s845",
+      "box_share": 0.1387692901234568,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m41s932",
+      "box_share": 0.11270061728395062,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m42s958",
+      "box_share": 0.14164930555555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m44s239",
+      "box_share": 0.10526620370370371,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m47s722",
+      "box_share": 0.04786844135802469,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h09m57s592",
+      "box_share": 0.10001929012345678,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m00s323",
+      "box_share": 0.06340277777777778,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m03s506",
+      "box_share": 0.08851466049382715,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m04s841",
+      "box_share": 0.05068287037037037,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m07s709",
+      "box_share": 0.03728395061728395,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m08s708",
+      "box_share": 0.03510802469135803,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m10s078",
+      "box_share": 0.04389467592592593,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m13s266",
+      "box_share": 0.050923996913580245,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m15s126",
+      "box_share": 0.09283179012345678,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m15s988",
+      "box_share": 0.10143518518518518,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m17s042",
+      "box_share": 0.11325617283950618,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m19s930",
+      "box_share": 0.09003858024691358,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m23s179",
+      "box_share": 0.1271064814814815,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m24s191",
+      "box_share": 0.26436149691358024,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m25s258",
+      "box_share": 0.16756558641975308,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m28s287",
+      "box_share": 0.2985127314814815,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m29s296",
+      "box_share": 0.35491319444444447,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m30s231",
+      "box_share": 0.3469116512345679,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m31s895",
+      "box_share": 0.16900462962962962,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m32s929",
+      "box_share": 0.250108024691358,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m33s925",
+      "box_share": 0.21286844135802468,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m36s407",
+      "box_share": 0.19156635802469135,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m37s758",
+      "box_share": 0.06055555555555556,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m38s841",
+      "box_share": 0.04629243827160494,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m41s298",
+      "box_share": 0.2627951388888889,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m42s399",
+      "box_share": 0.25627314814814817,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m43s555",
+      "box_share": 0.11569637345679012,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m54s726",
+      "box_share": 0.06094135802469136,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h10m57s483",
+      "box_share": 0.12326774691358025,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m01s251",
+      "box_share": 0.09284722222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m02s709",
+      "box_share": 0.31070408950617284,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m03s728",
+      "box_share": 0.14848765432098765,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m06s329",
+      "box_share": 0.05165509259259259,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m12s516",
+      "box_share": 0.04138695987654321,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m22s697",
+      "box_share": 0.14599729938271605,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m24s758",
+      "box_share": 0.14352237654320987,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m26s329",
+      "box_share": 0.11104359567901234,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m31s884",
+      "box_share": 0.06399498456790123,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m42s165",
+      "box_share": 0.07298032407407408,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m48s993",
+      "box_share": 0.08946373456790123,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m49s961",
+      "box_share": 0.1352469135802469,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m52s229",
+      "box_share": 0.05763888888888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m54s363",
+      "box_share": 0.0933641975308642,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m56s556",
+      "box_share": 0.0641087962962963,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m57s996",
+      "box_share": 0.10413001543209877,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h11m59s743",
+      "box_share": 0.07111496913580247,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m03s307",
+      "box_share": 0.028304398148148148,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m07s047",
+      "box_share": 0.11009066358024691,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m08s305",
+      "box_share": 0.058952546296296295,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m10s104",
+      "box_share": 0.10299382716049382,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m13s009",
+      "box_share": 0.10558641975308641,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m14s099",
+      "box_share": 0.0636766975308642,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m16s137",
+      "box_share": 0.18404706790123457,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m17s576",
+      "box_share": 0.16749614197530865,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m18s940",
+      "box_share": 0.14780478395061727,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m20s501",
+      "box_share": 0.1779610339506173,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m21s789",
+      "box_share": 0.1783179012345679,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m24s379",
+      "box_share": 0.1828298611111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m25s305",
+      "box_share": 0.1469193672839506,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m26s340",
+      "box_share": 0.24319637345679013,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m27s738",
+      "box_share": 0.22131558641975307,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m28s963",
+      "box_share": 0.24564236111111112,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m29s947",
+      "box_share": 0.15872685185185184,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m30s934",
+      "box_share": 0.1193846450617284,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m32s726",
+      "box_share": 0.1232349537037037,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m35s402",
+      "box_share": 0.1804591049382716,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m37s307",
+      "box_share": 0.11624421296296296,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m40s129",
+      "box_share": 0.22474922839506173,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m43s484",
+      "box_share": 0.1298244598765432,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m47s397",
+      "box_share": 0.27439814814814817,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m49s741",
+      "box_share": 0.1854957561728395,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m52s703",
+      "box_share": 0.14382908950617285,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m55s124",
+      "box_share": 0.10168595679012346,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m58s522",
+      "box_share": 0.29245756172839504,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h12m59s593",
+      "box_share": 0.16003086419753088,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m01s076",
+      "box_share": 0.12360918209876544,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m02s559",
+      "box_share": 0.17633487654320987,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m04s324",
+      "box_share": 0.1394753086419753,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m05s555",
+      "box_share": 0.19545717592592593,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m07s632",
+      "box_share": 0.1541280864197531,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m08s788",
+      "box_share": 0.1181346450617284,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m11s002",
+      "box_share": 0.13987461419753086,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m12s561",
+      "box_share": 0.09108024691358024,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m13s681",
+      "box_share": 0.18674961419753086,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m16s518",
+      "box_share": 0.11827546296296296,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m18s473",
+      "box_share": 0.10135223765432098,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m24s377",
+      "box_share": 0.10985918209876543,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m27s758",
+      "box_share": 0.23322145061728394,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m29s488",
+      "box_share": 0.16759837962962962,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m32s329",
+      "box_share": 0.12905671296296295,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m33s519",
+      "box_share": 0.10988425925925926,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m36s652",
+      "box_share": 0.25002314814814813,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m41s381",
+      "box_share": 0.1457831790123457,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m43s705",
+      "box_share": 0.06754050925925927,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m46s790",
+      "box_share": 0.10802469135802469,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m49s401",
+      "box_share": 0.2060570987654321,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m50s923",
+      "box_share": 0.19018132716049382,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m51s979",
+      "box_share": 0.042980324074074074,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m55s234",
+      "box_share": 0.25937307098765433,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m56s599",
+      "box_share": 0.30069251543209874,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m58s047",
+      "box_share": 0.10651813271604939,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h13m59s295",
+      "box_share": 0.08747106481481481,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m00s953",
+      "box_share": 0.10817515432098765,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m05s690",
+      "box_share": 0.23180748456790123,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m06s814",
+      "box_share": 0.22658950617283952,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m08s009",
+      "box_share": 0.09958140432098765,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m09s263",
+      "box_share": 0.10265625,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m15s925",
+      "box_share": 0.07485725308641976,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m17s911",
+      "box_share": 0.08652199074074074,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m20s567",
+      "box_share": 0.0827025462962963,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m27s730",
+      "box_share": 0.06410686728395061,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m32s433",
+      "box_share": 0.05704861111111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m33s275",
+      "box_share": 0.18986496913580247,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m35s849",
+      "box_share": 0.15104166666666666,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m37s316",
+      "box_share": 0.14354166666666668,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m39s822",
+      "box_share": 0.2177199074074074,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m41s236",
+      "box_share": 0.21727623456790124,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m42s568",
+      "box_share": 0.27068287037037037,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m44s636",
+      "box_share": 0.210570987654321,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m46s075",
+      "box_share": 0.08213541666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m47s434",
+      "box_share": 0.2500752314814815,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m48s556",
+      "box_share": 0.10725501543209877,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m49s922",
+      "box_share": 0.06996527777777778,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m51s192",
+      "box_share": 0.09737268518518519,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m54s986",
+      "box_share": 0.240889274691358,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m55s957",
+      "box_share": 0.1189236111111111,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m58s077",
+      "box_share": 0.14961805555555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h14m59s651",
+      "box_share": 0.15839313271604938,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m03s740",
+      "box_share": 0.08261574074074074,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m05s347",
+      "box_share": 0.10518711419753086,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m06s384",
+      "box_share": 0.18428819444444444,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m07s649",
+      "box_share": 0.17916666666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m11s082",
+      "box_share": 0.07007716049382716,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m16s337",
+      "box_share": 0.11254243827160494,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m17s273",
+      "box_share": 0.1334201388888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m23s453",
+      "box_share": 0.09092013888888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m25s089",
+      "box_share": 0.06182484567901234,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m26s498",
+      "box_share": 0.16218171296296297,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m27s922",
+      "box_share": 0.09846643518518519,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m30s560",
+      "box_share": 0.07993248456790124,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m49s330",
+      "box_share": 0.14456211419753087,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m50s662",
+      "box_share": 0.13319251543209876,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m52s211",
+      "box_share": 0.06174189814814815,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m55s383",
+      "box_share": 0.09329475308641975,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h15m58s840",
+      "box_share": 0.27400270061728393,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m00s182",
+      "box_share": 0.30125771604938273,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m01s782",
+      "box_share": 0.196460262345679,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m02s947",
+      "box_share": 0.14499807098765433,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m04s553",
+      "box_share": 0.20361882716049381,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m08s474",
+      "box_share": 0.2916840277777778,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m10s286",
+      "box_share": 0.19104552469135802,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m11s655",
+      "box_share": 0.2733024691358025,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m14s777",
+      "box_share": 0.2285841049382716,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m16s041",
+      "box_share": 0.09159529320987654,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m17s946",
+      "box_share": 0.25426697530864195,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m21s855",
+      "box_share": 0.14076581790123457,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m22s945",
+      "box_share": 0.1366010802469136,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m26s382",
+      "box_share": 0.1056057098765432,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m27s682",
+      "box_share": 0.10468171296296297,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m41s554",
+      "box_share": 0.14536458333333332,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m43s496",
+      "box_share": 0.08615933641975308,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m52s754",
+      "box_share": 0.20768904320987655,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h16m56s984",
+      "box_share": 0.24262345679012345,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m00s280",
+      "box_share": 0.2421412037037037,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m01s885",
+      "box_share": 0.19559413580246915,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m03s645",
+      "box_share": 0.21294560185185185,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m06s243",
+      "box_share": 0.24695216049382715,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m07s474",
+      "box_share": 0.21856867283950618,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m08s743",
+      "box_share": 0.22477430555555555,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m11s223",
+      "box_share": 0.09027199074074074,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m12s471",
+      "box_share": 0.1708989197530864,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m18s892",
+      "box_share": 0.14720100308641976,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m29s999",
+      "box_share": 0.16716242283950616,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m32s046",
+      "box_share": 0.24504822530864198,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m37s507",
+      "box_share": 0.2438618827160494,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m40s604",
+      "box_share": 0.15794367283950617,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m42s249",
+      "box_share": 0.12726273148148148,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m44s674",
+      "box_share": 0.2347048611111111,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m47s838",
+      "box_share": 0.23558449074074075,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m52s012",
+      "box_share": 0.1229320987654321,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m53s356",
+      "box_share": 0.047114197530864196,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m56s883",
+      "box_share": 0.04157986111111111,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h17m58s430",
+      "box_share": 0.15986111111111112,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m00s065",
+      "box_share": 0.12135802469135802,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m01s665",
+      "box_share": 0.1257716049382716,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m03s897",
+      "box_share": 0.13647183641975308,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m05s930",
+      "box_share": 0.13127893518518519,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m07s729",
+      "box_share": 0.14172260802469136,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m11s529",
+      "box_share": 0.16237654320987654,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m12s662",
+      "box_share": 0.16863233024691357,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m14s455",
+      "box_share": 0.1768730709876543,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m16s193",
+      "box_share": 0.18653163580246915,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m17s785",
+      "box_share": 0.22310378086419752,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m20s117",
+      "box_share": 0.1925462962962963,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m25s490",
+      "box_share": 0.15214891975308642,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m27s908",
+      "box_share": 0.04785493827160494,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m28s921",
+      "box_share": 0.02761766975308642,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m31s605",
+      "box_share": 0.08529128086419753,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h18m33s056",
+      "box_share": 0.08833333333333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m07s972",
+      "box_share": 0.22950810185185186,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m09s527",
+      "box_share": 0.1606346450617284,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m11s486",
+      "box_share": 0.08434220679012346,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m13s518",
+      "box_share": 0.08448688271604939,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m15s705",
+      "box_share": 0.22474922839506173,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m16s955",
+      "box_share": 0.19392554012345678,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m18s753",
+      "box_share": 0.15979938271604938,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m19s955",
+      "box_share": 0.18338541666666666,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m22s513",
+      "box_share": 0.1435474537037037,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m23s703",
+      "box_share": 0.1304417438271605,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m26s236",
+      "box_share": 0.1025462962962963,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m33s875",
+      "box_share": 0.11263888888888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m34s960",
+      "box_share": 0.12595871913580248,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m36s460",
+      "box_share": 0.15459297839506173,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m37s968",
+      "box_share": 0.19695987654320987,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m39s028",
+      "box_share": 0.10764274691358025,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m40s278",
+      "box_share": 0.08164351851851852,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m41s798",
+      "box_share": 0.2773707561728395,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m46s271",
+      "box_share": 0.10647183641975308,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m47s259",
+      "box_share": 0.10862461419753086,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m52s506",
+      "box_share": 0.17906442901234568,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h19m57s784",
+      "box_share": 0.13240162037037037,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m02s684",
+      "box_share": 0.10537037037037036,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m04s630",
+      "box_share": 0.1560860339506173,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m06s542",
+      "box_share": 0.12015046296296296,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m07s600",
+      "box_share": 0.20224537037037038,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m10s208",
+      "box_share": 0.15156828703703704,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m13s533",
+      "box_share": 0.2676716820987654,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m15s080",
+      "box_share": 0.1127295524691358,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m17s153",
+      "box_share": 0.20919367283950618,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m20s770",
+      "box_share": 0.17334297839506174,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m23s644",
+      "box_share": 0.1300443672839506,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m26s317",
+      "box_share": 0.1233912037037037,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m30s439",
+      "box_share": 0.08857831790123456,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m32s806",
+      "box_share": 0.08081597222222223,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m34s488",
+      "box_share": 0.2537692901234568,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m35s552",
+      "box_share": 0.15160879629629628,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m37s533",
+      "box_share": 0.19023148148148147,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m38s646",
+      "box_share": 0.21600887345679012,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m43s151",
+      "box_share": 0.25418788580246915,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m46s204",
+      "box_share": 0.20197916666666665,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m47s586",
+      "box_share": 0.11409722222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m52s719",
+      "box_share": 0.2773341049382716,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m53s786",
+      "box_share": 0.2815528549382716,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m54s775",
+      "box_share": 0.18663001543209876,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m58s255",
+      "box_share": 0.2265162037037037,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h20m59s848",
+      "box_share": 0.12299382716049383,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m01s385",
+      "box_share": 0.15279513888888888,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m04s000",
+      "box_share": 0.2978780864197531,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m05s059",
+      "box_share": 0.2615991512345679,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m08s175",
+      "box_share": 0.03571180555555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m16s394",
+      "box_share": 0.21564814814814814,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m18s202",
+      "box_share": 0.22423225308641975,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m21s232",
+      "box_share": 0.15336805555555555,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m22s397",
+      "box_share": 0.11454668209876544,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m24s032",
+      "box_share": 0.06683641975308642,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m25s598",
+      "box_share": 0.05134837962962963,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m28s368",
+      "box_share": 0.08589891975308642,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m29s967",
+      "box_share": 0.13629243827160495,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m31s830",
+      "box_share": 0.11189814814814815,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m33s362",
+      "box_share": 0.22710841049382716,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m35s945",
+      "box_share": 0.14760223765432098,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m37s049",
+      "box_share": 0.06289351851851852,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m38s339",
+      "box_share": 0.2410378086419753,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m40s304",
+      "box_share": 0.14254822530864197,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m41s670",
+      "box_share": 0.1406346450617284,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m43s936",
+      "box_share": 0.11153163580246914,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m47s171",
+      "box_share": 0.08150848765432099,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m50s412",
+      "box_share": 0.1848881172839506,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m51s666",
+      "box_share": 0.16684413580246912,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m52s905",
+      "box_share": 0.25095293209876546,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m54s139",
+      "box_share": 0.2717168209876543,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m55s608",
+      "box_share": 0.23288773148148148,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h21m57s693",
+      "box_share": 0.1951388888888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m02s115",
+      "box_share": 0.0834375,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m04s605",
+      "box_share": 0.11231867283950617,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m05s848",
+      "box_share": 0.13066743827160493,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m08s366",
+      "box_share": 0.05703125,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m09s799",
+      "box_share": 0.05854359567901234,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m10s806",
+      "box_share": 0.04963541666666667,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m11s797",
+      "box_share": 0.060445601851851855,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m12s760",
+      "box_share": 0.0760300925925926,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m13s656",
+      "box_share": 0.07741512345679012,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m14s964",
+      "box_share": 0.05371527777777778,
+      "center": 0,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m17s361",
+      "box_share": 0.31351273148148145,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m18s467",
+      "box_share": 0.27295138888888887,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m20s000",
+      "box_share": 0.2471701388888889,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m21s435",
+      "box_share": 0.22266010802469136,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m23s033",
+      "box_share": 0.20796682098765432,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m29s915",
+      "box_share": 0.05504436728395062,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m31s908",
+      "box_share": 0.11996720679012346,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m33s410",
+      "box_share": 0.16164737654320988,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m41s531",
+      "box_share": 0.12844521604938272,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m42s722",
+      "box_share": 0.1413966049382716,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h22m46s330",
+      "box_share": 0.0759741512345679,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m10s115",
+      "box_share": 0.06005208333333333,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m11s766",
+      "box_share": 0.16488233024691357,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m13s157",
+      "box_share": 0.08951967592592593,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m17s132",
+      "box_share": 0.209429012345679,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m18s836",
+      "box_share": 0.1352758487654321,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m20s046",
+      "box_share": 0.16118055555555555,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m22s882",
+      "box_share": 0.10534722222222222,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m25s597",
+      "box_share": 0.08524305555555556,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m32s026",
+      "box_share": 0.2430690586419753,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m33s933",
+      "box_share": 0.19115354938271606,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m34s767",
+      "box_share": 0.18454475308641977,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m36s034",
+      "box_share": 0.16376736111111112,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m38s698",
+      "box_share": 0.17107831790123457,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m40s232",
+      "box_share": 0.1681269290123457,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m42s828",
+      "box_share": 0.15940972222222222,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m46s029",
+      "box_share": 0.22632523148148148,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m47s463",
+      "box_share": 0.13207561728395062,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m50s727",
+      "box_share": 0.12703317901234568,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m54s261",
+      "box_share": 0.1488213734567901,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m55s929",
+      "box_share": 0.1306442901234568,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h23m58s520",
+      "box_share": 0.04302469135802469,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m00s032",
+      "box_share": 0.1295023148148148,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m02s761",
+      "box_share": 0.1291454475308642,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m04s261",
+      "box_share": 0.09324845679012346,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m05s762",
+      "box_share": 0.048595679012345676,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m07s395",
+      "box_share": 0.11694251543209877,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m09s698",
+      "box_share": 0.09694058641975309,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m12s963",
+      "box_share": 0.05062692901234568,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m14s883",
+      "box_share": 0.07577546296296296,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m16s297",
+      "box_share": 0.09758680555555556,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m17s864",
+      "box_share": 0.1251176697530864,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m19s116",
+      "box_share": 0.14004050925925926,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m20s173",
+      "box_share": 0.16248842592592594,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m21s961",
+      "box_share": 0.0999074074074074,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m30s515",
+      "box_share": 0.08457561728395062,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m32s272",
+      "box_share": 0.09125,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m35s714",
+      "box_share": 0.07204668209876543,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m40s033",
+      "box_share": 0.10144483024691359,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m43s979",
+      "box_share": 0.048331404320987655,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m45s807",
+      "box_share": 0.04647762345679012,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m48s985",
+      "box_share": 0.08160493827160493,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m50s808",
+      "box_share": 0.03038773148148148,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m52s454",
+      "box_share": 0.032962962962962965,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m56s297",
+      "box_share": 0.06382908950617285,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h24m58s591",
+      "box_share": 0.08885802469135802,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m02s483",
+      "box_share": 0.0855246913580247,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m03s453",
+      "box_share": 0.10512924382716049,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m04s702",
+      "box_share": 0.09854359567901234,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m06s875",
+      "box_share": 0.09374614197530864,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m12s338",
+      "box_share": 0.11570794753086419,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m24s912",
+      "box_share": 0.1733641975308642,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m27s144",
+      "box_share": 0.11819058641975308,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m30s208",
+      "box_share": 0.15673418209876544,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m42s243",
+      "box_share": 0.05865354938271605,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m44s525",
+      "box_share": 0.05557870370370371,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m53s688",
+      "box_share": 0.15318865740740742,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m54s799",
+      "box_share": 0.135522762345679,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h25m58s228",
+      "box_share": 0.08142939814814815,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m01s126",
+      "box_share": 0.16550925925925927,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m04s847",
+      "box_share": 0.15317901234567902,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m07s615",
+      "box_share": 0.180054012345679,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m08s955",
+      "box_share": 0.17962962962962964,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m11s592",
+      "box_share": 0.19367283950617284,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m13s424",
+      "box_share": 0.1821797839506173,
+      "center": 1,
+      "current": 1,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m14s890",
+      "box_share": 0.19777006172839506,
+      "center": 1,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m16s558",
+      "box_share": 0.17096836419753086,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m18s791",
+      "box_share": 0.14975501543209876,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m22s253",
+      "box_share": 0.20362847222222222,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m24s925",
+      "box_share": 0.11656057098765432,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m26s051",
+      "box_share": 0.08184992283950618,
+      "center": 0,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m27s402",
+      "box_share": 0.10659143518518518,
+      "center": 1,
+      "current": 0,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m29s615",
+      "box_share": 0.09851466049382716,
+      "center": 0,
+      "current": 1,
+      "candidate": 1
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m31s233",
+      "box_share": 0.06423996913580247,
+      "center": 0,
+      "current": 0,
+      "candidate": 0
+    },
+    {
+      "id": "vlcsnap-2022-08-06-16h26m38s246",
+      "box_share": 0.12128086419753087,
+      "center": 1,
+      "current": 0,
+      "candidate": 0
+    }
+  ]
+}

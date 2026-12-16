@@ -8,6 +8,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 root = Path("runs/release")
 dest = Path("runs/BinAudit-demo.zip")
 for name, sha in [
+    ("pyramid", json.loads(Path("results/pyramid.json").read_text())["sha256"]),
     (
         "refined",
         json.loads(Path("results/refined.json").read_text())["choice"]["sha256"],
@@ -39,6 +40,7 @@ with ZipFile(dest, "w", ZIP_DEFLATED) as archive:
                 ".json",
                 ".jpg",
                 ".png",
+                ".webp",
                 ".html",
                 ".csv",
                 ".md",

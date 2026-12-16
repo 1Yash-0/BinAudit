@@ -14,6 +14,8 @@ I trained two YOLO11n segmentation models on the same CPU budget, exported the s
 
 ## Challenges and results
 
+The Gallery shows every win and failure across 77 photos. On 24 previously unused images, the latest EfficientNet model reduced average error from 6.61 to 3.81 percentage points. The images come from one household. On independent Remondis truck footage, the strongest contamination prediction landed inside a labelled bag box on only 28.7% of eligible frames. This prototype needs human review before use in a new setting.
+
 The general scanner missed all 12 contaminated photos in a real wet-bin check. I built a separate wet-only model using 22 training dates and six development dates from [TU Wien](https://doi.org/10.48436/27k90-dvw73). On eight new dates it flagged all four affected bins and one clean bin. Mean error was 3.9 percentage points versus 16.8 for the general scanner and 4.5 for always predicting zero. Its contaminant masks had just 18.3% intersection over union. The benchmark page shows the April 19 miss beside the human mask. One household and a fixed camera limit what this tells us about hostels.
 
 I added 36 real mixed captures from training dates and fine-tuned the wet model. Mean error fell from 14.18 to 4.99 percentage points on 47 nonempty photos. Both models falsely scored all six empty controls. The same household supplied all these photos.

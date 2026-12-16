@@ -1,5 +1,10 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 009](iterations/009.md) · [Live gallery](https://neur0n1-binaudit-hosting.static.hf.space/#gallery) 3ef6c53
+
+- EfficientNet wet model shipped. Mean area error 3.81 pp on 24 unseen captures from the same household, versus 6.61 pp previously. All six earlier empty controls still failed. Independent Remondis bag pointing 28.7% on 557 eligible frames. Cross-site area validation still needed.
+- Signed-out Chrome loaded all 77 comparisons. Fourteen tests passed. ZIP and video rebuilt. Kaggle GPU 0.0 / 10 h. No submissions.
+
 16 Dec 2026 · [Iteration 008](iterations/008.md) · [Live Space](https://neur0n1-binaudit-hosting.static.hf.space/) d851bc6
 
 - New wet model trained on 58 photos, including 36 added mixed captures. Paired MAE on 47 nonempty bins improved from 14.18 to 4.99 pp. Both models falsely scored 6/6 empty controls. All 53 evaluation dates from one previously evaluated household. Keep manual review.

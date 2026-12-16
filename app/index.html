@@ -81,9 +81,38 @@ select,button,.upload{padding:9px;font-size:14px}
 #proof table{font-size:13px}#proof{padding:22px 0}
 #review{padding-bottom:20px}.row{gap:8px}
 }
+
+#gallery{padding:28px 0}
+#gallery p{max-width:78ch;margin:10px 0}
+#gallery .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:24px 0}
+#gallery label{display:grid;gap:6px;font-size:14px}
+#gallery select{max-width:100%}
+#gallery .tools label{flex:1;min-width:145px}
+#gallery figure{margin:0;min-width:0}
+#gallery .frames{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.frames div{aspect-ratio:1;overflow:hidden;border-radius:8px;background:#dedfda}
+.frames img{width:500%;max-width:none;display:block}
+.frames figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;font-weight:600;gap:4px;margin-bottom:6px}
+#gallery article{border-top:1px solid #c8cdcc;padding:20px 0}
+#gallery .status{font-size:15px;color:#404a51}
+#gallery .row{margin:0}
+#gallery h2{font-size:18px}
+#gallery .pager{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+#gallery article button{font-size:14px}
+#preview{padding:14px;border:0;border-radius:12px;width:min(94vw,820px)}
+#preview::backdrop{background:#111a}
+#preview .frames{grid-template-columns:1fr}
+#preview div.frame{max-width:72vh;margin:auto}
+@media(max-width:760px){
+#gallery .frames{grid-template-columns:1fr 1fr}
+#gallery .frames figcaption{font-size:13px}
+#gallery .tools label{min-width:135px}
+nav button{font-size:13px;padding:5px}
+#gallery .row{gap:3px}
+}
 </style></head>
 <body><header><strong><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8M10 10h12l-1 13H11ZM8 10h16M13 6h6"/></svg>BinAudit</strong>
-<nav><button aria-current="true" id="scanTab">Inspect</button><button id="floorTab">Floor report</button><button id="proofTab">Benchmarks</button></nav></header>
+<nav><button aria-current="true" id="scanTab">Inspect</button><button id="floorTab">Floor report</button><button id="proofTab">Benchmarks</button><button id="galleryTab">Gallery</button></nav></header>
 <main><div id="settings" class="row"><label>Block<select id="block"><option>A</option><option>B</option></select></label>
 <label>Floor<select id="floor"><option>2</option><option>1</option><option>3</option></select></label>
 <label>Stream<select id="bin"><option>Dry</option><option>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
@@ -106,7 +135,7 @@ select,button,.upload{padding:9px;font-size:14px}
 <div id="tools" hidden>Paint visible waste. Leave the background clear.
 <div class="row"><select id="brush" aria-label="Paint region"><option>Correct stream</option><option>Misplaced</option><option>Erase</option></select><button id="undo">Undo</button><button id="reset">Clear masks</button></div></div>
 <div id="confirm" hidden><label><input id="check" type="checkbox"> I checked the mask against the photo.</label><button id="save" class="primary">Save to floor report</button></div>
-<p class="note">Photos stay in this browser. For one item, frame it tightly. For mixed waste, check every mask. Skip empty bins. Both wet models falsely scored all six empty test photos.</p>
+<p class="note">Photos stay in this browser. For one item, frame it tightly. For mixed waste, check every mask. Skip empty bins. All three wet models falsely scored all six empty test photos.</p>
 <small>General scans cover bottles, cups and selected foods. Sanitary and battery examples use generated shapes.</small>
 </article></div></section>
 <section id="report" hidden><h1>Weekly floor report</h1><div class="grid"><article>
@@ -114,8 +143,28 @@ select,button,.upload{padding:9px;font-size:14px}
 <p id="summary"></p><div id="trend"></div><button class="primary" id="download">Download report PNG</button>
 <p>Post one correction on the floor notice board. Compare the same bin stream at the same collection time next week.</p><small>Sample history uses model estimates on generated photos. Your own records stay on this device.</small></article>
 <canvas id="card" width="1080" height="1350"></canvas></div></section>
-<section id="proof" hidden><h1>Field benchmarks</h1>
-<h2>Wet-bin segmentation · 53 real photos</h2>
+<section id="gallery" hidden>
+<h1>Compare the masks</h1>
+<p>Green marks organic waste. Orange marks contamination. Compare each estimate with the human annotation. The filters use absolute error in percentage points.</p>
+<div class="tools">
+<label>Photos<select id="cohort"><option value="fresh">24 unseen</option><option value="replay">53 earlier</option><option value="all">All 77</option></select></label>
+<label>Compare<select id="pair"><option value="current,candidate">Previous vs latest</option><option value="original,current">Original vs previous</option><option value="original,candidate">Original vs latest</option></select></label>
+<label>Result<select id="outcome"><option>All</option><option>Better</option><option>Worse</option><option>Tie</option><option>Empty</option></select></label>
+<label>Order<select id="order"><option>Date</option><option>Biggest gain</option><option>Biggest loss</option></select></label>
+</div>
+<div class="row"><b id="total" role="status">Loading photos…</b><button id="resetGallery">Reset filters</button></div>
+<p id="scope" class="status"></p>
+<div id="cases"></div>
+<div class="pager"><button id="prev">Previous</button><span id="position"></span><button id="forward">Next</button></div>
+<p><small>Photos and masks by <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal, TU Wien</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Cropped and overlaid · <a href="gallery.json">Raw results</a></small></p>
+<dialog id="preview"><div class="row"><h2 id="caption"></h2><button id="close">Close</button></div><div class="frames"><div class="frame"><img id="large" alt=""></div></div></dialog>
+</section>
+<section id="proof"  hidden><h1>Field benchmarks</h1>
+<h2>Latest wet model · 24 previously unseen photos</h2>
+<p>On 16 contaminated and eight clean photos, mean error fell from 6.61 to 3.81 percentage points. Pooled contaminant overlap rose from 62.6% to 71.1%. The latest model was closer on 18 photos. These are new captures from the same household and camera on held-out dates. Eight similar captures were excluded. There were no new empty controls.</p>
+<button id="seeGallery">Compare all photos</button>
+<h2>Collection trucks · independent source</h2><p id="truckResult">On 557 eligible frames from the <a href="https://zenodo.org/records/8248169">Remondis validation folder</a>, the strongest contamination prediction landed inside an annotated plastic-bag box in 28.7% of frames, up from 19.2%. The center pixel scored 14.0%. Seven more frames had no box inside the crop. Video frames can repeat the same scene. <a href="truck.json">Frame results</a> test bag location only. They cannot measure waste area.</p>
+<h2>Original vs previous · 53 earlier photos</h2>
 <p>We added 36 real mixed-waste photos from training dates and fine-tuned the segmentation network. The same 47 nonempty photos and six empty controls were kept out of training. All came from one household. These dates were used in earlier evaluations.</p>
 <img src="comparison.png" alt="April 19 packaging masks. Original model 5.7%, updated model 30.8%, human annotation 32.5%."/>
 <table><thead><tr><th>Measure</th><th>Before</th><th>After</th></tr></thead><tbody>
@@ -144,4 +193,4 @@ select,button,.upload{padding:9px;font-size:14px}
 <small>Cropped overlays from <a href="https://doi.org/10.48436/27k90-dvw73">Florian Wolling and Gabor Pal, TU Wien</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="wet.json">Download measurements</a></small>
 <h2>Separate synthetic test</h2><p id="sim"></p></section><footer><details><summary>How reliable is this estimate?</summary><p id="evidence"></p><p>The model divides misplaced mask area by all detected area. Scores describe the visible surface. Weekly averages weight each saved scan equally.</p></details>
 <a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/tree/main">Source, model and photo credits</a> · AGPL-3.0</footer></main>
-<script src="ort.wasm.min.js"></script><script src="audit.js"></script></body></html>
+<script src="ort.wasm.min.js"></script><script src="audit.js"></script><script src="gallery.js"></script></body></html>

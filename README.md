@@ -4,13 +4,30 @@ Scan a hostel bin, review misplaced items and download a weekly floor report. [O
 
 Select **Run wet model** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
 
-## Updated wet model
+## Latest wet model and gallery
+
+Open **Gallery** for the 24 unseen captures, 53 earlier photos or all 77. Choose a model pair and filter by improvement, regression, tie or empty control. Tap a panel to enlarge it. Original, Previous and Latest refer to the frozen ResNet head, fine-tuned ResNet and EfficientNet-B0 feature pyramid respectively. Green indicates organic waste in these wet-bin examples.
+
+The new model uses the same 58 training photos and six development photos as the previous model. Weighted development IoU selected epoch 41 of 60. The new test list was locked before training. Eight of 32 unused images were excluded at perceptual hash distance seven or less from existing or already accepted crops. The 24 remaining photos were unseen by the model and share the same household, camera and test dates with earlier work. None share a date with training or development.
+
+| Cohort | Mean absolute error before / after | Contaminant IoU before / after |
+|---|---:|---:|
+| 24 unseen captures, 16 contaminated and 8 clean | 6.61 / 3.81 pp | 62.6 / 71.1% |
+| Earlier 53 dates, 47 nonempty | 4.99 / 4.62 pp | 48.5 / 59.0% |
+
+All six empty controls still received false scores. IoU pools pixels and area error excludes empty controls. [Per-photo results](results/gallery.json)
+
+[Remondis Contamination Dataset](https://doi.org/10.5281/zenodo.8248169), Iqbal, Barthelemy, Perez and Davies, CC BY 4.0. Our [independent pointing test](results/truck.json) used the 564 JPEGs in the validation folder of the MD5-verified archive. The landing page describes 157 validation samples. We report frame counts because nearby frames can be correlated. Seven frames had no bag box left in the center crop. On 557 eligible frames the peak non-organic probability landed in a box 28.7% of the time, versus 19.2% previously and 14.0% for the center pixel. Box coverage averaged 12.7%. These frames have no organic-area masks. No truck frames were used for training or published here.
+
+After the previous model steps below, run `python -m scripts.reserve`, `python -m training.pyramid`, then `python -m scripts.field_gallery`. Keep the original frozen weights to replay the measurements. Copy runs/refine/pyramid.onnx and app/gallery.js into runs/release along with the updated HTML and audit.js. To reproduce the pointing test place the Remondis ZIP at runs/rcd.zip and run `python -m scripts.truck`.
+
+## Previous wet model
 
 ![April 19 comparison](results/comparison.png)
 
 On the same 47 nonempty photos, mean absolute error fell from 14.18 to 4.99 percentage points. On all 53 photos, pooled contaminant IoU rose from 8.0% to 48.5% and the fraction of background incorrectly marked as waste fell from 10.4% to 5.0%. Both models scored all six empty bins incorrectly. Skip empty bins. These are repeated tests from one household, including the earlier pilot, April and challenge sets. They do not establish hostel accuracy.
 
-The updated model fine-tunes two ResNet-18 stages and a convolutional decoder using 58 photos from 22 training dates, including 36 additional mixed captures. Six development dates selected epoch 22 of 48 by weighted IoU. No test dates entered training. The app uses the highest scoring class at each pixel. Both exports use 320 px inputs and 80 px square masks. [Photo-level results and split manifest](results/refined.json)
+The previous model fine-tunes two ResNet-18 stages and a convolutional decoder using 58 photos from 22 training dates, including 36 additional mixed captures. Six development dates selected epoch 22 of 48 by weighted IoU. No test dates entered training. The app uses the highest scoring class at each pixel. Both exports use 320 px inputs and 80 px square masks. [Photo-level results and split manifest](results/refined.json)
 
 After the original experiment, run `python -m scripts.more_wet`, `python -m training.refine`, then `python -m scripts.compare_wet` with CUDA and the original wet.onnx in runs/release. Copy runs/refine/refined.onnx, results/comparison.png and results/refined.json into runs/release.
 

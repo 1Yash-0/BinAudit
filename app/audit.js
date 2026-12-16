@@ -101,7 +101,7 @@ async function scan(wet=false){
   el('message').textContent='Running the model on this device…'
   try{
     ort.env.wasm.numThreads=1
-    if(wet) wetSession ||= await ort.InferenceSession.create('refined.onnx',{executionProviders:['wasm']})
+    if(wet) wetSession ||= await ort.InferenceSession.create('pyramid.onnx',{executionProviders:['wasm']})
     else session ||= await ort.InferenceSession.create('model.onnx',{executionProviders:['wasm']})
     if(token!==revision) return
     const input=new Float32Array(3*320*320)
@@ -332,11 +332,14 @@ el('photo').onpointermove=e=>{
   if(!el('tools').hidden&&e.buttons&&e.currentTarget.hasPointerCapture(e.pointerId)) stroke(e)
 }
 function closeProof(){
+  el('gallery').hidden=true
+  el('galleryTab').setAttribute('aria-current',false)
   el('proof').hidden=true
   el('settings').hidden=false
   el('proofTab').setAttribute('aria-current',false)
 }
 el('proofTab').onclick=()=>{
+  closeProof()
   el('scan').hidden=el('report').hidden=el('settings').hidden=true
   el('proof').hidden=false
   for(const id of ['proofTab','scanTab','floorTab']) el(id).setAttribute('aria-current',id==='proofTab')

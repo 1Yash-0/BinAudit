@@ -72,13 +72,13 @@ slides = [
     ),
     (
         "A real bin test",
-        "comparison",
-        "I added thirty six mixed waste photos from training dates. Here the contamination estimate rose from six to thirty one percent against thirty three annotated.",
+        "gallery-live",
+        "Explore seventy seven photos in the gallery. Filter for failures and compare both models with human masks.",
     ),
     (
         "Same photos, new model",
         "comparison",
-        "Across forty seven nonempty photos, average error fell from fourteen to five percentage points. Both models falsely scored all six empty bins.",
+        "On twenty four unseen photos, average error fell from six point six to three point eight percentage points. All six earlier empty bins still failed.",
     ),
     (
         "A four week pilot",
@@ -153,7 +153,7 @@ for i, (title, source, caption) in enumerate(slides):
             font=font(35),
             fill="#a4e9c3",
         )
-    elif source in ("comparison", "landing"):
+    elif source in ("comparison", "landing", "gallery-live"):
         draw.text(
             (90, 965),
             "Wolling & Pal · CC BY 4.0 · cropped overlays · doi.org/10.48436/27k90-dvw73",

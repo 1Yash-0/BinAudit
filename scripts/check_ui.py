@@ -19,7 +19,7 @@ with sync_playwright() as api:
             "https://demo.test/**",
             lambda route: route.fulfill(
                 path=Path("runs/release")
-                / (route.request.url.split("/")[-1] or "index.html")
+                / (route.request.url.removeprefix(url) or "index.html")
             ),
         )
     page.on(
@@ -40,7 +40,7 @@ with sync_playwright() as api:
         page.screenshot(path=f"runs/inspect-{width}.png", full_page=True)
     page.click("#run")
     page.wait_for_function("record && record.specialist", timeout=120000)
-    assert page.inner_text("#number") == "30.8%"
+    assert page.inner_text("#number") == "33.3%"
     assert page.is_hidden("#confirm")
     page.screenshot(path="runs/new-mask.png")
     page.click("#next")
@@ -112,8 +112,8 @@ with sync_playwright() as api:
     page.wait_for_selector("#confirm", timeout=90000)
     score = float(page.inner_text("#number").strip("%"))
     expected = next(
-        r["after"]["score"]
-        for r in json.loads(Path("results/refined.json").read_text())["rows"]
+        r["candidate"]["score"]
+        for r in json.loads(Path("results/gallery.json").read_text())["replay"]["rows"]
         if r["key"] == key
     )
     assert abs(score - expected) < 0.2, (score, expected)
@@ -130,8 +130,29 @@ with sync_playwright() as api:
     page.screenshot(path="runs/proof.png", full_page=True)
     page.select_option("#case", index=0)
     assert "Empty" in page.inner_text("#referenceTitle")
+    page.click("#galleryTab")
+    page.wait_for_function(
+        "document.querySelectorAll('#cases article').length===6 && Array.from(document.querySelectorAll('#cases img')).every(i=>i.naturalWidth===2080)",
+        timeout=90000,
+    )
+    assert "24 matching" in page.inner_text("#total")
+    page.screenshot(path="runs/gallery-live.png")
+    page.locator("#cases figure div").first.click()
+    assert page.is_visible("#preview")
+    page.click("#close")
+    page.click("#forward")
+    assert "7–12" in page.inner_text("#position")
+    page.select_option("#cohort", "replay")
+    page.select_option("#pair", "original,current")
+    for label, n in [("Better", 23), ("Worse", 21), ("Tie", 3), ("Empty", 6)]:
+        page.select_option("#outcome", label)
+        assert page.inner_text("#total").startswith(str(n) + " ")
+    page.click("#resetGallery")
+    page.select_option("#cohort", "all")
+    assert "77 matching" in page.inner_text("#total")
     page.set_viewport_size({"width": 360, "height": 800})
-    for tab in ["proofTab", "floorTab", "scanTab"]:
+    page.screenshot(path="runs/gallery-mobile.png")
+    for tab in ["galleryTab", "proofTab", "floorTab", "scanTab"]:
         page.click("#" + tab)
         assert page.evaluate("document.documentElement.scrollWidth<=360"), tab
     assert not errors, errors

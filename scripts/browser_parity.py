@@ -8,7 +8,7 @@ import cv2
 from playwright.sync_api import sync_playwright
 
 url = sys.argv[1]
-rows = json.loads(Path("results/refined.json").read_text())["rows"]
+rows = json.loads(Path("results/gallery.json").read_text())["replay"]["rows"]
 measurements = []
 with sync_playwright() as api:
     browser = api.chromium.launch(channel="chrome")
@@ -43,7 +43,7 @@ with sync_playwright() as api:
         result = {
             "key": key,
             "reference": row["truth"],
-            "python": row["after"]["score"],
+            "python": row["candidate"]["score"],
         }
         for mode, path in [("crop", probe), ("original", source)]:
             page.set_input_files("#file", path)
