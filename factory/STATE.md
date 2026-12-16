@@ -1,5 +1,10 @@
 # BinAudit state
 
+16 Dec 2026 · [Iteration 008](iterations/008.md) · [Live Space](https://neur0n1-binaudit-hosting.static.hf.space/) d851bc6
+
+- New wet model trained on 58 photos, including 36 added mixed captures. Paired MAE on 47 nonempty bins improved from 14.18 to 4.99 pp. Both models falsely scored 6/6 empty controls. All 53 evaluation dates from one previously evaluated household. Keep manual review.
+- Signed-out Chrome verified April 19 at 30.8%. Eleven tests passed. Updated local video and ZIP. Kaggle GPU 0.0 / 10 h. Next collect independent empty and mixed benchmarks.
+
 15 Dec 2026 · [Iteration 007](iterations/007.md) · [Live Space](https://neur0n1-binaudit-hosting.static.hf.space/) ceb40dd
 
 - Real-photo inspection UI and separate single-item model shipped. Signed-out Chrome passed, ten tests passed. See results/browser-007.json. Refreshed local video and ZIP. No Kaggle GPU time.

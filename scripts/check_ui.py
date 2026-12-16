@@ -40,8 +40,9 @@ with sync_playwright() as api:
         page.screenshot(path=f"runs/inspect-{width}.png", full_page=True)
     page.click("#run")
     page.wait_for_function("record && record.specialist", timeout=120000)
-    assert page.inner_text("#number") == "5.7%"
+    assert page.inner_text("#number") == "30.8%"
     assert page.is_hidden("#confirm")
+    page.screenshot(path="runs/new-mask.png")
     page.click("#next")
     page.wait_for_function("!field")
     page.screenshot(path="runs/before.png")
@@ -111,8 +112,8 @@ with sync_playwright() as api:
     page.wait_for_selector("#confirm", timeout=90000)
     score = float(page.inner_text("#number").strip("%"))
     expected = next(
-        r["specialist"]
-        for r in json.loads(Path("results/specialist.json").read_text())["rows"]
+        r["after"]["score"]
+        for r in json.loads(Path("results/refined.json").read_text())["rows"]
         if r["key"] == key
     )
     assert abs(score - expected) < 0.2, (score, expected)

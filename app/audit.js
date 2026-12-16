@@ -101,7 +101,7 @@ async function scan(wet=false){
   el('message').textContent='Running the model on this device…'
   try{
     ort.env.wasm.numThreads=1
-    if(wet) wetSession ||= await ort.InferenceSession.create('wet.onnx',{executionProviders:['wasm']})
+    if(wet) wetSession ||= await ort.InferenceSession.create('refined.onnx',{executionProviders:['wasm']})
     else session ||= await ort.InferenceSession.create('model.onnx',{executionProviders:['wasm']})
     if(token!==revision) return
     const input=new Float32Array(3*320*320)
@@ -118,7 +118,7 @@ async function scan(wet=false){
       const logits=Object.values(output)[0].data
       for(let i=0;i<6400;i++){
         const a=logits[i], b=logits[i+6400], c=logits[i+12800]
-        regions[i]=Math.exp(a-c)+Math.exp(b-c)<=1?2:Number(b>a)
+        regions[i]=c>Math.max(a,b)?2:Number(b>a)
       }
       manual()
       if(record){
@@ -371,7 +371,7 @@ fetch('specialist.json').then(r=>r.json()).then(({rows,summary,contaminant_iou})
     el('truthView').src=r.key+'-reference.jpg'
     el('wetView').src=r.key+'-specialist.jpg'
     el('truthLabel').textContent='Human · '+r.truth.toFixed(2)+'%'
-    el('wetLabel').textContent='Wet-only · '+(r.specialist==null?'No score':r.specialist.toFixed(2)+'%')
+    el('wetLabel').textContent='Previous model · '+(r.specialist==null?'No score':r.specialist.toFixed(2)+'%')
   }
   el('april').selectedIndex=rows.length-1
   el('april').onchange()

@@ -72,13 +72,13 @@ slides = [
     ),
     (
         "A real bin test",
-        "april",
-        "The general scanner missed twelve contaminated wet bins. I trained a wet only model on separate dates from the same household.",
+        "comparison",
+        "I added thirty six mixed waste photos from training dates. Here the contamination estimate rose from six to thirty one percent against thirty three annotated.",
     ),
     (
-        "The largest miss",
-        "april",
-        f"Error averaged {m['mae']:.1f} points on eight dates and 27.3 on nineteen more contaminated dates. Here the mask misses most of the packaging.",
+        "Same photos, new model",
+        "comparison",
+        "Across forty seven nonempty photos, average error fell from fourteen to five percentage points. Both models falsely scored all six empty bins.",
     ),
     (
         "A four week pilot",
@@ -132,6 +132,8 @@ for i, (title, source, caption) in enumerate(slides):
         (90, 530), textwrap.fill(caption, 34), font=font(40), fill="#e5f5ea", spacing=15
     )
     path = Path("runs") / (source + ".png")
+    if source == "comparison":
+        path = Path("results/comparison.png")
     if source.startswith("sample"):
         path = Path("runs/release") / (source + ".jpg")
     if source == "empty":
@@ -151,7 +153,7 @@ for i, (title, source, caption) in enumerate(slides):
             font=font(35),
             fill="#a4e9c3",
         )
-    elif source in ("april","landing"):
+    elif source in ("comparison", "landing"):
         draw.text(
             (90, 965),
             "Wolling & Pal · CC BY 4.0 · cropped overlays · doi.org/10.48436/27k90-dvw73",

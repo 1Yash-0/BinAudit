@@ -8,6 +8,10 @@ from zipfile import ZIP_DEFLATED, ZipFile
 root = Path("runs/release")
 dest = Path("runs/BinAudit-demo.zip")
 for name, sha in [
+    (
+        "refined",
+        json.loads(Path("results/refined.json").read_text())["choice"]["sha256"],
+    ),
     ("material", json.loads(Path("results/material.json").read_text())["sha256"]),
     (
         "wet",

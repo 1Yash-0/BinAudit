@@ -69,3 +69,33 @@ def test_material_summary():
     assert result["accuracy"] == pytest.approx(
         sum(r["correct"] for r in external.values()) / 1292
     )
+
+
+def test_refined_splits_and_metrics():
+    data = json.loads(Path("results/refined.json").read_text())
+    manifest = data["manifest"]
+    for a in manifest:
+        for b in manifest:
+            if a["role"] != b["role"]:
+                assert a["date"] != b["date"]
+                assert (int(a["phash"], 16) ^ int(b["phash"], 16)).bit_count() > 7
+    assert sum(r["role"] == "train" for r in manifest) == 58
+    rows = data["rows"]
+    assert len(rows) == 53
+    assert {r["key"] for r in rows} == {
+        r["key"] for r in manifest if r["role"] == "test"
+    }
+    for mode, summary in data["summary"].items():
+        errors = [
+            abs(r["truth"] - r[mode]["score"]) if r[mode]["score"] is not None else 100
+            for r in rows
+            if r["truth"] >= 0
+        ]
+        assert len(errors) == 47
+        assert statistics.mean(errors) == pytest.approx(summary["mae"])
+        assert summary["iou"] == pytest.approx(
+            sum(r[mode]["inter"] for r in rows) / sum(r[mode]["union"] for r in rows)
+        )
+        assert summary["false_scores"] == sum(
+            r["truth"] < 0 and r[mode]["score"] is not None for r in rows
+        )

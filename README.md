@@ -4,7 +4,17 @@ Scan a hostel bin, review misplaced items and download a weekly floor report. [O
 
 Select **Run wet model** to compare the April 19 estimate with the annotated photo. For the simulated workflow select **Synthetic example**, then **Scan photo**. Orange marks misplaced waste. Confirm the visible masks, save the scan and download the report. Sample history uses generated scenes and simulated dates for one example floor. Uploaded photos run locally in your browser. Saved upload summaries stay in that browser, grouped by block, floor and stream.
 
-## Additional real-world checks
+## Updated wet model
+
+![April 19 comparison](results/comparison.png)
+
+On the same 47 nonempty photos, mean absolute error fell from 14.18 to 4.99 percentage points. On all 53 photos, pooled contaminant IoU rose from 8.0% to 48.5% and the fraction of background incorrectly marked as waste fell from 10.4% to 5.0%. Both models scored all six empty bins incorrectly. Skip empty bins. These are repeated tests from one household, including the earlier pilot, April and challenge sets. They do not establish hostel accuracy.
+
+The updated model fine-tunes two ResNet-18 stages and a convolutional decoder using 58 photos from 22 training dates, including 36 additional mixed captures. Six development dates selected epoch 22 of 48 by weighted IoU. No test dates entered training. The app uses the highest scoring class at each pixel. Both exports use 320 px inputs and 80 px square masks. [Photo-level results and split manifest](results/refined.json)
+
+After the original experiment, run `python -m scripts.more_wet`, `python -m training.refine`, then `python -m scripts.compare_wet` with CUDA and the original wet.onnx in runs/release. Copy runs/refine/refined.onnx, results/comparison.png and results/refined.json into runs/release.
+
+## Earlier real-world checks
 
 **Mixed bins.** [Nineteen further dates](results/challenge.json) from the same TU Wien household exposed a larger error. The wet model flagged 18 of 19 contaminated bins but mean error reached 27.3 percentage points (date bootstrap interval 17.0–37.9). Pooled contaminant IoU was 9.0%. All photos contained contamination. This cohort cannot estimate false alarms. Averaging four flipped views raised error to 28.4 points and was excluded from the app. The eight April dates below and these 19 have different class mixes. Neither study validates a hostel deployment.
 

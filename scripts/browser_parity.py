@@ -8,7 +8,7 @@ import cv2
 from playwright.sync_api import sync_playwright
 
 url = sys.argv[1]
-rows = json.loads(Path("results/specialist.json").read_text())["rows"]
+rows = json.loads(Path("results/refined.json").read_text())["rows"]
 measurements = []
 with sync_playwright() as api:
     browser = api.chromium.launch(channel="chrome")
@@ -29,6 +29,8 @@ with sync_playwright() as api:
     page.wait_for_function("!field")
     page.select_option("#bin", index=1)
     for row in rows:
+        if row["key"][-10:] < "2024-04-19":
+            continue
         key = row["key"]
         source = Path("runs/tuw") / (key + "-images.png")
         image = cv2.imread(str(source))
@@ -38,7 +40,11 @@ with sync_playwright() as api:
         assert cv2.imwrite(
             str(probe), cv2.resize(crop, (640, 640), interpolation=cv2.INTER_AREA)
         )
-        result = {"key": key, "reference": row["truth"], "python": row["specialist"]}
+        result = {
+            "key": key,
+            "reference": row["truth"],
+            "python": row["after"]["score"],
+        }
         for mode, path in [("crop", probe), ("original", source)]:
             page.set_input_files("#file", path)
             page.wait_for_selector("#tools")

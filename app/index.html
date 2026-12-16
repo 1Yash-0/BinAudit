@@ -96,7 +96,7 @@ select,button,.upload{padding:9px;font-size:14px}
 <small id="originCaption">Cropped photo by <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
 </article>
 <article id="review"><div class="row"><h2>Sorting review</h2><button id="language" aria-label="Switch correction language">हिन्दी</button></div>
-<div id="guide"><b>Remove the packaging from the wet bin.</b><p>The human annotation marks 32.5% of the visible waste as non-organic. Run the model to see what it missed.</p></div>
+<div id="guide"><b>Remove the packaging from the wet bin.</b><p>The human annotation marks 32.5% of the visible waste as non-organic. Run the model to compare the mask.</p></div>
 <div id="tips"></div><div id="message" role="status"></div>
 <div id="actions"><button id="run" class="primary">Scan photo</button><button id="wetRun" hidden>Try wet-only model</button><button id="material" hidden>Identify one item</button></div>
 <output id="reading"></output>
@@ -106,7 +106,7 @@ select,button,.upload{padding:9px;font-size:14px}
 <div id="tools" hidden>Paint visible waste. Leave the background clear.
 <div class="row"><select id="brush" aria-label="Paint region"><option>Correct stream</option><option>Misplaced</option><option>Erase</option></select><button id="undo">Undo</button><button id="reset">Clear masks</button></div></div>
 <div id="confirm" hidden><label><input id="check" type="checkbox"> I checked the mask against the photo.</label><button id="save" class="primary">Save to floor report</button></div>
-<p class="note">Photos stay in this browser. For one item, frame it tightly. For mixed waste, check every mask. On 19 contaminated bins, wet-model error averaged 27.3 percentage points.</p>
+<p class="note">Photos stay in this browser. For one item, frame it tightly. For mixed waste, check every mask. Skip empty bins. Both wet models falsely scored all six empty test photos.</p>
 <small>General scans cover bottles, cups and selected foods. Sanitary and battery examples use generated shapes.</small>
 </article></div></section>
 <section id="report" hidden><h1>Weekly floor report</h1><div class="grid"><article>
@@ -115,14 +115,24 @@ select,button,.upload{padding:9px;font-size:14px}
 <p>Post one correction on the floor notice board. Compare the same bin stream at the same collection time next week.</p><small>Sample history uses model estimates on generated photos. Your own records stay on this device.</small></article>
 <canvas id="card" width="1080" height="1350"></canvas></div></section>
 <section id="proof" hidden><h1>Field benchmarks</h1>
+<h2>Wet-bin segmentation · 53 real photos</h2>
+<p>We added 36 real mixed-waste photos from training dates and fine-tuned the segmentation network. The same 47 nonempty photos and six empty controls were kept out of training. All came from one household. These dates were used in earlier evaluations.</p>
+<img src="comparison.png" alt="April 19 packaging masks. Original model 5.7%, updated model 30.8%, human annotation 32.5%."/>
+<table><thead><tr><th>Measure</th><th>Before</th><th>After</th></tr></thead><tbody>
+<tr><td>Mean error on 47 nonempty bins</td><td>14.18 pp</td><td>4.99 pp</td></tr>
+<tr><td>Contaminant overlap (IoU)</td><td>8.0%</td><td>48.5%</td></tr>
+<tr><td>Background marked as waste</td><td>10.4%</td><td>5.0%</td></tr>
+<tr><td>Empty bins scored in error</td><td>6/6</td><td>6/6</td></tr>
+</tbody></table>
+<p>Area error is in percentage points. Overlap and background rates pool pixels across all 53 photos. Empty bins require manual review. <a href="refined.json">Per-photo results and splits</a></p>
 <h2>Wollongong, Australia · single-item identification</h2>
 <p>Can the model distinguish food from dry material? We tested the first three complete classes from <a href="https://archive.ics.uci.edu/dataset/908/realwaste">RealWaste</a> at Whyte’s Gully. The new classifier learned from 70 Open Images photos. We chose settings on 15 other photos. The earlier wet model had already been checked on this Australian set, so this comparison is exploratory.</p>
 <table><thead><tr><th>Material</th><th>Correct</th><th>Photos</th><th>Accuracy</th></tr></thead><tbody id="materials"></tbody></table>
 <p>Each photo gets one food or dry label. Scores use ONNX Runtime on CPU with fixed resizing. Browser resizing can change predictions. This test cannot measure the contaminated area inside a bin.</p>
-<h2>Domestic wet bins · 19 additional dates</h2><p id="challenge"></p>
+<h2>Previous wet model · 19 contaminated dates</h2><p id="challenge"></p>
 <p><a href="challenge.json">Date-level results</a> · <a href="material.json">Material results</a></p>
 <p>One household in the TU Wien study. Each date appears once. The camera stayed fixed and the family added some contaminants deliberately. These results cannot establish accuracy in hostels.</p>
-<article><h2>Wet-only experiment</h2><p id="wetStats"></p>
+<article><h2>Previous wet model · April subset</h2><p id="wetStats"></p>
 <label>April holdout<select id="april"></select></label>
 <div class="grid"><figure><h2 id="truthLabel"></h2><img id="truthView" alt="Human reference crop"></figure><figure><h2 id="wetLabel"></h2><img id="wetView" alt="Wet-only prediction"></figure></div>
 <p>Orange marks non-organic waste. Green marks organic waste. A flag means any predicted orange area, even one pixel. These comparisons use fixed crops. Uploading the eight original photos in Chrome gave 3.94 percentage points of mean error after browser resizing. The model can flag a bin and still highlight the wrong object.</p>
