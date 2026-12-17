@@ -346,3 +346,7 @@ header nav .glide{border-radius:13px}
 #review .sources img{width:34px;height:34px}
 #review .sources button{font-size:12px}
 }
+
+#pauseChoice:not([hidden]), #previewBox:not([hidden]) { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+#previewArea { white-space:normal; height:auto; min-height:44px; text-align:left; }
+#projection { font-size:14px; line-height:1.45; }

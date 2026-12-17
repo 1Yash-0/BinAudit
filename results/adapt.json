@@ -1,0 +1,84 @@
+{
+  "train": 58,
+  "dev": 6,
+  "aux": 18,
+  "control": {
+    "epoch": 1,
+    "dev_iou": [
+      0.8324105739593506,
+      0.9013360738754272,
+      0.23250088095664978
+    ],
+    "fresh": {
+      "mae": 3.837355879125725,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.7015193827803284,
+      "wet_iou": 0.8866771777690186,
+      "background_rate": 0.038874301487914896
+    },
+    "replay": {
+      "mae": 5.213213874837344,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.5731452974476114,
+      "wet_iou": 0.8866531146049527,
+      "background_rate": 0.03648995227737558
+    }
+  },
+  "mixed": {
+    "epoch": 1,
+    "dev_iou": [
+      0.83734130859375,
+      0.898966908454895,
+      0.2291666716337204
+    ],
+    "fresh": {
+      "mae": 3.9353602576069733,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.69894697254607,
+      "wet_iou": 0.8860746030540151,
+      "background_rate": 0.03763549451289302
+    },
+    "replay": {
+      "mae": 5.274681667254505,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.5685398388832719,
+      "wet_iou": 0.8868021390374331,
+      "background_rate": 0.03552143189516173
+    }
+  },
+  "local_seconds": 17.0,
+  "baseline": {
+    "fresh": {
+      "mae": 3.6321192113632446,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.7143976110050424,
+      "wet_iou": 0.892745053445531,
+      "background_rate": 0.034161448865549046
+    },
+    "replay": {
+      "mae": 4.479078250403974,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.6008255346404299,
+      "wet_iou": 0.8952139231327049,
+      "background_rate": 0.030754580181584047
+    }
+  }
+}

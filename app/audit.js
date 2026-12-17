@@ -157,6 +157,8 @@ function framePhoto(){
 }
 
 function clearResult(){
+  el('pauseChoice').hidden=true
+  endPreview()
   revision++
   if(photoLoading){photoLoading=false;el("run").disabled=false}
   el("wetRun").hidden=selected()!==1||sample
@@ -250,7 +252,7 @@ function decode(raw,proto){
   return {items,pixels}
 }
 let wetSession
-async function scan(wet=false){
+async function scan(wet=false,confirmed=false){
   if(!original||photoLoading)return
   clearResult()
   const token=revision
@@ -262,12 +264,16 @@ async function scan(wet=false){
   try{
     ort.env.wasm.numThreads=1
     const ready=model(wet?'pyramid':'model')
-    if(!sample){
+    if(!sample&&!confirmed){
       el('message').textContent=''
       const present=await occupied()
       if(token!==revision) return
       if(!present){
-        el('message').textContent='Possibly empty. Skip or edit the mask.'
+        el('message').textContent='Is there waste in this bin?'
+        el('pauseChoice').hidden=false
+        el('resumeScan').onclick=()=>scan(wet,true)
+        el('skipEmpty').onclick=()=>el('empty').click()
+        el('resumeScan').focus()
         return
       }
     }
@@ -472,7 +478,7 @@ function paint(){
   regions.forEach((value,i)=>{
     const x=i%80*8
     if(!value||x>=limit) return
-    ctx.fillStyle=value===1?'#0db48c77':'#ff601899'
+    ctx.fillStyle=preview?.has(i)?'#151516cc':value===1?'#0db48c77':'#ff601899'
     ctx.fillRect(x,Math.floor(i/80)*8,Math.min(8,limit-x),8)
   })
 }
@@ -481,7 +487,50 @@ el('empty').onclick=()=>{
   clearResult()
   el('message').textContent='Skipped as empty. No score saved.'
 }
+let preview=null
+function endPreview(){
+  preview=null
+  el('previewBox').hidden=true
+  el('projection').textContent=''
+  el('previewArea').setAttribute('aria-pressed','false')
+  el('previewArea').textContent='Preview removing largest orange area'
+}
+function largestPatch(mask){
+  const seen=new Set()
+  let best=[]
+  mask.forEach((v,i)=>{
+    if(v!==2||seen.has(i))return
+    const patch=[i]
+    seen.add(i)
+    for(const j of patch){
+      for(const k of [j-80,j+80,j%80?j-1:-1,j%80<79?j+1:-1]){
+        if(mask[k]===2&&!seen.has(k)){seen.add(k);patch.push(k)}
+      }
+    }
+    if(patch.length>best.length)best=patch
+  })
+  return best
+}
+el('previewArea').onclick=()=>{
+  if(preview){
+    endPreview()
+    el('previewBox').hidden=false
+  }else{
+    preview=new Set(largestPatch(regions))
+    const remaining=regions.filter(Boolean).length-preview.size
+    const wrong=regions.filter(v=>v===2).length-preview.size
+    el('projection').textContent=remaining?
+      'Visible contamination if removed: '+percent(100*wrong/remaining)+' · Estimate only':
+      'No visible waste would remain.'
+    el('previewArea').textContent='Back to full mask'
+    el('previewArea').setAttribute('aria-pressed','true')
+    el('compare').value=100
+  }
+  paint()
+}
 function manual(){
+  endPreview()
+  el('previewBox').hidden=!regions.includes(2)||!el('tools').hidden
   corrections=[]
   el('language').hidden=true
   el('tips').replaceChildren()
@@ -498,6 +547,8 @@ function manual(){
 el('edit').onclick=()=>{
   if(!original||photoLoading||el('run').disabled) return
   revision++
+  endPreview()
+  el('pauseChoice').hidden=true
   el('tools').hidden=false
   el('photo').classList.add('edit')
   el('compare').value=100
@@ -507,6 +558,7 @@ el('edit').onclick=()=>{
 el('done').onclick=()=>{
   el('photo').classList.remove('edit')
   el('tools').hidden=true
+  el('previewBox').hidden=!regions.includes(2)
   if(!record)el('wipe').hidden=true
 }
 el('reset').onclick=()=>{strokes.push(regions.slice());regions.fill(0);manual()}

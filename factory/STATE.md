@@ -77,3 +77,6 @@ Downloaded and verified BWISD and RECLAIM. Both isolated. Resolve BWISD filename
 
 ## 17 Dec 2026 · [Iteration 018](iterations/018.md)
 MTA v8 organic subset downloaded. 86 photos, 26 after burst filtering including 23 mixed. No qualifying unseen bin site with empty controls yet. No training or deployment. Kaggle GPU 0 h.
+
+## 17 Dec 2026 · [Iteration 019](iterations/019.md)
+Rejected both decoder updates. Original weights remain live with pause recovery and removal preview on e49eae4. Kaggle 0 h. Next focus on independent bin masks with empty controls and smaller model delivery. No new location benchmark.

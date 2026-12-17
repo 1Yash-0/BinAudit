@@ -178,6 +178,8 @@ button.primary:hover,#save:hover{background:#004d3a}
 <article id="review"><div id="pick"><div class="folio">Photo</div><button id="dropPhoto" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2zM3 17l5-5 4 4 4-5 5 6"/><circle cx="9" cy="9" r="1.5"/></svg><span>Drop a photo or <u>browse</u></span></button></div><div class="folio">Bin details</div><div id="locationSlot"></div><div class="row folio"><h2>Review</h2><button hidden id="language" aria-label="Switch correction language">हिन्दी</button></div>
 <div id="guide" hidden><b>Move the wrapper to Dry.</b></div>
 <div id="tips"></div><div id="message" role="status"></div>
+<div id="pauseChoice" hidden><button id="resumeScan" class="primary">I see waste · Scan</button><button id="skipEmpty">Empty · Skip</button></div>
+<div id="previewBox" hidden><button id="previewArea" aria-pressed="false">Preview removing largest orange area</button><output id="projection" aria-live="polite"></output></div>
 <div id="actions"><small id="traffic" hidden></small><button id="run" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M4 12h16"/></svg><span id="runLabel">Scan photo</span><span id="scanStage" hidden></span></button><details id="moreScans" hidden><summary>Other scans</summary><button id="wetRun" hidden>General scan</button><button id="material" hidden>Identify one item</button></details></div>
 <output id="reading"></output>
 <div id="measure"><span>Misplaced area</span><div id="number">—</div></div>
