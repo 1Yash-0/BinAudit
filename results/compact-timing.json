@@ -1,0 +1,116 @@
+{
+  "81c7c3f": {
+    "normal": [
+      {
+        "visit": 0,
+        "seconds": 8.787229200010188,
+        "model_requests": 3,
+        "encoded_bytes": 22539498,
+        "score": "32.6%",
+        "chrome": "158.0.8127.108"
+      },
+      {
+        "visit": 1,
+        "seconds": 1.8202466000220738,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "158.0.8127.108"
+      },
+      {
+        "visit": 2,
+        "seconds": 2.053469500038773,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "158.0.8127.108"
+      }
+    ],
+    "slow": [
+      {
+        "visit": 0,
+        "seconds": 67.8658688000287,
+        "model_requests": 3,
+        "encoded_bytes": 22539912,
+        "score": "32.6%",
+        "chrome": "158.0.8127.108"
+      },
+      {
+        "visit": 1,
+        "seconds": 5.80822890001582,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "158.0.8127.108"
+      },
+      {
+        "visit": 2,
+        "seconds": 5.6289354000473395,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "158.0.8127.108"
+      }
+    ]
+  },
+  "e069c02": {
+    "normal": [
+      {
+        "visit": 0,
+        "seconds": 8.310491599957459,
+        "tap": 6.086100000023841,
+        "model_requests": 3,
+        "encoded_bytes": 20888726,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 1,
+        "seconds": 2.572499700007029,
+        "tap": 0.020300000011920928,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 2,
+        "seconds": 2.1955897000152618,
+        "tap": 0.019900000035762786,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      }
+    ],
+    "slow": [
+      {
+        "visit": 0,
+        "seconds": 64.29602109995903,
+        "tap": 56.28039999997616,
+        "model_requests": 3,
+        "encoded_bytes": 20889131,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 1,
+        "seconds": 6.149447200004943,
+        "tap": 0.021600000023841857,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 2,
+        "seconds": 6.106937600008678,
+        "tap": 0.6555,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      }
+    ]
+  }
+}

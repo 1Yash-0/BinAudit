@@ -117,8 +117,8 @@ async function weightsFor(name){
     copy.set(await bytes('item-head.bin'),3078261)
     return copy
   })
-  packedIndex??=fetch('packed.json').then(r=>r.json())
-  const {asset,sha}=await packedIndex
+  packedIndex??=fetch('packed-wet.json').then(r=>r.json())
+  const {asset,sha,raw:rawAsset}=await packedIndex
     .then(index=>index[name]).catch(()=>{packedIndex=null;return {}})
   if(!sha)return bytes(name+'.onnx')
   return cached(name,sha,async()=>{
@@ -132,7 +132,7 @@ async function weightsFor(name){
         return raw
       }catch{}
     }
-    return bytes(name+'.onnx')
+    return bytes(rawAsset||name+'.onnx')
   })
 }
 function model(name){

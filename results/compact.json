@@ -1,0 +1,53 @@
+{
+  "train": 58,
+  "dev": 6,
+  "epoch": 13,
+  "dev_kl": 0.0211052942276001,
+  "local_train_seconds": 21.780999999959022,
+  "baseline": {
+    "parameters": 4182527,
+    "fresh": {
+      "mae": 3.6321192113632446,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.7143976110050424,
+      "wet_iou": 0.892745053445531,
+      "background_rate": 0.034161448865549046
+    },
+    "replay": {
+      "mae": 4.479078250403974,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.6008255346404299,
+      "wet_iou": 0.8952139231327049,
+      "background_rate": 0.030754580181584047
+    }
+  },
+  "compact": {
+    "parameters": 1402339,
+    "fresh": {
+      "mae": 3.921959629742697,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.6835095037209082,
+      "wet_iou": 0.8795598955582051,
+      "background_rate": 0.037770147444960614
+    },
+    "replay": {
+      "mae": 5.235457116570578,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.5484644593964426,
+      "wet_iou": 0.8799960406400023,
+      "background_rate": 0.03393608847623067
+    }
+  }
+}

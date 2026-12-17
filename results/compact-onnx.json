@@ -1,0 +1,106 @@
+{
+  "baseline": {
+    "sha": "72490bfa25bb5f4dea74ac67a5eb69036fda1d3cf2973d09e84fbf6468b2430e",
+    "packed_bytes": 14449556,
+    "fresh": {
+      "mae": 3.633589668861026,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.714362639514392,
+      "wet_iou": 0.8927028215352426,
+      "background_rate": 0.03417491415875581,
+      "changed_pixels": 0
+    },
+    "replay": {
+      "mae": 4.479313028017745,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.6007328613611299,
+      "wet_iou": 0.895186230529152,
+      "background_rate": 0.030770812366760814,
+      "changed_pixels": 0
+    }
+  },
+  "compact": {
+    "sha": "93e6e3aeec0e07361279f11d18eb5e831c369d81c3a723512584728ee639288b",
+    "packed_bytes": 4872815,
+    "fresh": {
+      "mae": 3.929588837235498,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.6835395042419072,
+      "wet_iou": 0.8796093643869527,
+      "background_rate": 0.037716286272133574,
+      "changed_pixels": 2692
+    },
+    "replay": {
+      "mae": 5.240493542443195,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.5484397375695208,
+      "wet_iou": 0.8799926466949015,
+      "background_rate": 0.033930677747838416,
+      "changed_pixels": 7472
+    }
+  },
+  "rounded": {
+    "sha": "9df594b7d24758636b59965fb4b10c9e851caf5bee3b5c557bcfbd4e5f3e06a9",
+    "packed_bytes": 10344104,
+    "fresh": {
+      "mae": 3.633589668861026,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.714362639514392,
+      "wet_iou": 0.8927028215352426,
+      "background_rate": 0.03417491415875581,
+      "changed_pixels": 0
+    },
+    "replay": {
+      "mae": 4.479313028017745,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.6007114905727499,
+      "wet_iou": 0.8951798663443765,
+      "background_rate": 0.030781633823545325,
+      "changed_pixels": 2
+    }
+  },
+  "conservative": {
+    "sha": "1fec90688eb4ed1c5cb5d147f7dff96e1aa30c55dca460a276caf9f445ce5457",
+    "packed_bytes": 12799737,
+    "fresh": {
+      "mae": 3.633589668861026,
+      "nonempty": 24,
+      "scored": 24,
+      "empty": 0,
+      "false_scores": 0,
+      "iou": 0.714362639514392,
+      "wet_iou": 0.8927028215352426,
+      "background_rate": 0.03417491415875581,
+      "changed_pixels": 0
+    },
+    "replay": {
+      "mae": 4.479313028017745,
+      "nonempty": 47,
+      "scored": 47,
+      "empty": 6,
+      "false_scores": 6,
+      "iou": 0.6007328613611299,
+      "wet_iou": 0.895186230529152,
+      "background_rate": 0.030770812366760814,
+      "changed_pixels": 0
+    }
+  }
+}

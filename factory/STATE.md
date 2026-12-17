@@ -80,3 +80,6 @@ MTA v8 organic subset downloaded. 86 photos, 26 after burst filtering including 
 
 ## 17 Dec 2026 · [Iteration 019](iterations/019.md)
 Rejected both decoder updates. Original weights remain live with pause recovery and removal preview on e49eae4. Kaggle 0 h. Next focus on independent bin masks with empty controls and smaller model delivery. No new location benchmark.
+
+## 17 Dec 2026 · [Iteration 020](iterations/020.md)
+Live e069c02. Wet payload 14.45 to 12.80 MB, 77 identical replay masks on CPU and WASM. Cold slow 64.30 s, repeat 6.13 s. Student rejected. Kaggle 0 h. Still need independent bin site with empty controls and lower cold latency.
