@@ -71,3 +71,6 @@
 - Two CPU runs of six epochs each, 320 px, 160 draws per epoch. Selected the mixed checkpoint on dev. Native/ONNX score parity passed for all 40 dev scenes. Kaggle GPU ledger 0.0 / 10 hours.
 - On 120 synthetic scenes the mixed model achieved 2.4 pp MAE and 100% coverage, versus 41.5 pp real-only. It falsely scored 24/24 empty controls. Real dry AP50 was 0.522 across 11 annotated dry items. The generator shares layout and proxy shape designs across splits. Real hostel reliability remains unknown. Keep the empty-bin warning and operator review. Test assets are retired from model selection.
 - Local 1080p narrated pitch at runs/BinAudit.mp4, screenshots at runs/live-after.png and runs/live-report.png. Devpost draft in docs/devpost.md. The static Space has the browser app source. No GitHub remote or video-host upload configured.
+
+## 17 Dec 2026 · [Iteration 017](iterations/017.md)
+Downloaded and verified BWISD and RECLAIM. Both isolated. Resolve BWISD filename overlaps and near duplicates before training. Unseen mixed wet-bin masks and matched empty controls still needed. No training or deployment. Kaggle GPU 0 h.
