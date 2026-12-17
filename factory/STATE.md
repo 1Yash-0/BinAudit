@@ -74,3 +74,6 @@
 
 ## 17 Dec 2026 · [Iteration 017](iterations/017.md)
 Downloaded and verified BWISD and RECLAIM. Both isolated. Resolve BWISD filename overlaps and near duplicates before training. Unseen mixed wet-bin masks and matched empty controls still needed. No training or deployment. Kaggle GPU 0 h.
+
+## 17 Dec 2026 · [Iteration 018](iterations/018.md)
+MTA v8 organic subset downloaded. 86 photos, 26 after burst filtering including 23 mixed. No qualifying unseen bin site with empty controls yet. No training or deployment. Kaggle GPU 0 h.
