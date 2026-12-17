@@ -14,7 +14,7 @@ with sync_playwright() as api:
     context = b.new_context(
         viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True
     )
-    for visit in range(3):
+    for visit in range(1 if len(sys.argv) > 4 else 3):
         p = context.new_page()
         p.set_default_timeout(270000)
         c = context.new_cdp_session(p)
@@ -47,7 +47,9 @@ with sync_playwright() as api:
         t = time.perf_counter()
         p.goto(url, wait_until="domcontentloaded")
         p.wait_for_function("!!original")
-        p.set_input_files("#file", "runs/probe.png")
+        p.set_input_files(
+            "#file", sys.argv[4] if len(sys.argv) > 4 else "runs/probe.png"
+        )
         p.wait_for_function("!sample && !photoLoading")
         p.evaluate(
             "el('run').addEventListener('click',()=>window.tapTime=performance.now(),{once:true})"
@@ -59,7 +61,8 @@ with sync_playwright() as api:
         )
         elapsed = time.perf_counter() - t
         score = p.inner_text("#number")
-        assert score == "32.6%"
+        if len(sys.argv) <= 4:
+            assert score == "32.6%"
         rows.append(
             dict(
                 visit=visit,

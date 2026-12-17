@@ -1,0 +1,19 @@
+{
+  "occupancy": {
+    "n": 78,
+    "empty": 7,
+    "missed": 0,
+    "fast": 31,
+    "paused": 4,
+    "old_paused": 9,
+    "changed_logits": 0
+  },
+  "kirsch-half": {
+    "n": 74,
+    "empty": 22,
+    "missed": 0,
+    "fast": 0,
+    "paused": 26,
+    "old_paused": 26
+  }
+}

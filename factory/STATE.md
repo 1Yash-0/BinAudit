@@ -83,3 +83,6 @@ Rejected both decoder updates. Original weights remain live with pause recovery 
 
 ## 17 Dec 2026 · [Iteration 020](iterations/020.md)
 Live e069c02. Wet payload 14.45 to 12.80 MB, 77 identical replay masks on CPU and WASM. Cold slow 64.30 s, repeat 6.13 s. Student rejected. Kaggle 0 h. Still need independent bin site with empty controls and lower cold latency.
+
+## 17 Dec 2026 · [Iteration 021](iterations/021.md)
+Live 1b25cdb. Shared wet check cut household occupied pauses 9 to 4 of 71. All 29 empty controls paused. Kirsch still pauses 26/52 occupied. No mask changes. Slow first scan 49.95 s on a fast case and 64.29 s fallback. CPU only. Next priority real independent empty and occupied bin training data separate from evaluation.

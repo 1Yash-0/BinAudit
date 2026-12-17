@@ -117,7 +117,7 @@ async function weightsFor(name){
     copy.set(await bytes('item-head.bin'),3078261)
     return copy
   })
-  packedIndex??=fetch('packed-wet.json').then(r=>r.json())
+  packedIndex??=fetch('packed-gate.json').then(r=>r.json())
   const {asset,sha,raw:rawAsset}=await packedIndex
     .then(index=>index[name]).catch(()=>{packedIndex=null;return {}})
   if(!sha)return bytes(name+'.onnx')
@@ -147,7 +147,7 @@ function model(name){
 if(!location.hash||location.hash==='#inspect')runtime()
 function preparePhoto(){
   if(navigator.connection?.saveData)return
-  model('occupancy')
+  if(selected()!==1)model('occupancy')
   model(selected()===1?'pyramid':'model')
 }
 function framePhoto(){
@@ -252,6 +252,10 @@ function decode(raw,proto){
   return {items,pixels}
 }
 let wetSession
+// A missing head (legacy fallback graph) always uses the original check.
+function fastOccupied(output){
+  return output.presence?.data[0]>=Math.log(999)
+}
 async function scan(wet=false,confirmed=false){
   if(!original||photoLoading)return
   clearResult()
@@ -260,23 +264,24 @@ async function scan(wet=false,confirmed=false){
   el('message').textContent=''
   el('review').setAttribute('aria-busy','true')
   const stage=label=>{el('scanStage').hidden=false;el('scanStage').textContent=label}
+  async function checkBin(){
+    stage('Checking bin…')
+    const present=await occupied()
+    if(token!==revision)return false
+    if(!present){
+      el('message').textContent='Is there waste in this bin?'
+      el('pauseChoice').hidden=false
+      el('resumeScan').onclick=()=>scan(wet,true)
+      el('skipEmpty').onclick=()=>el('empty').click()
+      el('resumeScan').focus()
+    }
+    return present
+  }
   stage(sample?'Preparing scan…':'Checking bin…')
   try{
     ort.env.wasm.numThreads=1
     const ready=model(wet?'pyramid':'model')
-    if(!sample&&!confirmed){
-      el('message').textContent=''
-      const present=await occupied()
-      if(token!==revision) return
-      if(!present){
-        el('message').textContent='Is there waste in this bin?'
-        el('pauseChoice').hidden=false
-        el('resumeScan').onclick=()=>scan(wet,true)
-        el('skipEmpty').onclick=()=>el('empty').click()
-        el('resumeScan').focus()
-        return
-      }
-    }
+    if(!wet&&!sample&&!confirmed&&!await checkBin())return
     if(wet) wetSession ||= await ready
     else session ||= await ready
     if(token!==revision) return
@@ -291,15 +296,16 @@ async function scan(wet=false,confirmed=false){
     }
     const output=await (wet?wetSession:session).run({images:new ort.Tensor('float32',input,[1,3,320,320])})
     if(token!==revision) return
+    if(wet&&!sample&&!confirmed&&!fastOccupied(output)&&!await checkBin())return
     if(wet){
-      const logits=Object.values(output)[0].data
+      const logits=output['703'].data
       // Undo the reflection before combining logits. Both passes use the same frozen weights.
       stage('Scanning · 2 of 2')
       const reflected=new Float32Array(input.length)
       for(let i=0;i<input.length;i++) reflected[i]=input[i+319-2*(i%320)]
       const second=await wetSession.run({images:new ort.Tensor('float32',reflected,[1,3,320,320])})
       if(token!==revision)return
-      const other=Object.values(second)[0].data
+      const other=second['703'].data
       for(let i=0;i<logits.length;i++) logits[i]+=other[i+79-2*(i%80)]
       for(let i=0;i<6400;i++){
         const a=logits[i], b=logits[i+6400], c=logits[i+12800]
@@ -400,7 +406,7 @@ el('next').onclick=()=>{
 }
 el('realSample').onclick=()=>showPhoto('field.png',true)
 for(const picker of [el('camera'),el('file')]){
-  picker.addEventListener('click',()=>{runtime();if(!navigator.connection?.saveData)model('occupancy')})
+  picker.addEventListener('click',()=>{runtime();if(!navigator.connection?.saveData&&selected()!==1)model('occupancy')})
   picker.onchange=e=>{
   const file=e.target.files[0]
   if(file) showPhoto(URL.createObjectURL(file),false)

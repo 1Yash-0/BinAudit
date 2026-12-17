@@ -1,0 +1,47 @@
+{
+  "positive": 58,
+  "negative": 74,
+  "seconds": 3.672000000020489,
+  "household": {
+    "fast": 31,
+    "baseline": {
+      "empty": 7,
+      "missed_empty": 0,
+      "occupied": 71,
+      "paused_occupied": 9
+    },
+    "shared": {
+      "empty": 7,
+      "missed_empty": 0,
+      "occupied": 71,
+      "paused_occupied": 0
+    },
+    "cascade": {
+      "empty": 7,
+      "missed_empty": 0,
+      "occupied": 71,
+      "paused_occupied": 4
+    }
+  },
+  "kirsch": {
+    "fast": 0,
+    "baseline": {
+      "empty": 22,
+      "missed_empty": 0,
+      "occupied": 52,
+      "paused_occupied": 26
+    },
+    "shared": {
+      "empty": 22,
+      "missed_empty": 4,
+      "occupied": 52,
+      "paused_occupied": 24
+    },
+    "cascade": {
+      "empty": 22,
+      "missed_empty": 0,
+      "occupied": 52,
+      "paused_occupied": 26
+    }
+  }
+}

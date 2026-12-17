@@ -227,7 +227,7 @@ button.primary:hover,#save:hover{background:#004d3a}
 <a href="results/packwise.json">Per-frame results</a></article></details>
 <details><summary>Training decisions and earlier empty-bin checks</summary>
 <p>We kept the household weights. Adding West Bengal training data raised dry pixel recall on DWSD but reduced organic recall on ReciclAI from 74.4% to 54.7%. With the household weights, two passes reached 74.7% on that same organic task. <a href="results/mirror_transfer.json">Two-pass results</a></p>
-<p>We selected the empty-bin threshold after reviewing seven empty and 71 occupied photos. It paused all seven empties and nine occupied bins. Six of those empty photos appear in Gallery. The independent test above used the same threshold.</p></details>
+<p>On 78 household photos, the wet model skipped the second check 31 times. All seven empty bins still paused. Four of 71 occupied bins paused, down from nine. We reused these photos during development. All 74 independent photos needed the second check.</p></details>
 <details><summary>Earlier segmentation results</summary><h2>Single pass · 24 previously unseen photos</h2>
 <p>On 16 contaminated and eight clean photos, mean error fell from 6.61 to 3.81 percentage points. Pooled contaminant overlap rose from 62.6% to 71.1%. The single pass was closer on 18 photos. These are captures from the same household and camera on held-out dates. Eight similar captures were excluded. There were no new empty controls.</p>
 <button id="seeGallery">Compare all photos</button>

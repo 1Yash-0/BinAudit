@@ -1,0 +1,86 @@
+{
+  "non-organic-2024-01-13": {
+    "before": [
+      {
+        "visit": 0,
+        "seconds": 63.28726110002026,
+        "tap": 55.77070000004768,
+        "model_requests": 3,
+        "encoded_bytes": 20889221,
+        "score": "12.0%",
+        "chrome": "159.0.8154.60"
+      }
+    ],
+    "after": [
+      {
+        "visit": 0,
+        "seconds": 49.947815800027456,
+        "tap": 42.07669999998808,
+        "model_requests": 2,
+        "encoded_bytes": 15675969,
+        "score": "12.0%",
+        "chrome": "159.0.8154.60"
+      }
+    ]
+  },
+  "non-organic-2024-04-19": {
+    "before": [
+      {
+        "visit": 0,
+        "seconds": 64.29602109995903,
+        "tap": 56.28039999997616,
+        "model_requests": 3,
+        "encoded_bytes": 20889131,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 1,
+        "seconds": 6.149447200004943,
+        "tap": 0.021600000023841857,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 2,
+        "seconds": 6.106937600008678,
+        "tap": 0.6555,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      }
+    ],
+    "after": [
+      {
+        "visit": 0,
+        "seconds": 64.28931149997516,
+        "tap": 56.60539999997616,
+        "model_requests": 3,
+        "encoded_bytes": 20891062,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 1,
+        "seconds": 6.113076000008732,
+        "tap": 1.036300000011921,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      },
+      {
+        "visit": 2,
+        "seconds": 6.1261424999684095,
+        "tap": 1.091,
+        "model_requests": 0,
+        "encoded_bytes": 0,
+        "score": "32.6%",
+        "chrome": "159.0.8154.60"
+      }
+    ]
+  }
+}
