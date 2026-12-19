@@ -1,0 +1,119 @@
+/* Only shown during a registered collection's review, never on the ordinary scanner. */
+#wrMaskGuide,#wrSaveScope,#wrFloorContext,#wrReviewTitle,#wrReviewPlace,#wrPhotoDetails{display:none}
+body[data-wr-review-ui][data-warden-view=review]{--wrv-ink:#202923;--wrv-muted:#4d6053;--wrv-line:#c7d2c8;--wrv-paper:#fbfcf8;--wrv-action:#24573f;--wrv-on:#fff}
+:root[data-theme=dark] body[data-wr-review-ui][data-warden-view=review]{--wrv-ink:#f3f4ea;--wrv-muted:#bdc8be;--wrv-line:#39453c;--wrv-paper:#1b201d;--wrv-action:#b8d9bd;--wrv-on:#142019}
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{box-sizing:border-box;display:flex;align-items:flex-end;gap:10px 24px;width:100%;max-width:1100px;margin:0 auto;padding:clamp(16px,2.5vw,34px) 0 clamp(14px,1.8vw,23px);border-bottom:1px solid var(--wrv-line);color:var(--wrv-ink)}
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead>div:first-child{display:grid;gap:5px;flex:1 1 220px;min-width:0}
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead small{color:var(--wrv-muted);letter-spacing:.12em;font-size:.69rem}
+body[data-wr-review-ui][data-warden-view=review] #wrReviewTitle{display:block;margin:0;font:650 clamp(1.82rem,3vw,2.9rem)/1.08 'Instrument Sans',system-ui,sans-serif;letter-spacing:-.055em;color:var(--wrv-ink);overflow-wrap:anywhere}
+body[data-wr-review-ui][data-warden-view=review] #wrReviewPlace{display:block;margin:0;line-height:1.45;font-size:.98rem;font-weight:520;color:var(--wrv-ink)}
+body[data-wr-review-ui][data-warden-view=review] #wrPhotoDetails{display:block;font-size:.82rem;color:var(--wrv-muted);margin:.12rem 0 0}
+#wrPhotoDetails summary{width:max-content;max-width:100%;cursor:pointer;min-height:28px;line-height:28px;text-decoration:underline;text-underline-offset:3px}
+#wrPhotoDetails span{display:block;overflow-wrap:anywhere}
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewScope{position:absolute!important;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead button{background:transparent;color:var(--wrv-ink);border-color:var(--wrv-line);min-height:44px;border-radius:7px}
+body[data-wr-review-ui][data-warden-view=review] #scan{padding-top:clamp(12px,2vw,24px)}
+body[data-wr-review-ui][data-warden-view=review] #scan>.row,body[data-wr-review-ui][data-warden-view=review] #scan :is(#locationSlot,#settings,#replacePhoto,#empty,.note,#review>.folio,#review>.row.folio,#saveTarget){display:none!important}
+body[data-wr-review-ui][data-warden-view=review] #scan :is(#measure,#distribution,#review .legend,#reviewResult,#wipe,#edit){display:none!important}
+body[data-wr-review-ui][data-warden-view=review]:is([data-wr-review-state=ready],[data-wr-review-state=edit]) #scan #measure{display:flex!important}
+body[data-wr-review-ui][data-warden-view=review]:is([data-wr-review-state=ready],[data-wr-review-state=edit]) #scan #distribution:not([hidden]){display:block!important}
+body[data-wr-review-ui][data-warden-view=review]:is([data-wr-review-state=ready],[data-wr-review-state=edit]) #scan #review .legend{display:flex!important}
+body[data-wr-review-ui][data-warden-view=review]:is([data-wr-review-state=ready],[data-wr-review-state=inspect]) #scan #edit{display:inline-flex!important;min-height:44px}
+body[data-wr-review-ui][data-warden-view=review]:is([data-wr-review-state=ready],[data-wr-review-state=edit],[data-wr-review-state=paused]) #scan #actions{display:none!important}
+body[data-wr-review-ui][data-warden-view=review][data-wr-review-state=edit] #scan #confirm{display:none!important}
+body[data-wr-review-ui][data-warden-view=review] #wrMaskGuide{display:block;order:-4;margin:0 0 .65rem}
+#wrMaskHeading{margin:0 0 4px;font:650 clamp(1.2rem,2vw,1.55rem)/1.15 'Instrument Sans',system-ui,sans-serif;letter-spacing:-.035em;color:var(--wrv-ink)}
+#wrMaskHelp{font-size:.9rem;line-height:1.5;margin:0;max-width:46ch;color:var(--wrv-muted)}
+#wrMaskHelp:empty{display:none}
+body[data-wr-review-ui][data-warden-view=review] #wrSaveScope{display:block;grid-column:1/-1;margin:0 0 .2rem;color:var(--wrv-muted);font-size:.86rem;line-height:1.4;overflow-wrap:anywhere}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #number{color:var(--wrv-ink)}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #save{background:var(--wrv-action);border-color:var(--wrv-action);color:var(--wrv-on)}
+body[data-wr-review-ui][data-warden-view=review] #scan #confirm label{min-height:44px;display:inline-flex;align-items:center}
+body[data-wr-review-ui][data-warden-view=review] #scan #confirm [type=checkbox],body[data-wr-review-ui][data-warden-view=review] #scan #compare{accent-color:var(--wrv-action)}
+body[data-wr-floor-report] #wrFloorContext{display:block;max-width:65ch;margin:0 0 1rem;color:var(--r-muted);font-size:.92rem;line-height:1.45}
+body[data-wr-floor-report] #report #reportReading .grid-report__metric strong{color:var(--r-ink)}
+@media(min-width:761px){body[data-wr-review-ui][data-warden-view=review] #scan>.grid{border-color:var(--wrv-line);background:var(--wrv-paper);box-shadow:none}body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{width:100%}}
+@media(max-width:760px){body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{width:100%;padding-top:14px;gap:6px}body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead>div:first-child{width:100%;flex-basis:100%}body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead button{font-size:.82rem;padding:5px 10px}body[data-wr-review-ui][data-warden-view=review] #scan{padding-top:10px;padding-bottom:90px}body[data-wr-review-ui][data-warden-view=review] #wrMaskGuide{margin-top:10px}}
+@media(prefers-reduced-motion:reduce){body[data-wr-review-ui][data-warden-view=review] :is(#wardenReviewHead,#wrMaskGuide){animation:none;transition:none}}
+body[data-wr-review-ui][data-warden-view=review]:is([data-wr-review-state=ready],[data-wr-review-state=edit]) #scan #wipe:not([hidden]){display:grid!important}
+body[data-wr-review-ui][data-warden-view=review] #scan #confirm{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;align-items:center}
+body[data-wr-review-ui][data-warden-view=review] #scan #confirm[hidden]{display:none}
+body[data-wr-review-ui][data-warden-view=review] #scan #confirm #wrSaveScope{order:0;grid-column:1/-1;margin:0}
+body[data-wr-review-ui][data-warden-view=review] #scan #confirm label{order:1;grid-column:1;gap:6px;white-space:normal}
+body[data-wr-review-ui][data-warden-view=review] #scan #confirm #save{order:2;grid-column:2;min-width:0}
+body[data-wr-review-ui][data-warden-view=review] #wrMaskHeading{font-size:clamp(18px,1.65vw,24px);line-height:1.15}
+body[data-wr-review-ui][data-warden-view=review] #scan #review .row:has(#edit){justify-content:flex-start}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #edit{flex:0 1 auto;width:auto;justify-content:center;padding-inline:14px}
+@media(max-width:760px){
+ body[data-wr-review-ui][data-warden-view=review] #scan #wrMaskGuide{order:-12;display:block;margin:10px 0 7px}
+ body[data-wr-review-ui][data-warden-view=review] #scan #wrMaskHelp{font-size:.86rem;line-height:1.35}
+ body[data-wr-review-ui][data-warden-view=review]:not([data-wr-review-state=edit]) #viewer{scroll-margin-top:var(--wrv-viewer-offset,300px)}
+ body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{padding-bottom:10px}
+ body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead>div:first-child{gap:2px}
+ body[data-wr-review-ui][data-warden-view=review] #wrPhotoDetails{margin:0}
+}
+@media(max-width:355px){body[data-wr-review-ui][data-warden-view=review] #scan #confirm{grid-template-columns:1fr}body[data-wr-review-ui][data-warden-view=review] #scan #confirm #save{grid-column:1}}
+
+/* The legacy scanner has a higher-specificity flex rule for confirmed scans. */
+body[data-wr-review-ui][data-warden-view=review]:not([data-wr-review-state=edit]) #scan #review #confirm:not([hidden]){display:grid!important;grid-template-columns:max-content minmax(0,1fr);gap:5px 14px}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm #wrSaveScope{grid-column:1/-1;grid-row:1}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm label{grid-column:1;grid-row:2}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm #save{grid-column:2;grid-row:2;min-height:44px;width:100%;justify-self:stretch;background:var(--wrv-action)!important;color:var(--wrv-on)!important;border:1px solid var(--wrv-action)!important}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm:has(#check:not(:checked)) #save{color:var(--wrv-muted)!important;background:transparent!important;border-color:var(--wrv-line)!important}
+@media(max-width:355px){body[data-wr-review-ui][data-warden-view=review]:not([data-wr-review-state=edit]) #scan #review #confirm:not([hidden]){grid-template-columns:minmax(0,1fr)}body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm #save{grid-column:1;grid-row:3}}
+
+/* Keep the photo first and the reviewed save within one compact panel. */
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{align-items:center;padding-block:clamp(12px,2vw,22px)}
+body[data-wr-review-ui][data-warden-view=review] #wrReviewTitle{font-size:clamp(1.65rem,3.4vw,2.65rem)}
+body[data-wr-review-ui][data-warden-view=review] #wrReviewPlace{font-size:.91rem}
+body[data-wr-review-ui][data-warden-view=review] #wrReviewPlace:empty{display:none}
+body[data-wr-review-ui][data-warden-view=review] #scan #wrPhotoDetails{order:6;margin:.18rem 0 .35rem}
+body[data-wr-review-ui][data-warden-view=review] #wrPhotoDetails summary{min-height:44px;line-height:44px}
+body[data-wr-review-ui][data-warden-view=review] #scan #plate #originCaption{display:none}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm{padding-top:10px;border-top:1px solid var(--wrv-line)}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm #wrSaveScope[data-save-blocked]{color:inherit;font-weight:650}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #confirm #save:disabled{cursor:default}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #measure{margin-top:.5rem}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #measure #number{font-variant-numeric:tabular-nums}
+body[data-wr-review-ui][data-warden-view=review] #scan #review #pauseChoice:has(#skipEmpty:not([hidden])) #pauseHelp{max-width:42ch}
+@media(max-width:760px){
+ body[data-wr-review-ui][data-warden-view=review] #scan #wrPhotoDetails summary{line-height:44px;min-height:44px}
+ body[data-wr-review-ui][data-warden-view=review] #scan #wrPhotoDetails{margin:0}
+ body[data-wr-review-ui][data-warden-view=review] #scan #plate #wipe{margin-bottom:2px}
+}
+@media screen{
+ body[data-wr-floor-report] #report>h1{margin:0;font-size:clamp(1.85rem,4vw,2.75rem)}
+ body[data-wr-floor-report] #report #wrFloorContext{margin:8px 0 0}
+ body[data-wr-floor-report] #report #reportSlot{margin:12px 0}
+ body[data-wr-floor-report] #report #samples[hidden]+#personal[aria-current=true]{display:none}
+ body[data-wr-floor-report] #report .grid>article>.row:has(#samples[hidden]+#personal[aria-current=true]){display:none}
+ body[data-wr-floor-report] #report #reportReading{margin-top:12px;padding:clamp(14px,3vw,29px)}
+ body[data-wr-floor-report] #report #reportReading .grid-report__head{margin-bottom:14px;padding-bottom:12px}
+ body[data-wr-floor-report] #report #reportReading .grid-report__kpis{gap:8px;padding-bottom:14px}
+ body[data-wr-floor-report] #report #reportReading:not(:has(.grid-report__compare)) .grid-report__kpis{grid-template-columns:minmax(0,1.24fr) minmax(0,1fr)}
+ body[data-wr-floor-report] #report #reportReading:not(:has(.grid-report__compare)) .grid-report__kpi{grid-column:auto}
+ body[data-wr-floor-report] #report #reportReading:not(:has(.grid-report__compare)) .grid-report__kpi:last-child{display:none}
+ body[data-wr-floor-report] #report #reportReading .grid-report__section{margin-bottom:15px;padding-top:10px}
+ body[data-wr-floor-report] #report #reportReading .grid-report__kpi:nth-child(2) .grid-report__note{display:none}
+}
+@media print{body[data-wr-floor-report] #wrFloorContext{display:block;margin:0 0 10px}}
+
+#wardenReviewDate{font-size:.79rem;color:var(--wrv-muted)}
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{position:sticky;top:var(--app-shell-height);z-index:8;background:var(--app-shell);gap:4px 24px}
+body[data-wr-review-ui][data-warden-view=review] #wardenReviewProgress{letter-spacing:.015em;font-weight:650}
+@media(max-width:760px){
+ body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{padding-block:7px;align-items:center}
+ body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead>div:first-child{display:grid;grid-template-columns:1fr auto;column-gap:8px}
+ #wrReviewTitle,#wrReviewPlace{grid-column:1/-1}
+}
+@media(max-height:490px){body[data-wr-review-ui][data-warden-view=review] #wardenReviewHead{position:relative;top:auto}}
+
+/* Keep the checked-save receipt readable next to the round's progress. */
+body[data-wr-review-ui][data-warden-view=review] #wrRoundTally,
+body[data-wr-review-ui][data-warden-view=review] #wrSavedFeedback{grid-column:1/-1;margin:0;font-size:.8rem;line-height:1.35;color:var(--wrv-muted)}
+body[data-wr-review-ui][data-warden-view=review] #wrRoundTally{grid-row:2;font-variant-numeric:tabular-nums}
+body[data-wr-review-ui][data-warden-view=review] #wrSavedFeedback:not([hidden]){border-inline-start:2px solid var(--wrv-action);padding:.26rem .55rem;color:var(--wrv-ink);overflow-wrap:anywhere}
+body[data-wr-review-ui][data-warden-view=review] #wrSavedFeedback[data-expired]{visibility:hidden}
+@media(min-width:356px) and (max-width:600px){
+ body[data-wr-review-ui][data-warden-view=review]:not([data-wr-review-state=edit]) #scan #review #confirm:not([hidden]){grid-template-columns:minmax(0,1.55fr) minmax(94px,1fr)}
+}

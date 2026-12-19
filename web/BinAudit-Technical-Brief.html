@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BinAudit · About &amp; credits</title>
+<style>
+:root{color-scheme:light;--ink:#222523;--muted:#4e5651;--line:#b9c1bb;--warm:#853621;--surface:#f3f5f2;--link:#204f3a}
+*{box-sizing:border-box}
+body{margin:0;background:#fcfcfa;color:var(--ink);font:16px/1.52 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:68rem;margin:auto;padding:clamp(18px,5vw,56px)}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.16em}
+:focus-visible{outline:3px solid var(--link);outline-offset:4px}
+h1,h2,h3,p,ul,ol,dl{margin:0 0 .65rem}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.03;letter-spacing:-.04em;margin:0 0 .6rem}
+h2{font-size:clamp(1.38rem,3.4vw,1.9rem);line-height:1.16;letter-spacing:-.023em;margin-bottom:.7rem}
+h3{font-size:1.02rem;line-height:1.25;margin-bottom:.42rem}
+p:last-child,ul:last-child,ol:last-child{margin-bottom:0}
+li{padding-left:.1rem;margin-bottom:.32rem}
+ol,ul{padding-left:1.22rem}
+.brandline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;border-bottom:1px solid var(--line);padding:0 0 .7rem;margin:0 0 1.3rem;color:var(--muted);font-weight:650}
+.eyebrow{color:var(--warm);font-size:.86rem;font-weight:700;margin-bottom:.45rem}
+.lede{max-width:66ch;font-size:1.13rem}
+main nav{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;border-bottom:1px solid var(--line);margin:.9rem 0 1.25rem;padding:.15rem 0 .9rem}
+section{margin-bottom:1.4rem;scroll-margin-top:8rem}
+.rule{border-top:1px solid var(--line);padding-top:1rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:0 0 .8rem}
+.cols section{margin:0}
+p,li,th,td,code{overflow-wrap:anywhere}
+.note{background:var(--surface);border-left:3px solid var(--warm);padding:.62rem .74rem;margin:.7rem 0;color:var(--ink)}
+.table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums;margin:.2rem 0 .64rem}
+caption{text-align:left;font-weight:700;padding:0 0 .35rem}
+th,td{text-align:left;vertical-align:top;padding:.34rem .4rem;border-bottom:1px solid var(--line)}
+thead th{color:var(--muted);font-size:.83em}
+tbody th{font-weight:630}
+.table th:first-child,.table td:first-child{padding-left:0}
+.num{text-align:right}
+.subtle,.small{color:var(--muted)}
+.small{font-size:.9rem}
+code{font: .9em/1.5 ui-monospace,"Consolas",monospace;color:var(--ink)}
+pre{white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:.55rem .7rem;line-height:1.4;margin:.42rem 0 .67rem}
+dt{font-weight:680}
+dd{margin:0 0 .68rem}
+footer{border-top:1px solid var(--line);padding-top:.55rem;color:var(--muted)}
+@media(max-width:42rem){.cols{grid-template-columns:1fr;gap:.62rem}th,td{padding-right:.2rem;padding-left:.2rem}}
+@media print{
+  @page{size:A4 portrait;margin:12mm 15mm;
+    @bottom-right{content:"BinAudit  /  " counter(page) " of " counter(pages);color:#4e5651;font:9pt system-ui}
+  }
+  body{background:white;font-size:10pt;line-height:1.36}
+  main{max-width:none;padding:0}
+  .screen-only,nav{display:none}
+  .paper+.paper{break-before:page}
+  .brandline{margin-bottom:.75rem}
+  h1{font-size:28pt}
+  h2{font-size:17pt}
+  h3{font-size:11pt}
+  h2,h3,caption,dt{break-after:avoid}
+  section{margin-bottom:.78rem}
+  .table,.small{font-size:9.2pt}
+  .table thead th{font-size:9pt}
+  .note,pre,tr{break-inside:avoid}
+  .cols{grid-template-columns:1fr 1fr;gap:.8rem}
+  a{color:var(--ink)}
+}
+</style>
+<link rel="stylesheet" href="./theme.css"><link rel="stylesheet" href="./r6-side.css"><script src="./theme.js"></script></head>
+<body class="r6-brief-page"><header class="r6-side-shell"><div class="r6-side-inner"><a id="brandHome" href="./index.html#home" aria-label="BinAudit home"><strong><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8M10 10h12l-1 13H11ZM8 10h16M13 6h6"/></svg>BinAudit</strong></a><nav aria-label="BinAudit workspace" class="r6-side-nav"><a href="./index.html?view=warden">Collection</a><a href="./index.html#report">Reports</a><a href="./index.html#tools" aria-current="true">Tools</a></nav><button type="button" class="themeToggle" data-theme-toggle hidden aria-label="Switch to dark theme" aria-pressed="false"></button></div></header>
+<main>
+<div class="paper">
+<header>
+  <div class="brandline"><span>BinAudit · Rethinking Waste</span><a class="screen-only" href="./index.html#inspect">Open scanner</a></div>
+  <p class="eyebrow">Technical brief</p>
+  <h1>Auditing sorting mistakes by floor</h1>
+  <p class="lede">A hostel warden can photograph a bin before collection, check the marked waste, and save the reviewed result against a floor and waste stream. This is a prototype. It has not been validated in a hostel.</p>
+</header>
+<nav aria-label="On this page">
+  <a href="#current">Current results</a><a href="#past">Rejected approaches</a><a href="#run">Run the checks</a><a href="#sources">Sources</a>
+</nav>
+<section class="rule" id="sources">
+  <h2>Sources and licenses</h2>
+  <p class="small">BinAudit and its YOLO11 components use <a href="./LICENSE.txt">AGPL-3.0</a>; ONNX Runtime is MIT (with accompanying notices). <a href="https://researchdata.tuwien.at/records/27k90-dvw73">Florian Wolling and Gabor Pal, TU Wien</a>, CC BY 4.0: household photos and pixel labels, cropped and overlaid for the example. <a href="https://huggingface.co/datasets/akirsch1/waste-bin-dataset">André Kirsch and Jan Rexilius</a>, CC BY-SA 4.0: independent fill-level photos; no original photos included. <a href="https://storage.googleapis.com/openimages/web/factsfigures_v7.html#licenses">Open Images</a>: source photos CC BY 2.0, annotations CC BY 4.0; see the source snapshot’s attribution manifest.</p>
+</section>
+
+<section class="rule" id="current">
+  <h2>How the current scanner was tested</h2>
+  <div class="cols">
+  <section>
+  <table class="table">
+    <caption>Wet-bin area error, one household</caption>
+    <thead><tr><th scope="col">Occupied test photos</th><th scope="col" class="num">One pass</th><th scope="col" class="num">Two passes</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">24 recent</th><td class="num">3.81 pp</td><td class="num">3.63 pp</td></tr>
+      <tr><th scope="row">47 earlier</th><td class="num">4.62 pp</td><td class="num">4.48 pp</td></tr>
+    </tbody>
+  </table>
+  <p class="small">Mean absolute error against hand-labeled visible-area percentages, before the empty-bin check. The earlier set also has six empty controls &mdash; they are excluded here because there is no valid percentage. Both sets came from the same <a href="https://researchdata.tuwien.at/records/27k90-dvw73">TU Wien household</a>. <a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/resolve/1b25cdb59d5b750808dfade5978db1f81025f049/results/gallery.json">Per-photo mask results</a>. <a href="./index.html?dev=1#gallery">Compare model masks</a>.</p>
+  </section>
+  <section>
+  <table class="table">
+    <caption>Photos that paused in Chrome</caption>
+    <thead><tr><th scope="col">Test group</th><th scope="col" class="num">Paused / total</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">TU Wien empty</th><td class="num">7 / 7</td></tr>
+      <tr><th scope="row">TU Wien occupied</th><td class="num">5 / 71</td></tr>
+      <tr><th scope="row">Kirsch &amp; Rexilius empty</th><td class="num">22 / 22</td></tr>
+      <tr><th scope="row">Kirsch &amp; Rexilius half-full</th><td class="num">20 / 33</td></tr>
+      <tr><th scope="row">Kirsch &amp; Rexilius full</th><td class="num">6 / 19</td></tr>
+    </tbody>
+  </table>
+  <p class="small">A pause asks the operator to look at the photo. It does not mean the bin is empty. The <a href="https://huggingface.co/datasets/akirsch1/waste-bin-dataset">74-image independent set</a> tests when the app pauses, not mask accuracy. <a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/resolve/1b25cdb59d5b750808dfade5978db1f81025f049/results/kirsch.json">Per-photo pause results</a>.</p>
+  </section>
+  </div>
+  <p class="note"><strong>The main trade-off:</strong> all 29 known empties paused in these replays, but so did 26 of 52 occupied bins in the independent set. A person should check the photo and either continue the scan or skip it.</p>
+</section>
+<section class="rule">
+  <h2>What the percentage measures</h2>
+  <p>The wet-bin scanner runs an EfficientNet-B0 feature pyramid on a crop and its horizontal reflection. It aligns the mirrored class scores (logits) to the original orientation, adds the two sets of scores, then assigns a class to each pixel. The app divides pixels marked in the wrong stream by all marked waste pixels. The result covers the visible surface; it cannot measure weight or buried waste.</p>
+  <p>The example reads <strong>32.6%</strong>. In the optional developer view (<code>?dev=1</code>), previewing removal of the largest connected orange region gives <strong>9.5% projected</strong>; adjacent items can share one region. Nothing was removed or measured again. Restoring the full mask brings back the original estimate.</p>
+  <p>ONNX Runtime Web runs the scan in the browser. The app does not send uploaded photos to a server. As audit data, it saves only confirmed summaries in this browser. Model files and preferences have separate browser storage. App and model files still need to load on a first visit. Downloaded reports are separate files.</p>
+</section>
+</div>
+<div class="paper">
+<section id="past">
+  <p class="eyebrow">Experiment history</p>
+  <h2>What changed, and what did not make the release</h2>
+  <dl>
+    <dt>Early generated scenes gave a misleading score</dt>
+    <dd>The earlier general model averaged 2.4 pp error on 120 nonempty generated scenes, then gave a false score on all 24 synthetic empty controls. <a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/resolve/1b25cdb59d5b750808dfade5978db1f81025f049/results/benchmark.json">Original synthetic benchmark</a>. Its regular layouts were unlike a real bin. That trial preceded the current empty-bin check. The 29 real empties that paused in the two browser replay groups are a separate test, not a rerun of those 24 scenes.</dd>
+
+    <dt>Wet-bin masks improved on the same household</dt>
+    <dd>On the earlier 47 nonempty photos, area error was 14.18 pp with the frozen ResNet head, 4.99 pp after ResNet fine-tuning, 4.62 pp with the single-pass feature pyramid, and 4.48 pp with two passes. The household split used 58 training photos from 22 dates and six development dates. Test dates were separate, but the site, camera, and household were shared.</dd>
+
+    <dt>Extra training data did not help everywhere</dt>
+    <dd>The rejected <a href="https://data.mendeley.com/datasets/gr99ny6b8p/1">DWSD</a> joint model raised dry-pixel recall on DWSD crops from 47.8% to 98.9% but lowered organic-pixel recall on <a href="https://zenodo.org/records/15638987">ReciclAI</a> brown-bin crops from 74.4% to 54.7%. These tests use dataset-specific labels, not full-bin area estimates. <a href="https://fordatis.fraunhofer.de/handle/fordatis/463.2">PackWISE</a> conveyor photos also showed a small cost: marked packaging recall went from 58.48% to 58.12% with two passes.</dd>
+
+    <dt>A smaller wet model was not worth the error</dt>
+    <dd>A smaller student network raised wet-bin mean area error to 3.93 pp and 5.24 pp on the two household sets. It was rejected. The separately tested release compression changed no recorded mask pixels on the 77 household crops it replayed. That is a regression test, not a fresh accuracy estimate.</dd>
+  </dl>
+  <p class="note">One older replay reports 4 of 71 occupied household photos paused. That replay mixed cached gate results with offline crops. The real Chrome file-input test used here found 5 of 71. The file-input test includes the browser’s upload and crop path; the earlier replay also used saved gate results.</p>
+</section>
+<section class="rule">
+  <h2>How to read a weekly report</h2>
+  <p>The report includes only confirmed scans for the selected block, floor and stream in the last seven days. Each scan contributes equally to the average. It compares that window with the preceding seven days only when each has at least two scans. Example history uses four fictional scans for Block B, Floor 2, Wet. It shows a drop from 32.6% to 14.0%, a difference of 18.6 points. These scans never appear in My scans.</p>
+  <p class="small">The windows are rolling, not calendar weeks: current is <code>(now − 7 days, now]</code> and previous is <code>(now − 14 days, now − 7 days]</code>. Skipped photos have no score. One scan gives the floor a baseline, not a trend.</p>
+</section>
+<section class="rule">
+  <h2>How a pilot would test whether the report helps</h2>
+  <p>Choose a set of hostel bins and check them at matched times before collection. Record a baseline week, put a sorting reminder beside the targeted bins, then repeat the checks the next week. Include the number of scheduled, reviewed, skipped, and missed audits.</p>
+  <p>Compare the median reviewed visible-area estimate per floor and stream, along with the number of scans and the time spent reviewing them. Audit some masks independently. A skipped scan is not zero contamination. Use an unchanged floor if feasible. A difference would warrant follow-up; no waste reduction has been measured.</p>
+</section>
+</div>
+<div class="paper">
+<section id="run">
+  <p class="eyebrow">Run and reproduce</p>
+  <h2>What a judge can try</h2>
+  <ol>
+    <li>Open the included <code>.cmd</code> launcher on Windows, then choose <strong>Tools → Single photo</strong>.</li>
+    <li>In a new browser profile, choose a block and floor, choose <strong>Wet</strong>, and upload <code>app-only/field.png</code> from the release folder. That is the credited crop used for the 32.6% check. Run the scan. Compare the photo with the orange mask. The expected result is 32.6%.</li>
+    <li>Check the full mask and save once. Open the floor report for that exact scope. It should contain one reviewed scan, no comparison, and a next-collection action. Download the PNG or choose <strong>Print report</strong>. Example history cannot write to that report.</li>
+    <li>Try a clearly empty bin photo. The documented Kirsch &amp; Rexilius fixture is <code>real/empty/image_20251119_113449981_cropped.png</code>. When the scan pauses, choose <strong>Empty · Skip</strong>. Check that the report still contains the single saved row.</li>
+  </ol>
+  <p class="small">For a short demo, show the photo and mask, then review, save and open the report. Finish with the empty-bin skip. Say that the wet-bin test used one household.</p>
+  <h3>Verify the exact local release</h3>
+  <pre><code>cd path\to\BinAudit-Warden-Product-r6
+python -I -B launch_warden.py --check</code></pre>
+  <p class="small">This checks that the local BinAudit preview is responding. The credited reference crop has SHA-256 <code>59c125d23c2a2cfdd0f12ea00d4172b0795d50c88fc54f634fdef33e9193a4bd</code>. It is here so a judge can check they used the same image, not as a substitute for the model tests.</p>
+  <h3>Reproduce the model measurements</h3>
+  <p>Use the <a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/tree/1b25cdb59d5b750808dfade5978db1f81025f049">pinned public source and benchmark snapshot</a>. This is a static source and results snapshot, not the private release or an experiment bundle. The <a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/resolve/1b25cdb59d5b750808dfade5978db1f81025f049/README.md">README</a> lists the prerequisites for a separate developer checkout: scripts, dependencies, input datasets, the frozen weights and folders such as <code>runs/release</code> and <code>runs/refine</code>. Once that checkout is ready, the commands below regenerate benchmark JSON. The model replay is not part of the local preview check:</p>
+  <pre><code>python -m scripts.field_gallery
+python scripts/check_kirsch.py
+python scripts/check_gate.py</code></pre>
+  <p class="small"><code>field_gallery</code> replays the wet comparison before occupancy. <code>check_kirsch.py</code> uses the 74 real photos under <code>runs/kirsch/real</code>. <code>check_gate.py</code> is the published gate replay; its cached household count is not interchangeable with uploading the raw fixtures in Chrome.</p>
+</section>
+
+<footer class="small">BinAudit · Local technical handoff. No deployment, field study, or measured waste reduction is claimed.</footer>
+</div>
+</main>
+</body>
+</html>

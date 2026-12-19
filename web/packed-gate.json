@@ -1,0 +1,15 @@
+{
+  "occupancy": {
+    "asset": "occupancy-879d5671d1b7.bin",
+    "sha": "879d5671d1b7f97d655a97203049aad5fb97795236d3c4f1f2736bc42b0da11a"
+  },
+  "pyramid": {
+    "asset": "wet-deb9051464d0.bin",
+    "sha": "deb9051464d0ff85f916547de1b40f7b38b9f3df8625aa7fe9b64ee99b1ba1f7",
+    "raw": "wet-deb9051464d0.onnx"
+  },
+  "model": {
+    "asset": "model-80093b9aea60.bin",
+    "sha": "80093b9aea606d0329c36df51faa0944c0fb536d7122a0d3bb9fa0a57a06c816"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "real": {
+    "scenes": 120,
+    "mae": 41.52129470632514,
+    "coverage": 0.9916666666666667,
+    "scored_mae": 41.02987701478165,
+    "mask_ap50": 0.2646172572618159,
+    "p50": 24.134599982062355,
+    "p95": 36.073420019238256,
+    "false_scores": 0,
+    "negatives": 24,
+    "streams": {
+      "dry": {
+        "support": 119,
+        "precision": 0.2222222222222222,
+        "recall": 0.42016806722689076
+      },
+      "wet": {
+        "support": 113,
+        "precision": 0.6379310344827587,
+        "recall": 0.9823008849557522
+      },
+      "sanitary": {
+        "support": 123,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "special": {
+        "support": 125,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "real": {
+      "images": 15,
+      "dry_instances": 11,
+      "dry_mask_ap50": 0.5134370579915135
+    }
+  },
+  "mixed": {
+    "scenes": 120,
+    "mae": 2.405087655488605,
+    "coverage": 1.0,
+    "scored_mae": 2.405087655488605,
+    "mask_ap50": 0.8817326561595644,
+    "p50": 21.32534998236224,
+    "p95": 31.85680498718284,
+    "false_scores": 24,
+    "negatives": 24,
+    "streams": {
+      "dry": {
+        "support": 119,
+        "precision": 0.8947368421052632,
+        "recall": 0.8571428571428571
+      },
+      "wet": {
+        "support": 113,
+        "precision": 0.8828125,
+        "recall": 1.0
+      },
+      "sanitary": {
+        "support": 123,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "special": {
+        "support": 125,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "real": {
+      "images": 15,
+      "dry_instances": 11,
+      "dry_mask_ap50": 0.5224440185954079
+    }
+  },
+  "constant_mae": 28.781681988373787
+}

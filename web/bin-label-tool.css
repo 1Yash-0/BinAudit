@@ -1,0 +1,15 @@
+@font-face{font-family:"Instrument Sans";src:url("./InstrumentSans.ttf") format("truetype");font-display:swap}
+:root{--bt-bg:#f4f2ea;--bt-ink:#121e16;--bt-dim:#4f6156;--bt-line:#bdc8bc;--bt-surface:#f8f6ef;--bt-accent:#315846;--bt-on:#fff;--wr-ink:var(--bt-ink);--wr-dim:var(--bt-dim);--wr-line:var(--bt-line);color-scheme:light}
+html[data-theme="dark"]{--bt-bg:#151917;--bt-ink:#f1eee5;--bt-dim:#bac4bc;--bt-line:#46524a;--bt-surface:#1c211e;--bt-accent:#acd9be;--bt-on:#17251c;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--bt-bg);color:var(--bt-ink);font:1rem/1.5 "Instrument Sans",system-ui,sans-serif}
+.bt-header,.bt-page{max-width:51rem;padding-inline:clamp(1rem,5vw,2.6rem);margin:auto}.bt-header{display:flex;align-items:center;justify-content:space-between;min-height:64px;border-bottom:1px solid var(--bt-line)}
+.bt-header a{font-size:1.32rem;font-weight:750;letter-spacing:-.035em;text-decoration:none}@media screen{.bt-page{width:min(1080px,90%);max-width:none;padding-inline:0}.bt-page :is(.bt-form,.bt-output){max-width:40rem}}.bt-page{padding-block:2rem 3rem}.bt-back{font-size:.9rem}.bt-page a,.bt-header a{color:var(--bt-ink);text-underline-offset:.18em}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.04;letter-spacing:-.045em;margin:1.15rem 0 .6rem}h2{margin:0 0 .5rem;font-size:1.48rem;line-height:1.15;letter-spacing:-.02em;width:fit-content}
+p{margin:.45rem 0 1rem}.bt-lead{max-width:40rem;color:var(--bt-dim)}.bt-hint{font-size:.91rem;color:var(--bt-dim)}.bt-form,.bt-output{margin-block:1.4rem;border-block-start:1px solid var(--bt-line);padding-block:1.25rem .2rem}
+.bt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;max-width:37rem}.bt-grid label{display:grid;gap:5px;font-size:.91rem;font-weight:600;min-width:0}.bt-grid :is(input,select),.bt-page button{min-width:0;min-height:44px;border:1px solid var(--bt-line);border-radius:7px;background:var(--bt-surface);color:var(--bt-ink);font:inherit;padding:.5rem .7rem}.bt-grid :is(input,select){width:100%;font-size:1rem}
+.bt-page button{font-weight:650;cursor:pointer}.bt-page .bt-primary{background:var(--bt-accent);color:var(--bt-on);border-color:var(--bt-accent)}
+.bt-actions{display:flex;gap:10px;flex-wrap:wrap}.bt-output .wds-cutout{width:clamp(106px,25vw,160px);padding:0;margin-bottom:12px}.bt-output .wds-cutout .wds-tag{width:100%;height:auto}
+.bt-output [hidden],[hidden]{display:none!important}:focus-visible{outline:2px solid var(--bt-accent);outline-offset:3px}#bt-status:empty{display:none}#wardenPhotoGuide{margin-top:1.3rem}.bt-page .wg-photo .wg-intro{margin:0}
+@media(max-width:460px){.bt-grid{grid-template-columns:1fr}}
+
+#bt-identity{overflow-wrap:anywhere}

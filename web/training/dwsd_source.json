@@ -1,0 +1,29 @@
+{
+  "dataset": "DWSD: Dense Waste Segmentation Dataset",
+  "version": 1,
+  "published": "2024-07-30",
+  "doi": "10.17632/gr99ny6b8p.1",
+  "source_url": "https://data.mendeley.com/datasets/gr99ny6b8p/1",
+  "authors": [
+    "Asfak Ali",
+    "Suvojit Acharjee",
+    "Md Manarul Sk",
+    "Salman Z. Alharthi",
+    "Sheli Sinha Chaudhuri",
+    "Adnan Akhunzada"
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "archive": {
+    "filename": "DSWD.zip",
+    "file_id": "d0a8df4f-a6d5-447a-95f9-882c7b8fb896",
+    "download_metadata_url": "https://data.mendeley.com/public-api/datasets/gr99ny6b8p/files/d0a8df4f-a6d5-447a-95f9-882c7b8fb896/file_downloaded?version=1",
+    "bytes": 252719363,
+    "sha256": "fb9229c330ed253f4fb7c18bd46dddebe4df6f8d3f602747f505ff7601a11737"
+  },
+  "publisher_reported": {
+    "images": 784,
+    "categories": 14,
+    "object_segments": 2350
+  }
+}

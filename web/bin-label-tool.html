@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BinAudit · Print a bin label</title>
+<link rel="stylesheet" href="./theme.css"><link rel="stylesheet" href="./warden-setup.css"><link rel="stylesheet" href="./bin-label-tool.css">
+<script defer src="./warden-vendor/qrcode.js"></script>
+<script defer src="./warden-core.js"></script><script defer src="./warden-setup.js"></script><script defer src="./bin-label-tool.js"></script>
+<link rel="stylesheet" href="./r6-side.css"><script src="./theme.js"></script></head>
+<body>
+<header class="r6-side-shell"><div class="r6-side-inner"><a id="brandHome" href="./index.html#home" aria-label="BinAudit home"><strong><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8M10 10h12l-1 13H11ZM8 10h16M13 6h6"/></svg>BinAudit</strong></a><nav aria-label="BinAudit workspace" class="r6-side-nav"><a href="./index.html?view=warden">Collection</a><a href="./index.html#report">Reports</a><a href="./index.html#tools" aria-current="true">Tools</a></nav><button type="button" class="themeToggle" data-theme-toggle hidden aria-label="Switch to dark theme" aria-pressed="false"></button></div></header>
+<main class="bt-page">
+<a class="bt-back" href="./index.html#tools">← Back to Tools</a>
+<h1>Print a bin label</h1>
+<p class="bt-lead">One label per physical bin. The warden does not need to register it in BinAudit.</p>
+<form class="bt-form" id="bt-form">
+<div class="bt-grid">
+<label>Hostel code<input name="hostelName" placeholder="MAPLE-HOSTEL" maxlength="24" required></label>
+<label>Block<input name="block" placeholder="B" maxlength="8" required></label>
+<label>Floor<input name="floor" placeholder="0 = ground floor" maxlength="3" required></label>
+<label>Wing code<input name="wingName" placeholder="EAST-WING" maxlength="20" required></label>
+<label>Bin type<select name="stream" aria-label="Bin type" required><option value="">Choose wet or dry</option><option value="1">Wet</option><option value="0">Dry</option></select></label>
+</div>
+<p class="bt-hint">Use letters, numbers and hyphens for location codes. Print at actual size, then attach the whole label just outside the rim.</p>
+<button class="bt-primary" type="submit">Create label</button>
+</form>
+<section class="bt-output" id="bt-output" hidden aria-labelledby="bt-result">
+<h2 id="bt-result" tabindex="-1">Ready to print</h2>
+<p id="bt-identity"></p>
+<div id="bt-preview"></div>
+<div class="bt-actions"><button type="button" class="bt-primary" id="bt-print">Print label</button><button type="button" id="bt-download">Save label as SVG</button></div>
+<p class="bt-hint">Save the file if you need to reprint the same ID. Creating another label assigns a new bin ID.</p>
+</section>
+<p id="bt-status" class="bt-hint" role="status"></p>
+<div id="wardenPhotoGuide"></div>
+</main>
+</body></html>

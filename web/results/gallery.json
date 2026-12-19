@@ -1,0 +1,3613 @@
+{
+  "included": [
+    {
+      "key": "extra-2024-04-23_13%3A35%3A33.102301",
+      "date": "2024-04-23",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-04-23_13%3A35%3A33.102301.png",
+      "distance": 10
+    },
+    {
+      "key": "extra-2024-04-16_15%3A10%3A46.253206",
+      "date": "2024-04-16",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-04-16_15%3A10%3A46.253206.png",
+      "distance": 16
+    },
+    {
+      "key": "extra-2024-03-12_19%3A35%3A28.208736",
+      "date": "2024-03-12",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-12_19%3A35%3A28.208736.png",
+      "distance": 18
+    },
+    {
+      "key": "extra-2024-01-27_19%3A50%3A05.555480",
+      "date": "2024-01-27",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-27_19%3A50%3A05.555480.png",
+      "distance": 18
+    },
+    {
+      "key": "extra-2024-01-26_19%3A55%3A20.703909",
+      "date": "2024-01-26",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-26_19%3A55%3A20.703909.png",
+      "distance": 10
+    },
+    {
+      "key": "extra-2024-01-22_06%3A13%3A34.676221",
+      "date": "2024-01-22",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-22_06%3A13%3A34.676221.png",
+      "distance": 20
+    },
+    {
+      "key": "extra-2024-01-21_19%3A51%3A12.396540",
+      "date": "2024-01-21",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-21_19%3A51%3A12.396540.png",
+      "distance": 8
+    },
+    {
+      "key": "extra-2024-01-20_10%3A41%3A48.365175",
+      "date": "2024-01-20",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-20_10%3A41%3A48.365175.png",
+      "distance": 24
+    },
+    {
+      "key": "extra-2024-03-24_12%3A19%3A18.256154",
+      "date": "2024-03-24",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-24_12%3A19%3A18.256154.png",
+      "distance": 8
+    },
+    {
+      "key": "extra-2024-03-22_13%3A50%3A02.802704",
+      "date": "2024-03-22",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-22_13%3A50%3A02.802704.png",
+      "distance": 10
+    },
+    {
+      "key": "extra-2024-03-20_12%3A35%3A34.239386",
+      "date": "2024-03-20",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-20_12%3A35%3A34.239386.png",
+      "distance": 16
+    },
+    {
+      "key": "extra-2024-03-19_17%3A34%3A20.604525",
+      "date": "2024-03-19",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-19_17%3A34%3A20.604525.png",
+      "distance": 18
+    },
+    {
+      "key": "extra-2024-03-17_20%3A23%3A49.640150",
+      "date": "2024-03-17",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-17_20%3A23%3A49.640150.png",
+      "distance": 8
+    },
+    {
+      "key": "extra-2024-03-01_17%3A59%3A23.271066",
+      "date": "2024-03-01",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-01_17%3A59%3A23.271066.png",
+      "distance": 18
+    },
+    {
+      "key": "extra-2024-02-22_19%3A38%3A46.481860",
+      "date": "2024-02-22",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-22_19%3A38%3A46.481860.png",
+      "distance": 10
+    },
+    {
+      "key": "extra-2024-02-21_17%3A00%3A57.978431",
+      "date": "2024-02-21",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-21_17%3A00%3A57.978431.png",
+      "distance": 16
+    },
+    {
+      "key": "extra-2024-02-20_20%3A54%3A04.504411",
+      "date": "2024-02-20",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-20_20%3A54%3A04.504411.png",
+      "distance": 18
+    },
+    {
+      "key": "extra-2024-02-05_13%3A56%3A14.537799",
+      "date": "2024-02-05",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-05_13%3A56%3A14.537799.png",
+      "distance": 10
+    },
+    {
+      "key": "extra-2024-02-04_18%3A02%3A47.623657",
+      "date": "2024-02-04",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-04_18%3A02%3A47.623657.png",
+      "distance": 10
+    },
+    {
+      "key": "extra-2024-02-03_19%3A15%3A32.164616",
+      "date": "2024-02-03",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-03_19%3A15%3A32.164616.png",
+      "distance": 12
+    },
+    {
+      "key": "extra-2024-02-01_17%3A27%3A02.429189",
+      "date": "2024-02-01",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-01_17%3A27%3A02.429189.png",
+      "distance": 12
+    },
+    {
+      "key": "extra-2024-01-30_11%3A40%3A15.721228",
+      "date": "2024-01-30",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-30_11%3A40%3A15.721228.png",
+      "distance": 12
+    },
+    {
+      "key": "extra-2024-01-29_14%3A57%3A32.236278",
+      "date": "2024-01-29",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-29_14%3A57%3A32.236278.png",
+      "distance": 8
+    },
+    {
+      "key": "extra-2024-01-24_07%3A54%3A56.770164",
+      "date": "2024-01-24",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-24_07%3A54%3A56.770164.png",
+      "distance": 8
+    }
+  ],
+  "excluded": [
+    {
+      "key": "extra-2024-04-25_13%3A35%3A19.440390",
+      "date": "2024-04-25",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-04-25_13%3A35%3A19.440390.png",
+      "distance": 6
+    },
+    {
+      "key": "extra-2024-01-28_22%3A47%3A16.001180",
+      "date": "2024-01-28",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-01-28_22%3A47%3A16.001180.png",
+      "distance": 6
+    },
+    {
+      "key": "extra-2024-04-26_13%3A08%3A21.215873",
+      "date": "2024-04-26",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-04-26_13%3A08%3A21.215873.png",
+      "distance": 6
+    },
+    {
+      "key": "extra-2024-04-21_11%3A58%3A14.823165",
+      "date": "2024-04-21",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-04-21_11%3A58%3A14.823165.png",
+      "distance": 2
+    },
+    {
+      "key": "extra-2024-04-18_20%3A56%3A30.763715",
+      "date": "2024-04-18",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-04-18_20%3A56%3A30.763715.png",
+      "distance": 2
+    },
+    {
+      "key": "extra-2024-03-23_17%3A55%3A37.329035",
+      "date": "2024-03-23",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-23_17%3A55%3A37.329035.png",
+      "distance": 6
+    },
+    {
+      "key": "extra-2024-03-21_20%3A25%3A03.472470",
+      "date": "2024-03-21",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-21_20%3A25%3A03.472470.png",
+      "distance": 6
+    },
+    {
+      "key": "extra-2024-01-31_22%3A53%3A25.027380",
+      "date": "2024-01-31",
+      "name": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-01-31_22%3A53%3A25.027380.png",
+      "distance": 6
+    }
+  ],
+  "choice": {
+    "epoch": 41,
+    "dev_iou": [
+      0.8481144905090332,
+      0.9122363924980164,
+      0.23904383182525635
+    ],
+    "quality": 0.5596096366643906,
+    "seconds": 33.082291700004134,
+    "sha256": "72490bfa25bb5f4dea74ac67a5eb69036fda1d3cf2973d09e84fbf6468b2430e",
+    "reserve_hash": "3d57e8c48c28602f3528482afd3607757268bb31be7e75a426d2de544d013a02"
+  },
+  "fresh": {
+    "rows": [
+      {
+        "date": "2024-01-20",
+        "key": "extra-2024-01-20_10%3A41%3A48.365175",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 0.5777115169586284,
+          "inter": 0,
+          "union": 31,
+          "background": 114,
+          "bg_total": 374,
+          "wet_inter": 5225,
+          "wet_union": 6136
+        },
+        "current": {
+          "score": 0.7686017988552739,
+          "inter": 0,
+          "union": 47,
+          "background": 101,
+          "bg_total": 374,
+          "wet_inter": 5967,
+          "wet_union": 6127
+        },
+        "candidate": {
+          "score": 1.6234831092161364,
+          "inter": 0,
+          "union": 99,
+          "background": 86,
+          "bg_total": 374,
+          "wet_inter": 5916,
+          "wet_union": 6109
+        },
+        "mirror": {
+          "score": 1.7007358953393295,
+          "inter": 0,
+          "union": 104,
+          "background": 95,
+          "bg_total": 374,
+          "wet_inter": 5918,
+          "wet_union": 6119
+        },
+        "image": "gallery/fresh-2024-01-20.webp"
+      },
+      {
+        "date": "2024-01-21",
+        "key": "extra-2024-01-21_19%3A51%3A12.396540",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 0.2340823970037453,
+          "inter": 0,
+          "union": 5,
+          "background": 763,
+          "bg_total": 5027,
+          "wet_inter": 1370,
+          "wet_union": 2134
+        },
+        "current": {
+          "score": 0.5521048999309869,
+          "inter": 0,
+          "union": 8,
+          "background": 109,
+          "bg_total": 5027,
+          "wet_inter": 1340,
+          "wet_union": 1474
+        },
+        "candidate": {
+          "score": 1.6724738675958188,
+          "inter": 0,
+          "union": 24,
+          "background": 83,
+          "bg_total": 5027,
+          "wet_inter": 1329,
+          "wet_union": 1455
+        },
+        "mirror": {
+          "score": 1.6140350877192982,
+          "inter": 0,
+          "union": 23,
+          "background": 81,
+          "bg_total": 5027,
+          "wet_inter": 1323,
+          "wet_union": 1452
+        },
+        "image": "gallery/fresh-2024-01-21.webp"
+      },
+      {
+        "date": "2024-01-22",
+        "key": "extra-2024-01-22_06%3A13%3A34.676221",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 0.045599635202918376,
+          "inter": 0,
+          "union": 1,
+          "background": 883,
+          "bg_total": 5086,
+          "wet_inter": 1309,
+          "wet_union": 2197
+        },
+        "current": {
+          "score": 0.4067796610169492,
+          "inter": 0,
+          "union": 6,
+          "background": 182,
+          "bg_total": 5086,
+          "wet_inter": 1293,
+          "wet_union": 1490
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 200,
+          "bg_total": 5086,
+          "wet_inter": 1301,
+          "wet_union": 1514
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 165,
+          "bg_total": 5086,
+          "wet_inter": 1297,
+          "wet_union": 1479
+        },
+        "image": "gallery/fresh-2024-01-22.webp"
+      },
+      {
+        "date": "2024-01-24",
+        "key": "extra-2024-01-24_07%3A54%3A56.770164",
+        "truth": 0.45886140893461524,
+        "group": "fresh",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 15,
+          "background": 505,
+          "bg_total": 3208,
+          "wet_inter": 3026,
+          "wet_union": 3697
+        },
+        "current": {
+          "score": 0.06199628022318661,
+          "inter": 0,
+          "union": 17,
+          "background": 102,
+          "bg_total": 3208,
+          "wet_inter": 3109,
+          "wet_union": 3292
+        },
+        "candidate": {
+          "score": 0.9669369931378665,
+          "inter": 0,
+          "union": 46,
+          "background": 69,
+          "bg_total": 3208,
+          "wet_inter": 3095,
+          "wet_union": 3257
+        },
+        "mirror": {
+          "score": 1.4660012476606363,
+          "inter": 0,
+          "union": 62,
+          "background": 73,
+          "bg_total": 3208,
+          "wet_inter": 3081,
+          "wet_union": 3255
+        },
+        "image": "gallery/fresh-2024-01-24.webp"
+      },
+      {
+        "date": "2024-01-26",
+        "key": "extra-2024-01-26_19%3A55%3A20.703909",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 0.3423192126658109,
+          "inter": 0,
+          "union": 16,
+          "background": 402,
+          "bg_total": 2076,
+          "wet_inter": 4256,
+          "wet_union": 4726
+        },
+        "current": {
+          "score": 4.946833102172908,
+          "inter": 0,
+          "union": 214,
+          "background": 89,
+          "bg_total": 2076,
+          "wet_inter": 4037,
+          "wet_union": 4399
+        },
+        "candidate": {
+          "score": 4.232558139534884,
+          "inter": 0,
+          "union": 182,
+          "background": 61,
+          "bg_total": 2076,
+          "wet_inter": 4059,
+          "wet_union": 4383
+        },
+        "mirror": {
+          "score": 3.5414725069897486,
+          "inter": 0,
+          "union": 152,
+          "background": 59,
+          "bg_total": 2076,
+          "wet_inter": 4083,
+          "wet_union": 4381
+        },
+        "image": "gallery/fresh-2024-01-26.webp"
+      },
+      {
+        "date": "2024-01-27",
+        "key": "extra-2024-01-27_19%3A50%3A05.555480",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 0.7328308207705193,
+          "inter": 0,
+          "union": 35,
+          "background": 407,
+          "bg_total": 1991,
+          "wet_inter": 4334,
+          "wet_union": 4816
+        },
+        "current": {
+          "score": 0.851063829787234,
+          "inter": 0,
+          "union": 38,
+          "background": 98,
+          "bg_total": 1991,
+          "wet_inter": 4329,
+          "wet_union": 4507
+        },
+        "candidate": {
+          "score": 0.22696323195642307,
+          "inter": 0,
+          "union": 10,
+          "background": 55,
+          "bg_total": 1991,
+          "wet_inter": 4341,
+          "wet_union": 4464
+        },
+        "mirror": {
+          "score": 0.18198362147406733,
+          "inter": 0,
+          "union": 8,
+          "background": 51,
+          "bg_total": 1991,
+          "wet_inter": 4337,
+          "wet_union": 4460
+        },
+        "image": "gallery/fresh-2024-01-27.webp"
+      },
+      {
+        "date": "2024-01-29",
+        "key": "extra-2024-01-29_14%3A57%3A32.236278",
+        "truth": 0.680699941176794,
+        "group": "fresh",
+        "original": {
+          "score": 0.22749431264218395,
+          "inter": 2,
+          "union": 23,
+          "background": 478,
+          "bg_total": 3791,
+          "wet_inter": 2576,
+          "wet_union": 3085
+        },
+        "current": {
+          "score": 1.9904165130851457,
+          "inter": 15,
+          "union": 57,
+          "background": 150,
+          "bg_total": 3791,
+          "wet_inter": 2506,
+          "wet_union": 2744
+        },
+        "candidate": {
+          "score": 0.03772161448509996,
+          "inter": 1,
+          "union": 18,
+          "background": 63,
+          "bg_total": 3791,
+          "wet_inter": 2570,
+          "wet_union": 2671
+        },
+        "mirror": {
+          "score": 0.07535795026375283,
+          "inter": 2,
+          "union": 18,
+          "background": 67,
+          "bg_total": 3791,
+          "wet_inter": 2569,
+          "wet_union": 2674
+        },
+        "image": "gallery/fresh-2024-01-29.webp"
+      },
+      {
+        "date": "2024-01-30",
+        "key": "extra-2024-01-30_11%3A40%3A15.721228",
+        "truth": 1.8000647021268676,
+        "group": "fresh",
+        "original": {
+          "score": 1.1246786632390746,
+          "inter": 23,
+          "union": 58,
+          "background": 450,
+          "bg_total": 3730,
+          "wet_inter": 2604,
+          "wet_union": 3097
+        },
+        "current": {
+          "score": 5.636363636363637,
+          "inter": 45,
+          "union": 156,
+          "background": 129,
+          "bg_total": 3730,
+          "wet_inter": 2465,
+          "wet_union": 2754
+        },
+        "candidate": {
+          "score": 2.2189349112426036,
+          "inter": 31,
+          "union": 75,
+          "background": 61,
+          "bg_total": 3730,
+          "wet_inter": 2568,
+          "wet_union": 2700
+        },
+        "mirror": {
+          "score": 2.326440177252585,
+          "inter": 31,
+          "union": 78,
+          "background": 67,
+          "bg_total": 3730,
+          "wet_inter": 2563,
+          "wet_union": 2706
+        },
+        "image": "gallery/fresh-2024-01-30.webp"
+      },
+      {
+        "date": "2024-02-01",
+        "key": "extra-2024-02-01_17%3A27%3A02.429189",
+        "truth": 8.623894358285327,
+        "group": "fresh",
+        "original": {
+          "score": 0.11799410029498525,
+          "inter": 0,
+          "union": 266,
+          "background": 436,
+          "bg_total": 3393,
+          "wet_inter": 2733,
+          "wet_union": 3398
+        },
+        "current": {
+          "score": 5.758338577721838,
+          "inter": 157,
+          "union": 288,
+          "background": 225,
+          "bg_total": 3393,
+          "wet_inter": 2730,
+          "wet_union": 3010
+        },
+        "candidate": {
+          "score": 6.333225073075674,
+          "inter": 190,
+          "union": 267,
+          "background": 120,
+          "bg_total": 3393,
+          "wet_inter": 2719,
+          "wet_union": 2910
+        },
+        "mirror": {
+          "score": 6.313049137650505,
+          "inter": 192,
+          "union": 264,
+          "background": 115,
+          "bg_total": 3393,
+          "wet_inter": 2717,
+          "wet_union": 2907
+        },
+        "image": "gallery/fresh-2024-02-01.webp"
+      },
+      {
+        "date": "2024-02-03",
+        "key": "extra-2024-02-03_19%3A15%3A32.164616",
+        "truth": 58.35264235825547,
+        "group": "fresh",
+        "original": {
+          "score": 3.8729198184568836,
+          "inter": 116,
+          "union": 1854,
+          "background": 292,
+          "bg_total": 3241,
+          "wet_inter": 1270,
+          "wet_union": 3224
+        },
+        "current": {
+          "score": 48.907882241215574,
+          "inter": 1398,
+          "union": 1989,
+          "background": 95,
+          "bg_total": 3241,
+          "wet_inter": 1159,
+          "wet_union": 1772
+        },
+        "candidate": {
+          "score": 66.22683003455859,
+          "inter": 1740,
+          "union": 2210,
+          "background": 94,
+          "bg_total": 3241,
+          "wet_inter": 975,
+          "wet_union": 1417
+        },
+        "mirror": {
+          "score": 66.02584305074062,
+          "inter": 1717,
+          "union": 2220,
+          "background": 99,
+          "bg_total": 3241,
+          "wet_inter": 968,
+          "wet_union": 1427
+        },
+        "image": "gallery/fresh-2024-02-03.webp"
+      },
+      {
+        "date": "2024-02-04",
+        "key": "extra-2024-02-04_18%3A02%3A47.623657",
+        "truth": 6.91814829529771,
+        "group": "fresh",
+        "original": {
+          "score": 0.7442322004465394,
+          "inter": 13,
+          "union": 270,
+          "background": 442,
+          "bg_total": 2784,
+          "wet_inter": 3324,
+          "wet_union": 4040
+        },
+        "current": {
+          "score": 0.996590611067401,
+          "inter": 22,
+          "union": 269,
+          "background": 235,
+          "bg_total": 2784,
+          "wet_inter": 3324,
+          "wet_union": 3814
+        },
+        "candidate": {
+          "score": 1.71875,
+          "inter": 27,
+          "union": 292,
+          "background": 242,
+          "bg_total": 2784,
+          "wet_inter": 3323,
+          "wet_union": 3814
+        },
+        "mirror": {
+          "score": 0.6033578174186779,
+          "inter": 8,
+          "union": 268,
+          "background": 215,
+          "bg_total": 2784,
+          "wet_inter": 3348,
+          "wet_union": 3804
+        },
+        "image": "gallery/fresh-2024-02-04.webp"
+      },
+      {
+        "date": "2024-02-05",
+        "key": "extra-2024-02-05_13%3A56%3A14.537799",
+        "truth": 24.07720142265774,
+        "group": "fresh",
+        "original": {
+          "score": 3.3158813263525304,
+          "inter": 119,
+          "union": 906,
+          "background": 395,
+          "bg_total": 2699,
+          "wet_inter": 2762,
+          "wet_union": 3925
+        },
+        "current": {
+          "score": 12.7720207253886,
+          "inter": 362,
+          "union": 1023,
+          "background": 212,
+          "bg_total": 2699,
+          "wet_inter": 2679,
+          "wet_union": 3497
+        },
+        "candidate": {
+          "score": 10.931709899417681,
+          "inter": 356,
+          "union": 949,
+          "background": 146,
+          "bg_total": 2699,
+          "wet_inter": 2737,
+          "wet_union": 3437
+        },
+        "mirror": {
+          "score": 11.264245958123508,
+          "inter": 363,
+          "union": 954,
+          "background": 139,
+          "bg_total": 2699,
+          "wet_inter": 2736,
+          "wet_union": 3421
+        },
+        "image": "gallery/fresh-2024-02-05.webp"
+      },
+      {
+        "date": "2024-02-20",
+        "key": "extra-2024-02-20_20%3A54%3A04.504411",
+        "truth": 52.18739577183035,
+        "group": "fresh",
+        "original": {
+          "score": 1.4002333722287048,
+          "inter": 22,
+          "union": 1366,
+          "background": 447,
+          "bg_total": 3801,
+          "wet_inter": 1202,
+          "wet_union": 2580
+        },
+        "current": {
+          "score": 25.019011406844108,
+          "inter": 643,
+          "union": 1367,
+          "background": 108,
+          "bg_total": 3801,
+          "wet_inter": 1196,
+          "wet_union": 2023
+        },
+        "candidate": {
+          "score": 47.63167866616143,
+          "inter": 1203,
+          "union": 1406,
+          "background": 103,
+          "bg_total": 3801,
+          "wet_inter": 1165,
+          "wet_union": 1464
+        },
+        "mirror": {
+          "score": 47.980369950924874,
+          "inter": 1205,
+          "union": 1418,
+          "background": 112,
+          "bg_total": 3801,
+          "wet_inter": 1161,
+          "wet_union": 1464
+        },
+        "image": "gallery/fresh-2024-02-20.webp"
+      },
+      {
+        "date": "2024-02-21",
+        "key": "extra-2024-02-21_17%3A00%3A57.978431",
+        "truth": 87.47386800662494,
+        "group": "fresh",
+        "original": {
+          "score": 5.618584548892491,
+          "inter": 164,
+          "union": 3757,
+          "background": 235,
+          "bg_total": 2137,
+          "wet_inter": 486,
+          "wet_union": 3558
+        },
+        "current": {
+          "score": 77.57125154894672,
+          "inter": 2880,
+          "union": 3963,
+          "background": 132,
+          "bg_total": 2137,
+          "wet_inter": 397,
+          "wet_union": 1058
+        },
+        "candidate": {
+          "score": 78.9860396767083,
+          "inter": 3001,
+          "union": 3937,
+          "background": 111,
+          "bg_total": 2137,
+          "wet_inter": 400,
+          "wet_union": 1008
+        },
+        "mirror": {
+          "score": 80.0588668138337,
+          "inter": 3039,
+          "union": 3938,
+          "background": 105,
+          "bg_total": 2137,
+          "wet_inter": 396,
+          "wet_union": 967
+        },
+        "image": "gallery/fresh-2024-02-21.webp"
+      },
+      {
+        "date": "2024-02-22",
+        "key": "extra-2024-02-22_19%3A38%3A46.481860",
+        "truth": 68.64820258853825,
+        "group": "fresh",
+        "original": {
+          "score": 6.374650512581547,
+          "inter": 293,
+          "union": 3660,
+          "background": 353,
+          "bg_total": 1121,
+          "wet_inter": 1573,
+          "wet_union": 5118
+        },
+        "current": {
+          "score": 70.94373865698729,
+          "inter": 3602,
+          "union": 3918,
+          "background": 249,
+          "bg_total": 1121,
+          "wet_inter": 1472,
+          "wet_union": 1797
+        },
+        "candidate": {
+          "score": 69.25197573975372,
+          "inter": 3600,
+          "union": 3779,
+          "background": 178,
+          "bg_total": 1121,
+          "wet_inter": 1555,
+          "wet_union": 1786
+        },
+        "mirror": {
+          "score": 69.42604856512142,
+          "inter": 3601,
+          "union": 3784,
+          "background": 178,
+          "bg_total": 1121,
+          "wet_inter": 1547,
+          "wet_union": 1783
+        },
+        "image": "gallery/fresh-2024-02-22.webp"
+      },
+      {
+        "date": "2024-03-01",
+        "key": "extra-2024-03-01_17%3A59%3A23.271066",
+        "truth": 0.586451365811807,
+        "group": "fresh",
+        "original": {
+          "score": 1.323745710083347,
+          "inter": 23,
+          "union": 91,
+          "background": 19,
+          "bg_total": 25,
+          "wet_inter": 6010,
+          "wet_union": 6370
+        },
+        "current": {
+          "score": 25.811001410437235,
+          "inter": 30,
+          "union": 1650,
+          "background": 10,
+          "bg_total": 25,
+          "wet_inter": 4722,
+          "wet_union": 6354
+        },
+        "candidate": {
+          "score": 20.253362527369408,
+          "inter": 32,
+          "union": 1296,
+          "background": 19,
+          "bg_total": 25,
+          "wet_inter": 5092,
+          "wet_union": 6349
+        },
+        "mirror": {
+          "score": 19.608763693270735,
+          "inter": 33,
+          "union": 1253,
+          "background": 15,
+          "bg_total": 25,
+          "wet_inter": 5132,
+          "wet_union": 6347
+        },
+        "image": "gallery/fresh-2024-03-01.webp"
+      },
+      {
+        "date": "2024-03-12",
+        "key": "extra-2024-03-12_19%3A35%3A28.208736",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 5.120167189132706,
+          "inter": 0,
+          "union": 49,
+          "background": 557,
+          "bg_total": 5989,
+          "wet_inter": 400,
+          "wet_union": 919
+        },
+        "current": {
+          "score": 20.925925925925927,
+          "inter": 0,
+          "union": 113,
+          "background": 165,
+          "bg_total": 5989,
+          "wet_inter": 368,
+          "wet_union": 470
+        },
+        "candidate": {
+          "score": 15.826086956521738,
+          "inter": 0,
+          "union": 91,
+          "background": 188,
+          "bg_total": 5989,
+          "wet_inter": 387,
+          "wet_union": 508
+        },
+        "mirror": {
+          "score": 14.586994727592268,
+          "inter": 0,
+          "union": 83,
+          "background": 185,
+          "bg_total": 5989,
+          "wet_inter": 384,
+          "wet_union": 513
+        },
+        "image": "gallery/fresh-2024-03-12.webp"
+      },
+      {
+        "date": "2024-03-17",
+        "key": "extra-2024-03-17_20%3A23%3A49.640150",
+        "truth": 100.0,
+        "group": "fresh",
+        "original": {
+          "score": 5.298913043478261,
+          "inter": 115,
+          "union": 2534,
+          "background": 204,
+          "bg_total": 3868,
+          "wet_inter": 0,
+          "wet_union": 2091
+        },
+        "current": {
+          "score": 97.91587722622205,
+          "inter": 2360,
+          "union": 2756,
+          "background": 225,
+          "bg_total": 3868,
+          "wet_inter": 0,
+          "wet_union": 55
+        },
+        "candidate": {
+          "score": 100.0,
+          "inter": 2500,
+          "union": 2730,
+          "background": 198,
+          "bg_total": 3868,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "mirror": {
+          "score": 100.0,
+          "inter": 2507,
+          "union": 2731,
+          "background": 199,
+          "bg_total": 3868,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "image": "gallery/fresh-2024-03-17.webp"
+      },
+      {
+        "date": "2024-03-19",
+        "key": "extra-2024-03-19_17%3A34%3A20.604525",
+        "truth": 26.31299388504269,
+        "group": "fresh",
+        "original": {
+          "score": 2.0760028149190712,
+          "inter": 43,
+          "union": 754,
+          "background": 320,
+          "bg_total": 3641,
+          "wet_inter": 1945,
+          "wet_union": 2859
+        },
+        "current": {
+          "score": 20.17903767251026,
+          "inter": 483,
+          "union": 796,
+          "background": 70,
+          "bg_total": 3641,
+          "wet_inter": 1977,
+          "wet_union": 2184
+        },
+        "candidate": {
+          "score": 24.146788990825687,
+          "inter": 510,
+          "union": 886,
+          "background": 120,
+          "bg_total": 3641,
+          "wet_inter": 1946,
+          "wet_union": 2142
+        },
+        "mirror": {
+          "score": 24.97261774370208,
+          "inter": 529,
+          "union": 893,
+          "background": 117,
+          "bg_total": 3641,
+          "wet_inter": 1939,
+          "wet_union": 2137
+        },
+        "image": "gallery/fresh-2024-03-19.webp"
+      },
+      {
+        "date": "2024-03-20",
+        "key": "extra-2024-03-20_12%3A35%3A34.239386",
+        "truth": 3.2890420459127054,
+        "group": "fresh",
+        "original": {
+          "score": 0.05357621216180016,
+          "inter": 2,
+          "union": 107,
+          "background": 384,
+          "bg_total": 3029,
+          "wet_inter": 3246,
+          "wet_union": 3749
+        },
+        "current": {
+          "score": 2.844574780058651,
+          "inter": 47,
+          "union": 157,
+          "background": 84,
+          "bg_total": 3029,
+          "wet_inter": 3190,
+          "wet_union": 3387
+        },
+        "candidate": {
+          "score": 4.335090802577621,
+          "inter": 74,
+          "union": 181,
+          "background": 85,
+          "bg_total": 3029,
+          "wet_inter": 3177,
+          "wet_union": 3353
+        },
+        "mirror": {
+          "score": 4.600058599472605,
+          "inter": 76,
+          "union": 188,
+          "background": 87,
+          "bg_total": 3029,
+          "wet_inter": 3170,
+          "wet_union": 3350
+        },
+        "image": "gallery/fresh-2024-03-20.webp"
+      },
+      {
+        "date": "2024-03-22",
+        "key": "extra-2024-03-22_13%3A50%3A02.802704",
+        "truth": 22.282037601681495,
+        "group": "fresh",
+        "original": {
+          "score": 1.2593163711128246,
+          "inter": 43,
+          "union": 883,
+          "background": 277,
+          "bg_total": 2450,
+          "wet_inter": 2833,
+          "wet_union": 4082
+        },
+        "current": {
+          "score": 18.289237092216798,
+          "inter": 640,
+          "union": 949,
+          "background": 46,
+          "bg_total": 2450,
+          "wet_inter": 2925,
+          "wet_union": 3329
+        },
+        "candidate": {
+          "score": 21.936959837315708,
+          "inter": 733,
+          "union": 1007,
+          "background": 51,
+          "bg_total": 2450,
+          "wet_inter": 2905,
+          "wet_union": 3239
+        },
+        "mirror": {
+          "score": 22.295414238662275,
+          "inter": 740,
+          "union": 1017,
+          "background": 58,
+          "bg_total": 2450,
+          "wet_inter": 2901,
+          "wet_union": 3239
+        },
+        "image": "gallery/fresh-2024-03-22.webp"
+      },
+      {
+        "date": "2024-03-24",
+        "key": "extra-2024-03-24_12%3A19%3A18.256154",
+        "truth": 15.169221508411777,
+        "group": "fresh",
+        "original": {
+          "score": 1.806175956496407,
+          "inter": 72,
+          "union": 779,
+          "background": 221,
+          "bg_total": 1432,
+          "wet_inter": 4172,
+          "wet_union": 5094
+        },
+        "current": {
+          "score": 9.496085123469182,
+          "inter": 352,
+          "union": 879,
+          "background": 73,
+          "bg_total": 1432,
+          "wet_inter": 4065,
+          "wet_union": 4653
+        },
+        "candidate": {
+          "score": 16.116035455278002,
+          "inter": 564,
+          "union": 994,
+          "background": 53,
+          "bg_total": 1432,
+          "wet_inter": 3945,
+          "wet_union": 4429
+        },
+        "mirror": {
+          "score": 15.412547912043575,
+          "inter": 550,
+          "union": 972,
+          "background": 55,
+          "bg_total": 1432,
+          "wet_inter": 3960,
+          "wet_union": 4443
+        },
+        "image": "gallery/fresh-2024-03-24.webp"
+      },
+      {
+        "date": "2024-04-16",
+        "key": "extra-2024-04-16_15%3A10%3A46.253206",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 0.12468827930174564,
+          "inter": 0,
+          "union": 2,
+          "background": 661,
+          "bg_total": 5453,
+          "wet_inter": 943,
+          "wet_union": 1606
+        },
+        "current": {
+          "score": 12.246489859594384,
+          "inter": 0,
+          "union": 157,
+          "background": 350,
+          "bg_total": 5453,
+          "wet_inter": 932,
+          "wet_union": 1140
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 127,
+          "bg_total": 5453,
+          "wet_inter": 938,
+          "wet_union": 1074
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 134,
+          "bg_total": 5453,
+          "wet_inter": 937,
+          "wet_union": 1081
+        },
+        "image": "gallery/fresh-2024-04-16.webp"
+      },
+      {
+        "date": "2024-04-23",
+        "key": "extra-2024-04-23_13%3A35%3A33.102301",
+        "truth": 0.0,
+        "group": "fresh",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 586,
+          "bg_total": 3919,
+          "wet_inter": 2458,
+          "wet_union": 3067
+        },
+        "current": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 151,
+          "bg_total": 3919,
+          "wet_inter": 2420,
+          "wet_union": 2632
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 66,
+          "bg_total": 3919,
+          "wet_inter": 2408,
+          "wet_union": 2547
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 67,
+          "bg_total": 3919,
+          "wet_inter": 2413,
+          "wet_union": 2548
+        },
+        "image": "gallery/fresh-2024-04-23.webp"
+      }
+    ],
+    "stats": {
+      "original": {
+        "mae": 18.787429751532542,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.060130569236055434,
+        "wet_iou": 0.7018628459237098,
+        "background_rate": 0.1323772975156534
+      },
+      "current": {
+        "mae": 6.612387669731405,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.6262189556612384,
+        "wet_iou": 0.8622759777522734,
+        "background_rate": 0.045647343970914966
+      },
+      "candidate": {
+        "mae": 3.811650471473282,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.7110698764588115,
+        "wet_iou": 0.8912766924125397,
+        "background_rate": 0.03472699118023295
+      },
+      "mirror": {
+        "mae": 3.633589668861026,
+        "nonempty": 24,
+        "scored": 24,
+        "empty": 0,
+        "false_scores": 0,
+        "iou": 0.714362639514392,
+        "wet_iou": 0.8927028215352426,
+        "background_rate": 0.03417491415875581
+      }
+    }
+  },
+  "replay": {
+    "rows": [
+      {
+        "date": "2024-01-08",
+        "key": "background-2024-01-08",
+        "truth": -1.0,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 508,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 508
+        },
+        "current": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 1079,
+          "background": 1079,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "candidate": {
+          "score": 26.833333333333332,
+          "inter": 0,
+          "union": 161,
+          "background": 600,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 439
+        },
+        "mirror": {
+          "score": 20.107719928186714,
+          "inter": 0,
+          "union": 112,
+          "background": 557,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 445
+        },
+        "image": "gallery/replay-2024-01-08.webp"
+      },
+      {
+        "date": "2024-01-09",
+        "key": "non-organic-2024-01-09",
+        "truth": 0.11525327782515446,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 2,
+          "background": 736,
+          "bg_total": 4574,
+          "wet_inter": 1821,
+          "wet_union": 2562
+        },
+        "current": {
+          "score": 2.0058708414872797,
+          "inter": 0,
+          "union": 43,
+          "background": 243,
+          "bg_total": 4574,
+          "wet_inter": 1799,
+          "wet_union": 2028
+        },
+        "candidate": {
+          "score": 2.85012285012285,
+          "inter": 0,
+          "union": 60,
+          "background": 227,
+          "bg_total": 4574,
+          "wet_inter": 1806,
+          "wet_union": 1995
+        },
+        "mirror": {
+          "score": 2.359882005899705,
+          "inter": 0,
+          "union": 50,
+          "background": 225,
+          "bg_total": 4574,
+          "wet_inter": 1806,
+          "wet_union": 2004
+        },
+        "image": "gallery/replay-2024-01-09.webp"
+      },
+      {
+        "date": "2024-01-10",
+        "key": "non-organic-2024-01-10",
+        "truth": 4.532454274365099,
+        "group": "replay",
+        "original": {
+          "score": 0.4970487729108419,
+          "inter": 1,
+          "union": 149,
+          "background": 301,
+          "bg_total": 3451,
+          "wet_inter": 2770,
+          "wet_union": 3248
+        },
+        "current": {
+          "score": 3.6363636363636362,
+          "inter": 66,
+          "union": 176,
+          "background": 85,
+          "bg_total": 3451,
+          "wet_inter": 2720,
+          "wet_union": 2957
+        },
+        "candidate": {
+          "score": 3.3745405947210156,
+          "inter": 63,
+          "union": 172,
+          "background": 67,
+          "bg_total": 3451,
+          "wet_inter": 2760,
+          "wet_union": 2947
+        },
+        "mirror": {
+          "score": 3.5046728971962615,
+          "inter": 65,
+          "union": 174,
+          "background": 72,
+          "bg_total": 3451,
+          "wet_inter": 2757,
+          "wet_union": 2949
+        },
+        "image": "gallery/replay-2024-01-10.webp"
+      },
+      {
+        "date": "2024-01-11",
+        "key": "non-organic-2024-01-11",
+        "truth": 2.898958458039028,
+        "group": "replay",
+        "original": {
+          "score": 0.03201024327784891,
+          "inter": 0,
+          "union": 85,
+          "background": 376,
+          "bg_total": 3384,
+          "wet_inter": 2663,
+          "wet_union": 3392
+        },
+        "current": {
+          "score": 1.9647019647019648,
+          "inter": 17,
+          "union": 126,
+          "background": 67,
+          "bg_total": 3384,
+          "wet_inter": 2818,
+          "wet_union": 3058
+        },
+        "candidate": {
+          "score": 0.5370929842228936,
+          "inter": 11,
+          "union": 89,
+          "background": 40,
+          "bg_total": 3384,
+          "wet_inter": 2854,
+          "wet_union": 3041
+        },
+        "mirror": {
+          "score": 0.9003001000333445,
+          "inter": 10,
+          "union": 101,
+          "background": 49,
+          "bg_total": 3384,
+          "wet_inter": 2859,
+          "wet_union": 3045
+        },
+        "image": "gallery/replay-2024-01-11.webp"
+      },
+      {
+        "date": "2024-01-12",
+        "key": "non-organic-2024-01-12",
+        "truth": 1.0323667887235084,
+        "group": "replay",
+        "original": {
+          "score": 0.3683241252302026,
+          "inter": 0,
+          "union": 43,
+          "background": 261,
+          "bg_total": 3250,
+          "wet_inter": 2955,
+          "wet_union": 3410
+        },
+        "current": {
+          "score": 2.4092515258593,
+          "inter": 26,
+          "union": 80,
+          "background": 67,
+          "bg_total": 3250,
+          "wet_inter": 2988,
+          "wet_union": 3169
+        },
+        "candidate": {
+          "score": 4.478092783505154,
+          "inter": 14,
+          "union": 156,
+          "background": 31,
+          "bg_total": 3250,
+          "wet_inter": 2928,
+          "wet_union": 3156
+        },
+        "mirror": {
+          "score": 3.0215364834458374,
+          "inter": 8,
+          "union": 117,
+          "background": 34,
+          "bg_total": 3250,
+          "wet_inter": 2968,
+          "wet_union": 3168
+        },
+        "image": "gallery/replay-2024-01-12.webp"
+      },
+      {
+        "date": "2024-01-13",
+        "key": "non-organic-2024-01-13",
+        "truth": 9.329489554056527,
+        "group": "replay",
+        "original": {
+          "score": 0.2919099249374479,
+          "inter": 14,
+          "union": 429,
+          "background": 417,
+          "bg_total": 1891,
+          "wet_inter": 3954,
+          "wet_union": 4908
+        },
+        "current": {
+          "score": 13.548387096774194,
+          "inter": 216,
+          "union": 843,
+          "background": 195,
+          "bg_total": 1891,
+          "wet_inter": 3621,
+          "wet_union": 4479
+        },
+        "candidate": {
+          "score": 12.388417156542564,
+          "inter": 208,
+          "union": 790,
+          "background": 133,
+          "bg_total": 1891,
+          "wet_inter": 3679,
+          "wet_union": 4425
+        },
+        "mirror": {
+          "score": 11.963390716931793,
+          "inter": 204,
+          "union": 774,
+          "background": 133,
+          "bg_total": 1891,
+          "wet_inter": 3691,
+          "wet_union": 4429
+        },
+        "image": "gallery/replay-2024-01-13.webp"
+      },
+      {
+        "date": "2024-01-14",
+        "key": "non-organic-2024-01-14",
+        "truth": 0.6441982469812245,
+        "group": "replay",
+        "original": {
+          "score": 0.2583534274888047,
+          "inter": 1,
+          "union": 47,
+          "background": 152,
+          "bg_total": 464,
+          "wet_inter": 5607,
+          "wet_union": 6087
+        },
+        "current": {
+          "score": 10.644399460188934,
+          "inter": 27,
+          "union": 637,
+          "background": 114,
+          "bg_total": 464,
+          "wet_inter": 5183,
+          "wet_union": 6017
+        },
+        "candidate": {
+          "score": 6.94663167104112,
+          "inter": 24,
+          "union": 406,
+          "background": 60,
+          "bg_total": 464,
+          "wet_inter": 5249,
+          "wet_union": 5972
+        },
+        "mirror": {
+          "score": 6.200873362445415,
+          "inter": 31,
+          "union": 357,
+          "background": 57,
+          "bg_total": 464,
+          "wet_inter": 5311,
+          "wet_union": 5962
+        },
+        "image": "gallery/replay-2024-01-14.webp"
+      },
+      {
+        "date": "2024-01-15",
+        "key": "organic-2024-01-15",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 600,
+          "bg_total": 4751,
+          "wet_inter": 1460,
+          "wet_union": 2249
+        },
+        "current": {
+          "score": 5.237580993520519,
+          "inter": 0,
+          "union": 97,
+          "background": 236,
+          "bg_total": 4751,
+          "wet_inter": 1616,
+          "wet_union": 1788
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 91,
+          "bg_total": 4751,
+          "wet_inter": 1626,
+          "wet_union": 1740
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 91,
+          "bg_total": 4751,
+          "wet_inter": 1627,
+          "wet_union": 1740
+        },
+        "image": "gallery/replay-2024-01-15.webp"
+      },
+      {
+        "date": "2024-01-16",
+        "key": "organic-2024-01-16",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.9174311926605505,
+          "inter": 0,
+          "union": 35,
+          "background": 361,
+          "bg_total": 2641,
+          "wet_inter": 3421,
+          "wet_union": 4118
+        },
+        "current": {
+          "score": 1.9642407454041804,
+          "inter": 0,
+          "union": 78,
+          "background": 259,
+          "bg_total": 2641,
+          "wet_inter": 3636,
+          "wet_union": 4016
+        },
+        "candidate": {
+          "score": 2.427307206068268,
+          "inter": 0,
+          "union": 96,
+          "background": 228,
+          "bg_total": 2641,
+          "wet_inter": 3634,
+          "wet_union": 3984
+        },
+        "mirror": {
+          "score": 2.4785027819929186,
+          "inter": 0,
+          "union": 98,
+          "background": 227,
+          "bg_total": 2641,
+          "wet_inter": 3630,
+          "wet_union": 3985
+        },
+        "image": "gallery/replay-2024-01-16.webp"
+      },
+      {
+        "date": "2024-01-17",
+        "key": "non-organic-2024-01-17",
+        "truth": 0.9635005163288243,
+        "group": "replay",
+        "original": {
+          "score": 1.6655100624566272,
+          "inter": 0,
+          "union": 143,
+          "background": 241,
+          "bg_total": 806,
+          "wet_inter": 5381,
+          "wet_union": 5834
+        },
+        "current": {
+          "score": 2.524986849026828,
+          "inter": 0,
+          "union": 191,
+          "background": 144,
+          "bg_total": 806,
+          "wet_inter": 5370,
+          "wet_union": 5736
+        },
+        "candidate": {
+          "score": 1.1101321585903083,
+          "inter": 0,
+          "union": 110,
+          "background": 119,
+          "bg_total": 806,
+          "wet_inter": 5456,
+          "wet_union": 5703
+        },
+        "mirror": {
+          "score": 0.6884377758164166,
+          "inter": 0,
+          "union": 86,
+          "background": 108,
+          "bg_total": 806,
+          "wet_inter": 5474,
+          "wet_union": 5699
+        },
+        "image": "gallery/replay-2024-01-17.webp"
+      },
+      {
+        "date": "2024-01-18",
+        "key": "non-organic-2024-01-18",
+        "truth": 1.2425099315202932,
+        "group": "replay",
+        "original": {
+          "score": 1.3138200565441542,
+          "inter": 17,
+          "union": 130,
+          "background": 158,
+          "bg_total": 454,
+          "wet_inter": 5726,
+          "wet_union": 6086
+        },
+        "current": {
+          "score": 6.933333333333334,
+          "inter": 25,
+          "union": 459,
+          "background": 83,
+          "bg_total": 454,
+          "wet_inter": 5458,
+          "wet_union": 6004
+        },
+        "candidate": {
+          "score": 5.742904841402337,
+          "inter": 15,
+          "union": 397,
+          "background": 68,
+          "bg_total": 454,
+          "wet_inter": 5525,
+          "wet_union": 5999
+        },
+        "mirror": {
+          "score": 5.558337506259389,
+          "inter": 29,
+          "union": 372,
+          "background": 68,
+          "bg_total": 454,
+          "wet_inter": 5551,
+          "wet_union": 5985
+        },
+        "image": "gallery/replay-2024-01-18.webp"
+      },
+      {
+        "date": "2024-01-19",
+        "key": "non-organic-2024-01-19",
+        "truth": 0.2715666603538908,
+        "group": "replay",
+        "original": {
+          "score": 0.6476253736300233,
+          "inter": 5,
+          "union": 51,
+          "background": 142,
+          "bg_total": 422,
+          "wet_inter": 5830,
+          "wet_union": 6114
+        },
+        "current": {
+          "score": 2.115794653108086,
+          "inter": 0,
+          "union": 146,
+          "background": 130,
+          "bg_total": 422,
+          "wet_inter": 5821,
+          "wet_union": 6108
+        },
+        "candidate": {
+          "score": 3.3432638199271763,
+          "inter": 0,
+          "union": 219,
+          "background": 79,
+          "bg_total": 422,
+          "wet_inter": 5748,
+          "wet_union": 6053
+        },
+        "mirror": {
+          "score": 3.1612048990400528,
+          "inter": 0,
+          "union": 208,
+          "background": 79,
+          "bg_total": 422,
+          "wet_inter": 5758,
+          "wet_union": 6054
+        },
+        "image": "gallery/replay-2024-01-19.webp"
+      },
+      {
+        "date": "2024-01-20",
+        "key": "non-organic-2024-01-20",
+        "truth": 0.1513350970599202,
+        "group": "replay",
+        "original": {
+          "score": 0.5936675461741425,
+          "inter": 2,
+          "union": 43,
+          "background": 128,
+          "bg_total": 373,
+          "wet_inter": 5898,
+          "wet_union": 6148
+        },
+        "current": {
+          "score": 2.60968846843908,
+          "inter": 0,
+          "union": 169,
+          "background": 111,
+          "bg_total": 373,
+          "wet_inter": 5851,
+          "wet_union": 6138
+        },
+        "candidate": {
+          "score": 1.5250901935060677,
+          "inter": 0,
+          "union": 102,
+          "background": 79,
+          "bg_total": 373,
+          "wet_inter": 5919,
+          "wet_union": 6104
+        },
+        "mirror": {
+          "score": 1.9498607242339834,
+          "inter": 0,
+          "union": 128,
+          "background": 81,
+          "bg_total": 373,
+          "wet_inter": 5895,
+          "wet_union": 6107
+        },
+        "image": "gallery/replay-2024-01-20.webp"
+      },
+      {
+        "date": "2024-01-21",
+        "key": "organic-2024-01-21",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.20429009193054137,
+          "inter": 0,
+          "union": 2,
+          "background": 299,
+          "bg_total": 5710,
+          "wet_inter": 680,
+          "wet_union": 987
+        },
+        "current": {
+          "score": 5.953991880920162,
+          "inter": 0,
+          "union": 44,
+          "background": 89,
+          "bg_total": 5710,
+          "wet_inter": 644,
+          "wet_union": 741
+        },
+        "candidate": {
+          "score": 3.7516170763260024,
+          "inter": 0,
+          "union": 29,
+          "background": 98,
+          "bg_total": 5710,
+          "wet_inter": 670,
+          "wet_union": 764
+        },
+        "mirror": {
+          "score": 3.306878306878307,
+          "inter": 0,
+          "union": 25,
+          "background": 88,
+          "bg_total": 5710,
+          "wet_inter": 663,
+          "wet_union": 758
+        },
+        "image": "gallery/replay-2024-01-21.webp"
+      },
+      {
+        "date": "2024-01-22",
+        "key": "non-organic-2024-01-22",
+        "truth": 92.12217483254994,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 1886,
+          "background": 581,
+          "bg_total": 4353,
+          "wet_inter": 161,
+          "wet_union": 2403
+        },
+        "current": {
+          "score": 70.8885616102111,
+          "inter": 1419,
+          "union": 1911,
+          "background": 50,
+          "bg_total": 4353,
+          "wet_inter": 139,
+          "wet_union": 615
+        },
+        "candidate": {
+          "score": 36.70340201245807,
+          "inter": 762,
+          "union": 1890,
+          "background": 75,
+          "bg_total": 4353,
+          "wet_inter": 158,
+          "wet_union": 1324
+        },
+        "mirror": {
+          "score": 34.48275862068966,
+          "inter": 717,
+          "union": 1889,
+          "background": 79,
+          "bg_total": 4353,
+          "wet_inter": 158,
+          "wet_union": 1371
+        },
+        "image": "gallery/replay-2024-01-22.webp"
+      },
+      {
+        "date": "2024-01-23",
+        "key": "non-organic-2024-01-23",
+        "truth": 1.8747013189606971,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 47,
+          "background": 648,
+          "bg_total": 3836,
+          "wet_inter": 2496,
+          "wet_union": 3212
+        },
+        "current": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 47,
+          "background": 201,
+          "bg_total": 3836,
+          "wet_inter": 2481,
+          "wet_union": 2765
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 47,
+          "background": 85,
+          "bg_total": 3836,
+          "wet_inter": 2483,
+          "wet_union": 2649
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 47,
+          "background": 83,
+          "bg_total": 3836,
+          "wet_inter": 2477,
+          "wet_union": 2647
+        },
+        "image": "gallery/replay-2024-01-23.webp"
+      },
+      {
+        "date": "2024-01-24",
+        "key": "non-organic-2024-01-24",
+        "truth": 0.3618569633128977,
+        "group": "replay",
+        "original": {
+          "score": 0.35951327433628316,
+          "inter": 0,
+          "union": 24,
+          "background": 471,
+          "bg_total": 3209,
+          "wet_inter": 3121,
+          "wet_union": 3662
+        },
+        "current": {
+          "score": 0.8461770927772742,
+          "inter": 0,
+          "union": 39,
+          "background": 169,
+          "bg_total": 3209,
+          "wet_inter": 3110,
+          "wet_union": 3351
+        },
+        "candidate": {
+          "score": 0.282574568288854,
+          "inter": 0,
+          "union": 20,
+          "background": 46,
+          "bg_total": 3209,
+          "wet_inter": 3119,
+          "wet_union": 3237
+        },
+        "mirror": {
+          "score": 0.4086765168186105,
+          "inter": 0,
+          "union": 24,
+          "background": 45,
+          "bg_total": 3209,
+          "wet_inter": 3114,
+          "wet_union": 3234
+        },
+        "image": "gallery/replay-2024-01-24.webp"
+      },
+      {
+        "date": "2024-01-25",
+        "key": "non-organic-2024-01-25",
+        "truth": 0.39494444686309804,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 13,
+          "background": 451,
+          "bg_total": 3219,
+          "wet_inter": 3012,
+          "wet_union": 3632
+        },
+        "current": {
+          "score": 0.8662175168431184,
+          "inter": 0,
+          "union": 40,
+          "background": 63,
+          "bg_total": 3219,
+          "wet_inter": 3014,
+          "wet_union": 3244
+        },
+        "candidate": {
+          "score": 0.9212198221092758,
+          "inter": 0,
+          "union": 42,
+          "background": 52,
+          "bg_total": 3219,
+          "wet_inter": 3055,
+          "wet_union": 3232
+        },
+        "mirror": {
+          "score": 0.7310870947234583,
+          "inter": 0,
+          "union": 36,
+          "background": 47,
+          "bg_total": 3219,
+          "wet_inter": 3064,
+          "wet_union": 3227
+        },
+        "image": "gallery/replay-2024-01-25.webp"
+      },
+      {
+        "date": "2024-01-26",
+        "key": "organic-2024-01-26",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.02420135527589545,
+          "inter": 0,
+          "union": 1,
+          "background": 519,
+          "bg_total": 2778,
+          "wet_inter": 3612,
+          "wet_union": 4141
+        },
+        "current": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 123,
+          "bg_total": 2778,
+          "wet_inter": 3551,
+          "wet_union": 3745
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 71,
+          "bg_total": 2778,
+          "wet_inter": 3543,
+          "wet_union": 3693
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 76,
+          "bg_total": 2778,
+          "wet_inter": 3543,
+          "wet_union": 3698
+        },
+        "image": "gallery/replay-2024-01-26.webp"
+      },
+      {
+        "date": "2024-01-27",
+        "key": "organic-2024-01-27",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.1284796573875803,
+          "inter": 0,
+          "union": 6,
+          "background": 469,
+          "bg_total": 2130,
+          "wet_inter": 4195,
+          "wet_union": 4739
+        },
+        "current": {
+          "score": 5.055147058823529,
+          "inter": 0,
+          "union": 220,
+          "background": 130,
+          "bg_total": 2130,
+          "wet_inter": 4002,
+          "wet_union": 4400
+        },
+        "candidate": {
+          "score": 4.028710349617967,
+          "inter": 0,
+          "union": 174,
+          "background": 95,
+          "bg_total": 2130,
+          "wet_inter": 4050,
+          "wet_union": 4365
+        },
+        "mirror": {
+          "score": 3.5772357723577235,
+          "inter": 0,
+          "union": 154,
+          "background": 87,
+          "bg_total": 2130,
+          "wet_inter": 4064,
+          "wet_union": 4357
+        },
+        "image": "gallery/replay-2024-01-27.webp"
+      },
+      {
+        "date": "2024-01-28",
+        "key": "organic-2024-01-28",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 2.3658639628221376,
+          "inter": 0,
+          "union": 112,
+          "background": 251,
+          "bg_total": 1615,
+          "wet_inter": 4371,
+          "wet_union": 5036
+        },
+        "current": {
+          "score": 2.939958592132505,
+          "inter": 0,
+          "union": 142,
+          "background": 119,
+          "bg_total": 1615,
+          "wet_inter": 4572,
+          "wet_union": 4901
+        },
+        "candidate": {
+          "score": 6.327800829875518,
+          "inter": 0,
+          "union": 305,
+          "background": 90,
+          "bg_total": 1615,
+          "wet_inter": 4425,
+          "wet_union": 4875
+        },
+        "mirror": {
+          "score": 6.400665004156276,
+          "inter": 0,
+          "union": 308,
+          "background": 81,
+          "bg_total": 1615,
+          "wet_inter": 4425,
+          "wet_union": 4864
+        },
+        "image": "gallery/replay-2024-01-28.webp"
+      },
+      {
+        "date": "2024-01-29",
+        "key": "organic-2024-01-29",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.22845953002610966,
+          "inter": 0,
+          "union": 7,
+          "background": 502,
+          "bg_total": 3832,
+          "wet_inter": 2555,
+          "wet_union": 3070
+        },
+        "current": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 107,
+          "bg_total": 3832,
+          "wet_inter": 2524,
+          "wet_union": 2675
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 77,
+          "bg_total": 3832,
+          "wet_inter": 2538,
+          "wet_union": 2645
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 84,
+          "bg_total": 3832,
+          "wet_inter": 2539,
+          "wet_union": 2652
+        },
+        "image": "gallery/replay-2024-01-29.webp"
+      },
+      {
+        "date": "2024-01-30",
+        "key": "non-organic-2024-01-30",
+        "truth": 0.6254787986938499,
+        "group": "replay",
+        "original": {
+          "score": 0.16361256544502617,
+          "inter": 0,
+          "union": 21,
+          "background": 444,
+          "bg_total": 3779,
+          "wet_inter": 2591,
+          "wet_union": 3065
+        },
+        "current": {
+          "score": 1.2208657047724751,
+          "inter": 10,
+          "union": 39,
+          "background": 128,
+          "bg_total": 3779,
+          "wet_inter": 2536,
+          "wet_union": 2739
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 16,
+          "background": 59,
+          "bg_total": 3779,
+          "wet_inter": 2577,
+          "wet_union": 2680
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 16,
+          "background": 64,
+          "bg_total": 3779,
+          "wet_inter": 2577,
+          "wet_union": 2685
+        },
+        "image": "gallery/replay-2024-01-30.webp"
+      },
+      {
+        "date": "2024-01-31",
+        "key": "non-organic-2024-01-31",
+        "truth": 1.7171705837096551,
+        "group": "replay",
+        "original": {
+          "score": 0.6072227548737615,
+          "inter": 16,
+          "union": 47,
+          "background": 422,
+          "bg_total": 3678,
+          "wet_inter": 2660,
+          "wet_union": 3128
+        },
+        "current": {
+          "score": 4.479768786127168,
+          "inter": 42,
+          "union": 126,
+          "background": 103,
+          "bg_total": 3678,
+          "wet_inter": 2539,
+          "wet_union": 2783
+        },
+        "candidate": {
+          "score": 1.5722120658135283,
+          "inter": 29,
+          "union": 58,
+          "background": 54,
+          "bg_total": 3678,
+          "wet_inter": 2623,
+          "wet_union": 2747
+        },
+        "mirror": {
+          "score": 1.5322874863188618,
+          "inter": 29,
+          "union": 57,
+          "background": 57,
+          "bg_total": 3678,
+          "wet_inter": 2627,
+          "wet_union": 2750
+        },
+        "image": "gallery/replay-2024-01-31.webp"
+      },
+      {
+        "date": "2024-02-01",
+        "key": "non-organic-2024-02-01",
+        "truth": 62.392360497744924,
+        "group": "replay",
+        "original": {
+          "score": 9.375942116370213,
+          "inter": 290,
+          "union": 2100,
+          "background": 230,
+          "bg_total": 3073,
+          "wet_inter": 1216,
+          "wet_union": 3038
+        },
+        "current": {
+          "score": 60.46025104602511,
+          "inter": 1826,
+          "union": 2276,
+          "background": 121,
+          "bg_total": 3073,
+          "wet_inter": 1066,
+          "wet_union": 1505
+        },
+        "candidate": {
+          "score": 63.3433734939759,
+          "inter": 1912,
+          "union": 2270,
+          "background": 105,
+          "bg_total": 3073,
+          "wet_inter": 1100,
+          "wet_union": 1365
+        },
+        "mirror": {
+          "score": 63.095956547978275,
+          "inter": 1912,
+          "union": 2258,
+          "background": 100,
+          "bg_total": 3073,
+          "wet_inter": 1107,
+          "wet_union": 1364
+        },
+        "image": "gallery/replay-2024-02-01.webp"
+      },
+      {
+        "date": "2024-02-02",
+        "key": "non-organic-2024-02-02",
+        "truth": 9.577770913535945,
+        "group": "replay",
+        "original": {
+          "score": 0.19948703334283271,
+          "inter": 7,
+          "union": 283,
+          "background": 569,
+          "bg_total": 3433,
+          "wet_inter": 2664,
+          "wet_union": 3522
+        },
+        "current": {
+          "score": 7.063943756277201,
+          "inter": 191,
+          "union": 303,
+          "background": 95,
+          "bg_total": 3433,
+          "wet_inter": 2618,
+          "wet_union": 2842
+        },
+        "candidate": {
+          "score": 0.7529089664613279,
+          "inter": 22,
+          "union": 283,
+          "background": 77,
+          "bg_total": 3433,
+          "wet_inter": 2647,
+          "wet_union": 2937
+        },
+        "mirror": {
+          "score": 0.7554945054945055,
+          "inter": 22,
+          "union": 283,
+          "background": 78,
+          "bg_total": 3433,
+          "wet_inter": 2644,
+          "wet_union": 2930
+        },
+        "image": "gallery/replay-2024-02-02.webp"
+      },
+      {
+        "date": "2024-02-03",
+        "key": "non-organic-2024-02-03",
+        "truth": 74.20617615503222,
+        "group": "replay",
+        "original": {
+          "score": 9.630491707884783,
+          "inter": 327,
+          "union": 2427,
+          "background": 309,
+          "bg_total": 3133,
+          "wet_inter": 819,
+          "wet_union": 3131
+        },
+        "current": {
+          "score": 73.22253000923361,
+          "inter": 2218,
+          "union": 2584,
+          "background": 93,
+          "bg_total": 3133,
+          "wet_inter": 652,
+          "wet_union": 1062
+        },
+        "candidate": {
+          "score": 81.83480646144469,
+          "inter": 2344,
+          "union": 2764,
+          "background": 79,
+          "bg_total": 3133,
+          "wet_inter": 529,
+          "wet_union": 911
+        },
+        "mirror": {
+          "score": 82.3529411764706,
+          "inter": 2346,
+          "union": 2779,
+          "background": 82,
+          "bg_total": 3133,
+          "wet_inter": 518,
+          "wet_union": 905
+        },
+        "image": "gallery/replay-2024-02-03.webp"
+      },
+      {
+        "date": "2024-02-04",
+        "key": "non-organic-2024-02-04",
+        "truth": 24.936547907099744,
+        "group": "replay",
+        "original": {
+          "score": 2.4546722454672247,
+          "inter": 76,
+          "union": 829,
+          "background": 398,
+          "bg_total": 3139,
+          "wet_inter": 2398,
+          "wet_union": 3543
+        },
+        "current": {
+          "score": 13.94791978449566,
+          "inter": 284,
+          "union": 999,
+          "background": 174,
+          "bg_total": 3139,
+          "wet_inter": 2210,
+          "wet_union": 3109
+        },
+        "candidate": {
+          "score": 24.51278928136419,
+          "inter": 338,
+          "union": 1284,
+          "background": 138,
+          "bg_total": 3139,
+          "wet_inter": 1989,
+          "wet_union": 2934
+        },
+        "mirror": {
+          "score": 24.778761061946902,
+          "inter": 379,
+          "union": 1250,
+          "background": 122,
+          "bg_total": 3139,
+          "wet_inter": 2017,
+          "wet_union": 2892
+        },
+        "image": "gallery/replay-2024-02-04.webp"
+      },
+      {
+        "date": "2024-02-05",
+        "key": "non-organic-2024-02-05",
+        "truth": 6.511241498873665,
+        "group": "replay",
+        "original": {
+          "score": 0.36891293654697493,
+          "inter": 11,
+          "union": 237,
+          "background": 546,
+          "bg_total": 2841,
+          "wet_inter": 3294,
+          "wet_union": 4083
+        },
+        "current": {
+          "score": 2.2329835889157925,
+          "inter": 38,
+          "union": 278,
+          "background": 191,
+          "bg_total": 2841,
+          "wet_inter": 3251,
+          "wet_union": 3709
+        },
+        "candidate": {
+          "score": 1.9067796610169492,
+          "inter": 49,
+          "union": 256,
+          "background": 266,
+          "bg_total": 2841,
+          "wet_inter": 3281,
+          "wet_union": 3749
+        },
+        "mirror": {
+          "score": 1.876172607879925,
+          "inter": 54,
+          "union": 249,
+          "background": 221,
+          "bg_total": 2841,
+          "wet_inter": 3286,
+          "wet_union": 3701
+        },
+        "image": "gallery/replay-2024-02-05.webp"
+      },
+      {
+        "date": "2024-02-20",
+        "key": "non-organic-2024-02-20",
+        "truth": 52.30558363938426,
+        "group": "replay",
+        "original": {
+          "score": 0.03467406380027739,
+          "inter": 1,
+          "union": 1377,
+          "background": 525,
+          "bg_total": 3758,
+          "wet_inter": 1240,
+          "wet_union": 2908
+        },
+        "current": {
+          "score": 38.99066712754926,
+          "inter": 1071,
+          "union": 1434,
+          "background": 285,
+          "bg_total": 3758,
+          "wet_inter": 1217,
+          "wet_union": 1813
+        },
+        "candidate": {
+          "score": 49.90971469844709,
+          "inter": 1301,
+          "union": 1458,
+          "background": 153,
+          "bg_total": 3758,
+          "wet_inter": 1208,
+          "wet_union": 1444
+        },
+        "mirror": {
+          "score": 48.974451241453764,
+          "inter": 1297,
+          "union": 1441,
+          "background": 164,
+          "bg_total": 3758,
+          "wet_inter": 1219,
+          "wet_union": 1464
+        },
+        "image": "gallery/replay-2024-02-20.webp"
+      },
+      {
+        "date": "2024-02-21",
+        "key": "non-organic-2024-02-21",
+        "truth": 46.28136419284173,
+        "group": "replay",
+        "original": {
+          "score": 0.11278195488721804,
+          "inter": 3,
+          "union": 1135,
+          "background": 495,
+          "bg_total": 3948,
+          "wet_inter": 1279,
+          "wet_union": 2695
+        },
+        "current": {
+          "score": 18.75246742992499,
+          "inter": 475,
+          "union": 1135,
+          "background": 131,
+          "bg_total": 3948,
+          "wet_inter": 1298,
+          "wet_union": 2077
+        },
+        "candidate": {
+          "score": 35.829540752999584,
+          "inter": 863,
+          "union": 1138,
+          "background": 90,
+          "bg_total": 3948,
+          "wet_inter": 1274,
+          "wet_union": 1594
+        },
+        "mirror": {
+          "score": 35.6472029399755,
+          "inter": 867,
+          "union": 1141,
+          "background": 103,
+          "bg_total": 3948,
+          "wet_inter": 1273,
+          "wet_union": 1620
+        },
+        "image": "gallery/replay-2024-02-21.webp"
+      },
+      {
+        "date": "2024-02-22",
+        "key": "non-organic-2024-02-22",
+        "truth": 54.39454584279843,
+        "group": "replay",
+        "original": {
+          "score": 5.416981607457798,
+          "inter": 128,
+          "union": 2279,
+          "background": 352,
+          "bg_total": 2344,
+          "wet_inter": 1700,
+          "wet_union": 3918
+        },
+        "current": {
+          "score": 45.5011535503717,
+          "inter": 1490,
+          "union": 2477,
+          "background": 136,
+          "bg_total": 2344,
+          "wet_inter": 1597,
+          "wet_union": 2393
+        },
+        "candidate": {
+          "score": 43.70426444612667,
+          "inter": 1583,
+          "union": 2341,
+          "background": 143,
+          "bg_total": 2344,
+          "wet_inter": 1755,
+          "wet_union": 2340
+        },
+        "mirror": {
+          "score": 44.767150726089135,
+          "inter": 1637,
+          "union": 2343,
+          "background": 139,
+          "bg_total": 2344,
+          "wet_inter": 1750,
+          "wet_union": 2320
+        },
+        "image": "gallery/replay-2024-02-22.webp"
+      },
+      {
+        "date": "2024-03-01",
+        "key": "organic-2024-03-01",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.6074924063449207,
+          "inter": 0,
+          "union": 36,
+          "background": 8,
+          "bg_total": 8,
+          "wet_inter": 5882,
+          "wet_union": 6400
+        },
+        "current": {
+          "score": 40.6362639084783,
+          "inter": 0,
+          "union": 2593,
+          "background": 8,
+          "bg_total": 8,
+          "wet_inter": 3780,
+          "wet_union": 6400
+        },
+        "candidate": {
+          "score": 7.801973993420022,
+          "inter": 0,
+          "union": 498,
+          "background": 8,
+          "bg_total": 8,
+          "wet_inter": 5877,
+          "wet_union": 6400
+        },
+        "mirror": {
+          "score": 8.652792990142387,
+          "inter": 0,
+          "union": 553,
+          "background": 8,
+          "bg_total": 8,
+          "wet_inter": 5830,
+          "wet_union": 6400
+        },
+        "image": "gallery/replay-2024-03-01.webp"
+      },
+      {
+        "date": "2024-03-12",
+        "key": "background-2024-03-12",
+        "truth": -1.0,
+        "group": "replay",
+        "original": {
+          "score": 4.37956204379562,
+          "inter": 0,
+          "union": 12,
+          "background": 274,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 262
+        },
+        "current": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 868,
+          "background": 868,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "candidate": {
+          "score": 95.12711864406779,
+          "inter": 0,
+          "union": 449,
+          "background": 472,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 23
+        },
+        "mirror": {
+          "score": 98.53658536585365,
+          "inter": 0,
+          "union": 404,
+          "background": 410,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 6
+        },
+        "image": "gallery/replay-2024-03-12.webp"
+      },
+      {
+        "date": "2024-03-17",
+        "key": "background-2024-03-17",
+        "truth": -1.0,
+        "group": "replay",
+        "original": {
+          "score": 5.6537102473498235,
+          "inter": 0,
+          "union": 16,
+          "background": 283,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 267
+        },
+        "current": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 521,
+          "background": 521,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "candidate": {
+          "score": 90.0,
+          "inter": 0,
+          "union": 54,
+          "background": 60,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 6
+        },
+        "mirror": {
+          "score": 92.72727272727273,
+          "inter": 0,
+          "union": 51,
+          "background": 55,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 4
+        },
+        "image": "gallery/replay-2024-03-17.webp"
+      },
+      {
+        "date": "2024-03-19",
+        "key": "non-organic-2024-03-19",
+        "truth": 56.19646005382651,
+        "group": "replay",
+        "original": {
+          "score": 5.995388162951576,
+          "inter": 146,
+          "union": 1534,
+          "background": 209,
+          "bg_total": 3688,
+          "wet_inter": 1175,
+          "wet_union": 2459
+        },
+        "current": {
+          "score": 53.773953852170514,
+          "inter": 1179,
+          "union": 1720,
+          "background": 20,
+          "bg_total": 3688,
+          "wet_inter": 998,
+          "wet_union": 1372
+        },
+        "candidate": {
+          "score": 58.044046285927585,
+          "inter": 1374,
+          "union": 1705,
+          "background": 55,
+          "bg_total": 3688,
+          "wet_inter": 1052,
+          "wet_union": 1260
+        },
+        "mirror": {
+          "score": 58.0585402000741,
+          "inter": 1389,
+          "union": 1702,
+          "background": 58,
+          "bg_total": 3688,
+          "wet_inter": 1058,
+          "wet_union": 1262
+        },
+        "image": "gallery/replay-2024-03-19.webp"
+      },
+      {
+        "date": "2024-03-20",
+        "key": "non-organic-2024-03-20",
+        "truth": 8.042053701793868,
+        "group": "replay",
+        "original": {
+          "score": 1.3218567476175838,
+          "inter": 18,
+          "union": 264,
+          "background": 306,
+          "bg_total": 3411,
+          "wet_inter": 2708,
+          "wet_union": 3252
+        },
+        "current": {
+          "score": 23.350416399743754,
+          "inter": 190,
+          "union": 778,
+          "background": 177,
+          "bg_total": 3411,
+          "wet_inter": 2335,
+          "wet_union": 2808
+        },
+        "candidate": {
+          "score": 23.054187192118228,
+          "inter": 217,
+          "union": 724,
+          "background": 83,
+          "bg_total": 3411,
+          "wet_inter": 2294,
+          "wet_union": 2799
+        },
+        "mirror": {
+          "score": 22.958346999016072,
+          "inter": 219,
+          "union": 720,
+          "background": 90,
+          "bg_total": 3411,
+          "wet_inter": 2297,
+          "wet_union": 2802
+        },
+        "image": "gallery/replay-2024-03-20.webp"
+      },
+      {
+        "date": "2024-03-21",
+        "key": "non-organic-2024-03-21",
+        "truth": 3.069152647359155,
+        "group": "replay",
+        "original": {
+          "score": 1.2150324950551004,
+          "inter": 35,
+          "union": 115,
+          "background": 272,
+          "bg_total": 3046,
+          "wet_inter": 3164,
+          "wet_union": 3579
+        },
+        "current": {
+          "score": 5.225440429979098,
+          "inter": 79,
+          "union": 203,
+          "background": 69,
+          "bg_total": 3046,
+          "wet_inter": 3104,
+          "wet_union": 3317
+        },
+        "candidate": {
+          "score": 5.6047197640118,
+          "inter": 88,
+          "union": 209,
+          "background": 75,
+          "bg_total": 3046,
+          "wet_inter": 3137,
+          "wet_union": 3310
+        },
+        "mirror": {
+          "score": 5.778301886792453,
+          "inter": 89,
+          "union": 214,
+          "background": 76,
+          "bg_total": 3046,
+          "wet_inter": 3134,
+          "wet_union": 3309
+        },
+        "image": "gallery/replay-2024-03-21.webp"
+      },
+      {
+        "date": "2024-03-22",
+        "key": "non-organic-2024-03-22",
+        "truth": 50.17180136296461,
+        "group": "replay",
+        "original": {
+          "score": 6.3747228381374725,
+          "inter": 208,
+          "union": 1825,
+          "background": 301,
+          "bg_total": 2810,
+          "wet_inter": 1725,
+          "wet_union": 3440
+        },
+        "current": {
+          "score": 52.26116449971735,
+          "inter": 1636,
+          "union": 2016,
+          "background": 74,
+          "bg_total": 2810,
+          "wet_inter": 1550,
+          "wet_union": 1926
+        },
+        "candidate": {
+          "score": 51.260737046273206,
+          "inter": 1698,
+          "union": 1955,
+          "background": 89,
+          "bg_total": 2810,
+          "wet_inter": 1650,
+          "wet_union": 1896
+        },
+        "mirror": {
+          "score": 52.61121856866538,
+          "inter": 1724,
+          "union": 1983,
+          "background": 95,
+          "bg_total": 2810,
+          "wet_inter": 1627,
+          "wet_union": 1875
+        },
+        "image": "gallery/replay-2024-03-22.webp"
+      },
+      {
+        "date": "2024-03-23",
+        "key": "non-organic-2024-03-23",
+        "truth": 16.020037280310348,
+        "group": "replay",
+        "original": {
+          "score": 1.524547803617571,
+          "inter": 48,
+          "union": 665,
+          "background": 241,
+          "bg_total": 2344,
+          "wet_inter": 2998,
+          "wet_union": 4215
+        },
+        "current": {
+          "score": 9.63548304868723,
+          "inter": 324,
+          "union": 708,
+          "background": 66,
+          "bg_total": 2344,
+          "wet_inter": 3182,
+          "wet_union": 3765
+        },
+        "candidate": {
+          "score": 13.95,
+          "inter": 461,
+          "union": 751,
+          "background": 76,
+          "bg_total": 2344,
+          "wet_inter": 3198,
+          "wet_union": 3646
+        },
+        "mirror": {
+          "score": 13.39820359281437,
+          "inter": 456,
+          "union": 735,
+          "background": 78,
+          "bg_total": 2344,
+          "wet_inter": 3218,
+          "wet_union": 3655
+        },
+        "image": "gallery/replay-2024-03-23.webp"
+      },
+      {
+        "date": "2024-03-24",
+        "key": "non-organic-2024-03-24",
+        "truth": 61.41398610879888,
+        "group": "replay",
+        "original": {
+          "score": 4.121365360303414,
+          "inter": 136,
+          "union": 2565,
+          "background": 184,
+          "bg_total": 2244,
+          "wet_inter": 1388,
+          "wet_union": 4022
+        },
+        "current": {
+          "score": 56.449585114407846,
+          "inter": 2090,
+          "union": 2693,
+          "background": 41,
+          "bg_total": 2244,
+          "wet_inter": 1326,
+          "wet_union": 2024
+        },
+        "candidate": {
+          "score": 66.44460893165557,
+          "inter": 2415,
+          "union": 2816,
+          "background": 49,
+          "bg_total": 2244,
+          "wet_inter": 1251,
+          "wet_union": 1727
+        },
+        "mirror": {
+          "score": 65.42147947898746,
+          "inter": 2408,
+          "union": 2792,
+          "background": 50,
+          "bg_total": 2244,
+          "wet_inter": 1290,
+          "wet_union": 1735
+        },
+        "image": "gallery/replay-2024-03-24.webp"
+      },
+      {
+        "date": "2024-04-12",
+        "key": "background-2024-04-12",
+        "truth": -1.0,
+        "group": "replay",
+        "original": {
+          "score": 8.454810495626822,
+          "inter": 0,
+          "union": 29,
+          "background": 343,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 314
+        },
+        "current": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 194,
+          "background": 194,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "candidate": {
+          "score": 97.67441860465117,
+          "inter": 0,
+          "union": 84,
+          "background": 86,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 2
+        },
+        "mirror": {
+          "score": 98.80952380952381,
+          "inter": 0,
+          "union": 83,
+          "background": 84,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 1
+        },
+        "image": "gallery/replay-2024-04-12.webp"
+      },
+      {
+        "date": "2024-04-15",
+        "key": "background-2024-04-15",
+        "truth": -1.0,
+        "group": "replay",
+        "original": {
+          "score": 0.8645533141210374,
+          "inter": 0,
+          "union": 3,
+          "background": 347,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 344
+        },
+        "current": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 436,
+          "background": 436,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "candidate": {
+          "score": 9.090909090909092,
+          "inter": 0,
+          "union": 3,
+          "background": 33,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 30
+        },
+        "mirror": {
+          "score": 34.21052631578947,
+          "inter": 0,
+          "union": 13,
+          "background": 38,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 25
+        },
+        "image": "gallery/replay-2024-04-15.webp"
+      },
+      {
+        "date": "2024-04-16",
+        "key": "background-2024-04-16",
+        "truth": -1.0,
+        "group": "replay",
+        "original": {
+          "score": 15.384615384615385,
+          "inter": 0,
+          "union": 40,
+          "background": 260,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 220
+        },
+        "current": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 248,
+          "background": 248,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "candidate": {
+          "score": 96.66666666666667,
+          "inter": 0,
+          "union": 58,
+          "background": 60,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 2
+        },
+        "mirror": {
+          "score": 100.0,
+          "inter": 0,
+          "union": 92,
+          "background": 92,
+          "bg_total": 6400,
+          "wet_inter": 0,
+          "wet_union": 0
+        },
+        "image": "gallery/replay-2024-04-16.webp"
+      },
+      {
+        "date": "2024-04-18",
+        "key": "non-organic-2024-04-18",
+        "truth": 52.75709505076445,
+        "group": "replay",
+        "original": {
+          "score": 13.947190250507786,
+          "inter": 197,
+          "union": 622,
+          "background": 364,
+          "bg_total": 5240,
+          "wet_inter": 517,
+          "wet_union": 1301
+        },
+        "current": {
+          "score": 56.94444444444444,
+          "inter": 585,
+          "union": 807,
+          "background": 230,
+          "bg_total": 5240,
+          "wet_inter": 510,
+          "wet_union": 626
+        },
+        "candidate": {
+          "score": 60.61884669479606,
+          "inter": 607,
+          "union": 868,
+          "background": 264,
+          "bg_total": 5240,
+          "wet_inter": 515,
+          "wet_union": 592
+        },
+        "mirror": {
+          "score": 60.46841731724627,
+          "inter": 607,
+          "union": 858,
+          "background": 251,
+          "bg_total": 5240,
+          "wet_inter": 514,
+          "wet_union": 590
+        },
+        "image": "gallery/replay-2024-04-18.webp"
+      },
+      {
+        "date": "2024-04-19",
+        "key": "non-organic-2024-04-19",
+        "truth": 32.505077330490934,
+        "group": "replay",
+        "original": {
+          "score": 5.69620253164557,
+          "inter": 92,
+          "union": 420,
+          "background": 491,
+          "bg_total": 5136,
+          "wet_inter": 831,
+          "wet_union": 1659
+        },
+        "current": {
+          "score": 30.8411214953271,
+          "inter": 334,
+          "union": 508,
+          "background": 171,
+          "bg_total": 5136,
+          "wet_inter": 815,
+          "wet_union": 998
+        },
+        "candidate": {
+          "score": 33.28651685393258,
+          "inter": 374,
+          "union": 513,
+          "background": 174,
+          "bg_total": 5136,
+          "wet_inter": 821,
+          "wet_union": 980
+        },
+        "mirror": {
+          "score": 32.64580369843528,
+          "inter": 366,
+          "union": 506,
+          "background": 155,
+          "bg_total": 5136,
+          "wet_inter": 824,
+          "wet_union": 974
+        },
+        "image": "gallery/replay-2024-04-19.webp"
+      },
+      {
+        "date": "2024-04-21",
+        "key": "non-organic-2024-04-21",
+        "truth": 1.5596400927424257,
+        "group": "replay",
+        "original": {
+          "score": 0.3382663847780127,
+          "inter": 4,
+          "union": 35,
+          "background": 417,
+          "bg_total": 4440,
+          "wet_inter": 1917,
+          "wet_union": 2369
+        },
+        "current": {
+          "score": 1.4306857424765664,
+          "inter": 6,
+          "union": 54,
+          "background": 121,
+          "bg_total": 4440,
+          "wet_inter": 1875,
+          "wet_union": 2052
+        },
+        "candidate": {
+          "score": 3.011170471102477,
+          "inter": 11,
+          "union": 82,
+          "background": 141,
+          "bg_total": 4440,
+          "wet_inter": 1887,
+          "wet_union": 2039
+        },
+        "mirror": {
+          "score": 2.814167879670063,
+          "inter": 10,
+          "union": 79,
+          "background": 141,
+          "bg_total": 4440,
+          "wet_inter": 1889,
+          "wet_union": 2043
+        },
+        "image": "gallery/replay-2024-04-21.webp"
+      },
+      {
+        "date": "2024-04-22",
+        "key": "non-organic-2024-04-22",
+        "truth": 0.9190421664424422,
+        "group": "replay",
+        "original": {
+          "score": 0.16863406408094436,
+          "inter": 1,
+          "union": 21,
+          "background": 406,
+          "bg_total": 4407,
+          "wet_inter": 1945,
+          "wet_union": 2398
+        },
+        "current": {
+          "score": 0.2465483234714004,
+          "inter": 2,
+          "union": 21,
+          "background": 92,
+          "bg_total": 4407,
+          "wet_inter": 1919,
+          "wet_union": 2079
+        },
+        "candidate": {
+          "score": 0.49407114624505927,
+          "inter": 5,
+          "union": 23,
+          "background": 75,
+          "bg_total": 4407,
+          "wet_inter": 1931,
+          "wet_union": 2058
+        },
+        "mirror": {
+          "score": 0.4921259842519685,
+          "inter": 4,
+          "union": 24,
+          "background": 83,
+          "bg_total": 4407,
+          "wet_inter": 1931,
+          "wet_union": 2066
+        },
+        "image": "gallery/replay-2024-04-22.webp"
+      },
+      {
+        "date": "2024-04-23",
+        "key": "non-organic-2024-04-23",
+        "truth": 1.1601987133064346,
+        "group": "replay",
+        "original": {
+          "score": 0.04310344827586207,
+          "inter": 0,
+          "union": 24,
+          "background": 345,
+          "bg_total": 4408,
+          "wet_inter": 1951,
+          "wet_union": 2337
+        },
+        "current": {
+          "score": 0.39428289797930016,
+          "inter": 2,
+          "union": 29,
+          "background": 91,
+          "bg_total": 4408,
+          "wet_inter": 1916,
+          "wet_union": 2074
+        },
+        "candidate": {
+          "score": 1.5270935960591132,
+          "inter": 7,
+          "union": 47,
+          "background": 86,
+          "bg_total": 4408,
+          "wet_inter": 1918,
+          "wet_union": 2050
+        },
+        "mirror": {
+          "score": 1.7725258493353029,
+          "inter": 7,
+          "union": 52,
+          "background": 88,
+          "bg_total": 4408,
+          "wet_inter": 1915,
+          "wet_union": 2049
+        },
+        "image": "gallery/replay-2024-04-23.webp"
+      },
+      {
+        "date": "2024-04-24",
+        "key": "organic-2024-04-24",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 1.1815675462780622,
+          "inter": 0,
+          "union": 30,
+          "background": 297,
+          "bg_total": 3999,
+          "wet_inter": 2212,
+          "wet_union": 2698
+        },
+        "current": {
+          "score": 3.157439446366782,
+          "inter": 0,
+          "union": 73,
+          "background": 62,
+          "bg_total": 3999,
+          "wet_inter": 2187,
+          "wet_union": 2453
+        },
+        "candidate": {
+          "score": 21.410365335598982,
+          "inter": 0,
+          "union": 504,
+          "background": 62,
+          "bg_total": 3999,
+          "wet_inter": 1836,
+          "wet_union": 2415
+        },
+        "mirror": {
+          "score": 15.735167669819432,
+          "inter": 0,
+          "union": 366,
+          "background": 51,
+          "bg_total": 3999,
+          "wet_inter": 1940,
+          "wet_union": 2421
+        },
+        "image": "gallery/replay-2024-04-24.webp"
+      },
+      {
+        "date": "2024-04-25",
+        "key": "organic-2024-04-25",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 358,
+          "bg_total": 3676,
+          "wet_inter": 2435,
+          "wet_union": 3082
+        },
+        "current": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 95,
+          "bg_total": 3676,
+          "wet_inter": 2620,
+          "wet_union": 2819
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 61,
+          "bg_total": 3676,
+          "wet_inter": 2621,
+          "wet_union": 2785
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 58,
+          "bg_total": 3676,
+          "wet_inter": 2620,
+          "wet_union": 2782
+        },
+        "image": "gallery/replay-2024-04-25.webp"
+      },
+      {
+        "date": "2024-04-26",
+        "key": "organic-2024-04-26",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 350,
+          "bg_total": 3647,
+          "wet_inter": 2717,
+          "wet_union": 3103
+        },
+        "current": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 144,
+          "bg_total": 3647,
+          "wet_inter": 2725,
+          "wet_union": 2897
+        },
+        "candidate": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 68,
+          "bg_total": 3647,
+          "wet_inter": 2718,
+          "wet_union": 2821
+        },
+        "mirror": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 69,
+          "bg_total": 3647,
+          "wet_inter": 2719,
+          "wet_union": 2822
+        },
+        "image": "gallery/replay-2024-04-26.webp"
+      },
+      {
+        "date": "2024-04-27",
+        "key": "organic-2024-04-27",
+        "truth": 0.0,
+        "group": "replay",
+        "original": {
+          "score": 0.0,
+          "inter": 0,
+          "union": 0,
+          "background": 319,
+          "bg_total": 3645,
+          "wet_inter": 2721,
+          "wet_union": 3074
+        },
+        "current": {
+          "score": 0.21208907741251326,
+          "inter": 0,
+          "union": 6,
+          "background": 109,
+          "bg_total": 3645,
+          "wet_inter": 2715,
+          "wet_union": 2863
+        },
+        "candidate": {
+          "score": 0.14336917562724014,
+          "inter": 0,
+          "union": 4,
+          "background": 71,
+          "bg_total": 3645,
+          "wet_inter": 2717,
+          "wet_union": 2824
+        },
+        "mirror": {
+          "score": 0.17889087656529518,
+          "inter": 0,
+          "union": 5,
+          "background": 76,
+          "bg_total": 3645,
+          "wet_inter": 2718,
+          "wet_union": 2827
+        },
+        "image": "gallery/replay-2024-04-27.webp"
+      }
+    ],
+    "stats": {
+      "original": {
+        "mae": 14.178732562451723,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.08019419221433066,
+        "wet_iou": 0.7547646600382589,
+        "background_rate": 0.10408618208183186
+      },
+      "current": {
+        "mae": 4.9920906909770855,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.4853489936991497,
+        "wet_iou": 0.8667438921651222,
+        "background_rate": 0.04955145061628197
+      },
+      "candidate": {
+        "mae": 4.620361644953058,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.5897120786516854,
+        "wet_iou": 0.8928490206669131,
+        "background_rate": 0.031506671428107653
+      },
+      "mirror": {
+        "mae": 4.479313028017745,
+        "nonempty": 47,
+        "scored": 47,
+        "empty": 6,
+        "false_scores": 6,
+        "iou": 0.6007328613611299,
+        "wet_iou": 0.895186230529152,
+        "background_rate": 0.030770812366760814
+      }
+    }
+  }
+}

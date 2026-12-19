@@ -1,0 +1,53 @@
+/* Landing and the daily desk are views of the same workspace. */
+body[data-warden-view=landing] main > :not(#home){display:none!important}
+body[data-warden-view=landing] #appMain{width:min(1080px,90%);padding:0;margin-inline:auto}
+#wardenWorkspace #wardenSteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;list-style:none;margin:0;padding:0;border-block:1px solid var(--wl-line);color:var(--wl-muted)}
+#wardenSteps li{display:flex;align-items:center;gap:7px;min-width:0;padding:10px 5px;border-bottom:2px solid transparent;font:650 13px/1.25 'Instrument Sans',Arial,sans-serif}
+#wardenSteps li[aria-current=step]{border-bottom-color:var(--wl-accent);color:var(--wl-ink)}
+#wardenSteps li span{font-size:12px;color:var(--wl-muted)}
+#wardenWorkspace .wr-heading{padding-bottom:23px!important}
+#wardenWorkspace .wr-heading h1{font-size:clamp(36px,4.6vw,62px)!important;margin-top:2px!important}
+#wardenWorkspace .wr-heading p:empty{display:none}
+#wardenWorkspace .wr-start{border-top:0;padding:18px 0 10px}
+#wardenWorkspace .wr-import-context{display:flex;align-items:flex-start;gap:5px 18px;flex-wrap:wrap;margin-top:8px}
+#wardenWorkspace .wr-import-context details{border:0;background:none;padding:0;margin:0;min-width:0;max-width:100%}
+#wardenWorkspace .wr-import-context summary{display:flex;align-items:center;min-height:44px;cursor:pointer;user-select:none;padding:4px 0;color:var(--wl-muted);font:650 13px/1.2 'Instrument Sans',Arial,sans-serif;list-style:none}
+#wardenWorkspace .wr-import-context summary::-webkit-details-marker{display:none}
+#wardenWorkspace .wr-import-context summary::after{content:'';border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);height:5px;width:5px;margin:0 4px 3px 9px}
+#wardenWorkspace .wr-import-context details[open] summary::after{transform:rotate(225deg);margin-bottom:-3px}
+#wardenImportAlternate{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:5px}
+#wardenWorkspace .wr-import-context .wr-date{display:grid;gap:4px;font-size:13px}
+#wardenWorkspace #wardenQueueCard{margin-block-start:18px}
+#wardenWorkspace .wr-round-actions{gap:6px 12px;margin-bottom:12px}
+#wardenWorkspace .wr-round-actions .wr-text{border:0;padding-inline:4px}
+#wardenWorkspace .wr-secondary{justify-content:flex-start;gap:8px 16px;margin-top:20px}
+#wardenWorkspace .wr-secondary a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:var(--wl-muted);font:650 14px/1.2 'Instrument Sans',Arial,sans-serif;text-decoration-color:var(--wl-line);text-underline-offset:4px}
+#wardenWorkspace .wr-secondary a:hover{color:var(--wl-ink)}
+#wardenWorkspace #readyDemo{margin-top:0}
+@media(max-width:760px){#wardenWorkspace .wr-heading{padding-bottom:16px!important}#wardenSteps li{padding-inline:2px;gap:4px}#wardenWorkspace .wr-secondary{gap:2px 8px}}
+
+/* Keep uncommon tools off the daily path. */
+body[data-warden-pane=tools] #wardenTitle:focus:not(:focus-visible){outline:none}
+#r6ToolsPanel .wr-tools-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:704px}
+#r6ToolsPanel :is(a,button){position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;text-align:left;min-height:68px;padding:12px 32px 12px 14px;background:var(--wl-surface);border:1px solid var(--wl-line);border-radius:7px;color:var(--wl-ink);font:650 15px/1.25 'Instrument Sans',Arial,sans-serif;text-decoration:none}
+#r6ToolsPanel :is(a,button)::after{content:"";position:absolute;right:15px;top:50%;width:7px;height:7px;border:solid currentColor;border-width:0 1px 1px 0;transform:translateY(-50%) rotate(-45deg)}
+#r6ToolsPanel .wr-tool-note{color:var(--wl-muted);font-size:.85rem;font-weight:450;line-height:1.3;text-wrap:pretty}
+#r6ToolsPanel :is(a,button):focus-visible{outline:2px solid #477acc;outline-offset:3px}
+#r6ToolsPanel :is(a,button):hover{border-color:var(--wl-accent)}
+@media(max-width:560px){#r6ToolsPanel .wr-tools-list{grid-template-columns:1fr}}
+.wr-completion{padding:12px 0;margin:14px 0;border-block:1px solid var(--wl-line)}
+.wr-completion h2{font:650 21px/1.18 'Instrument Sans',Arial,sans-serif;margin:0}
+#wardenCompletionCounts{font-size:.9rem;color:var(--wl-muted);margin:4px 0 0}
+.wr-sr-only{position:fixed;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#wardenLeavePhotoDialog{width:min(426px,calc(100% - 36px));border:1px solid var(--app-shell-line);border-radius:11px;padding:24px;color:var(--app-shell-text);background:var(--app-shell);box-shadow:0 20px 60px #0004}
+#wardenLeavePhotoDialog::backdrop{background:#17241eb0}
+#wardenLeavePhotoDialog h2{font:650 23px/1.17 'Instrument Sans',Arial,sans-serif;margin:0 0 10px;letter-spacing:-.035em}
+#wardenLeavePhotoDialog p{margin:0 0 16px;color:var(--app-shell-muted);font-size:.91rem}
+#wardenLeavePhotoDialog form{display:flex;gap:8px;flex-wrap:wrap}
+#wardenLeavePhotoDialog button{min-height:44px;background:transparent;color:var(--app-shell-text);border:1px solid var(--app-shell-line);border-radius:6px}
+#wardenLeavePhotoDialog button[value=stay]{background:var(--app-shell-slider)}
+#wardenLeavePhotoDialog button:focus-visible{outline:2px solid var(--app-shell-focus);outline-offset:2px}
+@media(min-width:761px){body[data-warden-view=solo] #scan[data-photo-state=empty] .capture .upload{display:none}}
+.rd-start-today{display:inline-flex;align-items:center;min-height:44px;margin:0 0 10px;color:var(--wl-ink);font-size:.9rem;font-weight:650;text-underline-offset:3px}
+body>.app-top :is(button,a):focus-visible{outline-color:#315eae}
+:root[data-theme=dark] body>.app-top :is(button,a):focus-visible{outline-color:#9bbfff}

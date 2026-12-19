@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "474d23651d5ca02a",
+    "author": "missy",
+    "url": "https://www.flickr.com/photos/missy-and-the-universe/3037917769",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/474d23651d5ca02a.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "474d23651d5ca02a_m09728_7b1be658.png": "Bread",
+      "474d23651d5ca02a_m09728_6a9514b0.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3675c866682c18f6",
+    "author": "Emilian Robert Vicol",
+    "url": "https://www.flickr.com/photos/free-stock/6827885818",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3675c866682c18f6.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3675c866682c18f6_m07j87_fa8b359f.png": "Tomato",
+      "3675c866682c18f6_m07j87_c803231f.png": "Tomato",
+      "3675c866682c18f6_m07j87_c40a422d.png": "Tomato",
+      "3675c866682c18f6_m07j87_de7f6165.png": "Tomato",
+      "3675c866682c18f6_m07j87_362cba83.png": "Tomato",
+      "3675c866682c18f6_m07j87_e6657d0c.png": "Tomato"
+    },
+    "split": "val"
+  },
+  {
+    "id": "32fca57f422476e1",
+    "author": "Qtea",
+    "url": "https://www.flickr.com/photos/qtea/3295487005",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/32fca57f422476e1.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "32fca57f422476e1_m07j87_466c62a4.png": "Tomato",
+      "32fca57f422476e1_m07j87_d3ed5ae2.png": "Tomato",
+      "32fca57f422476e1_m07j87_6ff7bcdf.png": "Tomato",
+      "32fca57f422476e1_m07j87_fef5ff68.png": "Tomato",
+      "32fca57f422476e1_m07j87_bed41dc2.png": "Tomato",
+      "32fca57f422476e1_m07j87_a41deadd.png": "Tomato",
+      "32fca57f422476e1_m07j87_02e8da65.png": "Tomato",
+      "32fca57f422476e1_m07j87_715c16e2.png": "Tomato",
+      "32fca57f422476e1_m07j87_5b8388d0.png": "Tomato",
+      "32fca57f422476e1_m07j87_e2d842fc.png": "Tomato"
+    },
+    "split": "test"
+  },
+  {
+    "id": "2c9817c8076a3fd4",
+    "author": "Marina Aguiar",
+    "url": "https://www.flickr.com/photos/12725519@N07/8293710191",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2c9817c8076a3fd4.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2c9817c8076a3fd4_m04dr76w_e8183683.png": "Bottle",
+      "2c9817c8076a3fd4_m04dr76w_fccefec7.png": "Bottle",
+      "2c9817c8076a3fd4_m04dr76w_27e515d5.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "25fa2ca59d02cece",
+    "author": "itravelNZ\u00ae - the best smartphone travel app for New Zealand :-)",
+    "url": "https://www.flickr.com/photos/itravelnz/7667151628/",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/25fa2ca59d02cece.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "25fa2ca59d02cece_m09728_df66674b.png": "Bread",
+      "25fa2ca59d02cece_m09728_59f55e27.png": "Bread",
+      "25fa2ca59d02cece_m09728_22624b51.png": "Bread",
+      "25fa2ca59d02cece_m09728_6153dd22.png": "Bread",
+      "25fa2ca59d02cece_m09728_c6717ef9.png": "Bread",
+      "25fa2ca59d02cece_m09728_1c6ed206.png": "Bread",
+      "25fa2ca59d02cece_m09728_d6e5722f.png": "Bread",
+      "25fa2ca59d02cece_m09728_ad111d9a.png": "Bread",
+      "25fa2ca59d02cece_m09728_c3a08af1.png": "Bread"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "31d7a828a6eb7961",
+    "author": "Luiz Eduardo",
+    "url": "https://www.flickr.com/photos/leduardo/15074242461",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/31d7a828a6eb7961.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "31d7a828a6eb7961_m09728_9a718a1d.png": "Bread",
+      "31d7a828a6eb7961_m09728_750d6696.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1669e43ee806f539",
+    "author": "Marcos Andr\u00e9",
+    "url": "https://www.flickr.com/photos/marcodede/151996124",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1669e43ee806f539.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1669e43ee806f539_m04dr76w_b9c79e03.png": "Bottle"
+    },
+    "split": "val"
+  },
+  {
+    "id": "13d3f1e5893726a2",
+    "author": "Brian Cantoni",
+    "url": "https://www.flickr.com/photos/cantoni/10092428785",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/13d3f1e5893726a2.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "13d3f1e5893726a2_m04dr76w_84547749.png": "Bottle",
+      "13d3f1e5893726a2_m04dr76w_78151ad1.png": "Bottle",
+      "13d3f1e5893726a2_m04dr76w_e88e07fb.png": "Bottle"
+    },
+    "split": "test"
+  },
+  {
+    "id": "48addb7ef1c334a0",
+    "author": "the Italian voice",
+    "url": "https://www.flickr.com/photos/desiitaly/1618737502",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/48addb7ef1c334a0.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "48addb7ef1c334a0_m09728_e4633d76.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2785f823243152ab",
+    "author": "Crystal",
+    "url": "https://www.flickr.com/photos/crystalflickr/2124331629",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2785f823243152ab.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2785f823243152ab_m09728_df165199.png": "Bread",
+      "2785f823243152ab_m09728_fe8ecd02.png": "Bread",
+      "2785f823243152ab_m09728_af0a309b.png": "Bread",
+      "2785f823243152ab_m09728_69a5ffde.png": "Bread",
+      "2785f823243152ab_m09728_7ac3ffa0.png": "Bread",
+      "2785f823243152ab_m09728_1a7c701f.png": "Bread",
+      "2785f823243152ab_m09728_e6812ac1.png": "Bread",
+      "2785f823243152ab_m09728_0a85986e.png": "Bread",
+      "2785f823243152ab_m09728_f3b90367.png": "Bread",
+      "2785f823243152ab_m09728_e9c6301f.png": "Bread",
+      "2785f823243152ab_m09728_7fb4009e.png": "Bread",
+      "2785f823243152ab_m09728_d09597dd.png": "Bread",
+      "2785f823243152ab_m09728_b96bff6a.png": "Bread",
+      "2785f823243152ab_m09728_f282b670.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1dcb01866066fae0",
+    "author": "Kate Renkes",
+    "url": "https://www.flickr.com/photos/klrenkes/6480532531",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1dcb01866066fae0.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1dcb01866066fae0_m09728_64b44ca4.png": "Bread",
+      "1dcb01866066fae0_m09728_51a86e41.png": "Bread",
+      "1dcb01866066fae0_m09728_a2325c59.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "388da21a69712821",
+    "author": "Cooking etc.",
+    "url": "https://www.flickr.com/photos/cookingetc/6820945854",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/388da21a69712821.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "388da21a69712821_m09728_0a37622b.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "35ea339c169f30cf",
+    "author": "Armando Maynez",
+    "url": "https://www.flickr.com/photos/amaynez/3943164689",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/35ea339c169f30cf.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "35ea339c169f30cf_m07j87_188d5c66.png": "Tomato",
+      "35ea339c169f30cf_m07j87_d0f58367.png": "Tomato",
+      "35ea339c169f30cf_m07j87_536d5089.png": "Tomato",
+      "35ea339c169f30cf_m07j87_e974f343.png": "Tomato",
+      "35ea339c169f30cf_m07j87_0cfbe5f9.png": "Tomato",
+      "35ea339c169f30cf_m07j87_16a1162b.png": "Tomato",
+      "35ea339c169f30cf_m07j87_784bbd39.png": "Tomato",
+      "35ea339c169f30cf_m07j87_e281410d.png": "Tomato",
+      "35ea339c169f30cf_m07j87_bbc778f0.png": "Tomato"
+    },
+    "split": "val"
+  },
+  {
+    "id": "37ada962cf373ee6",
+    "author": "EvelynGiggles",
+    "url": "https://www.flickr.com/photos/evelynishere/5300332605",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/37ada962cf373ee6.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "37ada962cf373ee6_m09728_cd36c50d.png": "Bread",
+      "37ada962cf373ee6_m09728_1d6660c2.png": "Bread",
+      "37ada962cf373ee6_m09728_c404439a.png": "Bread"
+    },
+    "split": "test"
+  },
+  {
+    "id": "330b0cc5e49daac6",
+    "author": "Beau",
+    "url": "https://www.flickr.com/photos/40923085@N00/296026033",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/330b0cc5e49daac6.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "330b0cc5e49daac6_m02p5f1q_a06421c5.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "41135844340730d9",
+    "author": "Javier G\u00f3mez",
+    "url": "https://www.flickr.com/photos/chang2034/6322960457",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/41135844340730d9.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "41135844340730d9_m09728_620d0171.png": "Bread"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "139eff8e41ec7a68",
+    "author": "The Local People Photo Archive",
+    "url": "https://www.flickr.com/photos/thelocalpeople/5429477262",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/139eff8e41ec7a68.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "139eff8e41ec7a68_m07j87_0d1cbee0.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_f92c855d.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_6a28bda1.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_c0741fcc.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_2e387115.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_41d20133.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_dac3995b.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_78c3ed7e.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_a597cbe5.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_4580e6f9.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_cddd9fd3.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_25c71305.png": "Tomato",
+      "139eff8e41ec7a68_m07j87_e97a055a.png": "Tomato"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2651b2008da6d733",
+    "author": "Bart Everson",
+    "url": "https://www.flickr.com/photos/editor/6967743544",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2651b2008da6d733.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2651b2008da6d733_m09728_8115449f.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1e6efc60e52f7919",
+    "author": "Dwight Sipler",
+    "url": "https://www.flickr.com/photos/photofarmer/8596361580",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1e6efc60e52f7919.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1e6efc60e52f7919_m0cyhj__0d2fa7e3.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__68af6b53.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__d85b9617.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__b6f939b1.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__74e6d6d3.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__656006f8.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__38235f08.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__c5d52922.png": "Orange (fruit)",
+      "1e6efc60e52f7919_m0cyhj__11188788.png": "Orange (fruit)"
+    },
+    "split": "train"
+  },
+  {
+    "id": "116cb9c709ca88e7",
+    "author": "Christy",
+    "url": "https://www.flickr.com/photos/cbaugh/4568750899",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/116cb9c709ca88e7.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "116cb9c709ca88e7_m02p5f1q_573cdd30.png": "Coffee cup",
+      "116cb9c709ca88e7_m02p5f1q_0532f602.png": "Coffee cup"
+    },
+    "split": "val"
+  },
+  {
+    "id": "2d3f93fc7f01d7de",
+    "author": "Herry Lawford",
+    "url": "https://www.flickr.com/photos/herry/5970005635/",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2d3f93fc7f01d7de.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2d3f93fc7f01d7de_m07j87_c18af01d.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_a3a0d070.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_250218bc.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_5b04256e.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_c5cbf6d3.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_3d16189f.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_1309a1af.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_1b6b05b5.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_b18992ec.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_09e70432.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_3ef5094d.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_5b88c472.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_41be08ed.png": "Tomato",
+      "2d3f93fc7f01d7de_m07j87_66d1e2bb.png": "Tomato"
+    },
+    "split": "train"
+  },
+  {
+    "id": "4ce3385264cc5401",
+    "author": "Linda Hartley",
+    "url": "https://www.flickr.com/photos/lindah/18040088541",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/4ce3385264cc5401.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "4ce3385264cc5401_m09728_aa9386e9.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3ba5380490084697",
+    "author": "J B",
+    "url": "https://www.flickr.com/photos/lobsterstew/3644390118",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3ba5380490084697.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3ba5380490084697_m04dr76w_4de93841.png": "Bottle"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "460475ca9d34e13e",
+    "author": "Ayolt de Roos",
+    "url": "https://www.flickr.com/photos/ayoltderoos/9110815638",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/460475ca9d34e13e.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "460475ca9d34e13e_m02p5f1q_3082422c.png": "Coffee cup",
+      "460475ca9d34e13e_m02p5f1q_125baec1.png": "Coffee cup"
+    },
+    "split": "test"
+  },
+  {
+    "id": "29591bfd4323db02",
+    "author": "Julia Payne",
+    "url": "https://www.flickr.com/photos/jp58ws/14104575148",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/29591bfd4323db02.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "29591bfd4323db02_m07j87_498a7fe0.png": "Tomato",
+      "29591bfd4323db02_m07j87_74bf8ca0.png": "Tomato"
+    },
+    "split": "val"
+  },
+  {
+    "id": "4163d30eba358af1",
+    "author": "iMorpheus",
+    "url": "https://www.flickr.com/photos/sfj/1885201",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/4163d30eba358af1.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "4163d30eba358af1_m0cyhj__7f456ff6.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__a9edf48b.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__c40c5855.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__8508b177.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__19b88de2.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__a7727b9b.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__ad100b04.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__78985e2e.png": "Orange (fruit)",
+      "4163d30eba358af1_m0cyhj__9107ee5d.png": "Orange (fruit)"
+    },
+    "split": "test"
+  },
+  {
+    "id": "1e6104d5518cb3f9",
+    "author": "mi)",
+    "url": "https://www.flickr.com/photos/46695600@N03/6641737061",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1e6104d5518cb3f9.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1e6104d5518cb3f9_m02p5f1q_92626def.png": "Coffee cup"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "47b56f870752e1c2",
+    "author": "brokinhrt2",
+    "url": "https://www.flickr.com/photos/dq090702/2999894253",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/47b56f870752e1c2.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "47b56f870752e1c2_m04dr76w_012e587c.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2a548bd4b973dca8",
+    "author": "Darren Foreman",
+    "url": "https://www.flickr.com/photos/dsf/17041657497",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2a548bd4b973dca8.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2a548bd4b973dca8_m04dr76w_268112c0.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2e01648889a0c0ba",
+    "author": "HERBALIFE ( Independent Distributor )",
+    "url": "https://www.flickr.com/photos/goherb/8678746312",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2e01648889a0c0ba.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2e01648889a0c0ba_m09728_8cff2e9e.png": "Bread"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "3ca439fc5efa57d7",
+    "author": "Deleitando Blog",
+    "url": "https://www.flickr.com/photos/deleitando/6751443331",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3ca439fc5efa57d7.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3ca439fc5efa57d7_m09728_1285c429.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1be2707882bb962e",
+    "author": "\u304f\u30fc\u3055\u3093",
+    "url": "https://www.flickr.com/photos/ezakicoo/5976542373",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1be2707882bb962e.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1be2707882bb962e_m02p5f1q_6ff1c698.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3441585d82a2de42",
+    "author": "Alper \u00c7u\u011fun",
+    "url": "https://www.flickr.com/photos/alper/14959046062",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3441585d82a2de42.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3441585d82a2de42_m02p5f1q_93fbfafa.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1b55f9174167a8d3",
+    "author": "Rick McCharles",
+    "url": "https://www.flickr.com/photos/rickmccharles/6890960741",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1b55f9174167a8d3.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1b55f9174167a8d3_m04dr76w_6860ee04.png": "Bottle",
+      "1b55f9174167a8d3_m04dr76w_75cb76da.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "41252915ac13a574",
+    "author": "Jose Mesa",
+    "url": "https://www.flickr.com/photos/liferfe/3981432958",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/41252915ac13a574.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "41252915ac13a574_m04dr76w_36f2e9e7.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "43af5611777d4f1c",
+    "author": "redazadi",
+    "url": "https://www.flickr.com/photos/r4andred/2163980493",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/43af5611777d4f1c.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "43af5611777d4f1c_m0cyhj__986b7f8c.png": "Orange (fruit)"
+    },
+    "split": "train"
+  },
+  {
+    "id": "419d0f32d305cbd0",
+    "author": "dennis crowley",
+    "url": "https://www.flickr.com/photos/dpstyles/9329736780",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/419d0f32d305cbd0.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "419d0f32d305cbd0_m02p5f1q_fbb980fb.png": "Coffee cup",
+      "419d0f32d305cbd0_m02p5f1q_5e91c871.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2a64768abd5a9c65",
+    "author": "Tamaki Sono",
+    "url": "https://www.flickr.com/photos/tamakisono/4064376692",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2a64768abd5a9c65.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2a64768abd5a9c65_m07j87_9b71dc29.png": "Tomato",
+      "2a64768abd5a9c65_m07j87_b07a46a0.png": "Tomato",
+      "2a64768abd5a9c65_m07j87_5f089785.png": "Tomato",
+      "2a64768abd5a9c65_m07j87_f8b0292a.png": "Tomato",
+      "2a64768abd5a9c65_m07j87_4dbdbb7b.png": "Tomato",
+      "2a64768abd5a9c65_m07j87_da977f6d.png": "Tomato"
+    },
+    "split": "train"
+  },
+  {
+    "id": "13e5ad939c965e81",
+    "author": "Hiroshi Yoshinaga",
+    "url": "https://www.flickr.com/photos/parallel_yoshing/15146461435",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/13e5ad939c965e81.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "13e5ad939c965e81_m09728_61f2cca9.png": "Bread",
+      "13e5ad939c965e81_m09728_0623e409.png": "Bread",
+      "13e5ad939c965e81_m09728_076a5c56.png": "Bread",
+      "13e5ad939c965e81_m09728_f6a81c10.png": "Bread",
+      "13e5ad939c965e81_m09728_d76b4092.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1de0d03ace1248c5",
+    "author": "Sara AlMutawa",
+    "url": "https://www.flickr.com/photos/soullenses/6628688115",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1de0d03ace1248c5.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1de0d03ace1248c5_m02p5f1q_c484114d.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "155600e5f1221f8c",
+    "author": "Samantha",
+    "url": "https://www.flickr.com/photos/s-a-m/6311652316",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/155600e5f1221f8c.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "155600e5f1221f8c_m02p5f1q_ee6c31ae.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "34ca3219d7b67f16",
+    "author": "Jamie",
+    "url": "https://www.flickr.com/photos/jbcurio/5221672980",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/34ca3219d7b67f16.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "34ca3219d7b67f16_m04dr76w_4d5153a8.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3aeb54a44e1cf8d7",
+    "author": "Yvonne Esperanza",
+    "url": "https://www.flickr.com/photos/yvonsita/15940188631",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3aeb54a44e1cf8d7.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3aeb54a44e1cf8d7_m09728_cdfde6fc.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2fe4f21e409f0a56",
+    "author": "Herman Frantzen",
+    "url": "https://www.flickr.com/photos/hermanfr/5375520288",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2fe4f21e409f0a56.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2fe4f21e409f0a56_m014j1m_a6981698.png": "Apple"
+    },
+    "split": "val"
+  },
+  {
+    "id": "392c3c9f706c5bb5",
+    "author": "Olivier GENDRIN",
+    "url": "https://www.flickr.com/photos/olivier_g/8007460788",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/392c3c9f706c5bb5.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "392c3c9f706c5bb5_m04dr76w_e2ea71b4.png": "Bottle"
+    },
+    "split": "val"
+  },
+  {
+    "id": "21fc4e8315a8857b",
+    "author": "Mark Hillary",
+    "url": "https://www.flickr.com/photos/markhillary/18851118808",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/21fc4e8315a8857b.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "21fc4e8315a8857b_m09728_f79f2602.png": "Bread"
+    },
+    "split": "test"
+  },
+  {
+    "id": "152adeed60a8a967",
+    "author": "alan jones",
+    "url": "https://www.flickr.com/photos/bigyahu/15755044814",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/152adeed60a8a967.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "152adeed60a8a967_m02p5f1q_813b3af2.png": "Coffee cup"
+    },
+    "split": "val"
+  },
+  {
+    "id": "119c4ed65bb2bc24",
+    "author": "trophygeek",
+    "url": "https://www.flickr.com/photos/trophygeek/7309935684",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/119c4ed65bb2bc24.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "119c4ed65bb2bc24_m02p5f1q_cab0ca20.png": "Coffee cup"
+    },
+    "split": "test"
+  },
+  {
+    "id": "1ec9c56575adf1c5",
+    "author": "abtmeelea",
+    "url": "https://www.flickr.com/photos/aboutmeel/4203840396",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1ec9c56575adf1c5.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1ec9c56575adf1c5_m0cyhj__6be4969e.png": "Orange (fruit)",
+      "1ec9c56575adf1c5_m0cyhj__f9dbb87d.png": "Orange (fruit)",
+      "1ec9c56575adf1c5_m0cyhj__962e7581.png": "Orange (fruit)"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "29d6d8b90e19a3b6",
+    "author": "Madison Scott-Clary",
+    "url": "https://www.flickr.com/photos/ranna/319944910",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/29d6d8b90e19a3b6.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "29d6d8b90e19a3b6_m09728_4c99a1f0.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "13b6289aef7a24b7",
+    "author": "Tiago Macambira",
+    "url": "https://www.flickr.com/photos/tmacam/402761147",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/13b6289aef7a24b7.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "13b6289aef7a24b7_m04dr76w_2e3f9861.png": "Bottle"
+    },
+    "split": "test"
+  },
+  {
+    "id": "182c1f2bfa4b4280",
+    "author": "Dan_Sai",
+    "url": "https://www.flickr.com/photos/dan_sai/3462798057",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/182c1f2bfa4b4280.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "182c1f2bfa4b4280_m02p5f1q_669e78eb.png": "Coffee cup"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "2ff8bd6655f80049",
+    "author": "Eugene Kim",
+    "url": "https://www.flickr.com/photos/eekim/6374941285",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2ff8bd6655f80049.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2ff8bd6655f80049_m09728_ebe6ef4e.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1b9eb52c0e2cf93c",
+    "author": "MelvinPrice",
+    "url": "https://www.flickr.com/photos/melvinprice/2220088917",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1b9eb52c0e2cf93c.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1b9eb52c0e2cf93c_m04dr76w_47d826ad.png": "Bottle",
+      "1b9eb52c0e2cf93c_m04dr76w_31473ca2.png": "Bottle",
+      "1b9eb52c0e2cf93c_m04dr76w_2f4c0660.png": "Bottle"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "398db333224b7657",
+    "author": "Ryosuke Hosoi",
+    "url": "https://www.flickr.com/photos/rhosoi/276438292",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/398db333224b7657.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "398db333224b7657_m09728_d1404f7c.png": "Bread",
+      "398db333224b7657_m09728_b083cff6.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "10fd5df6c15ddcad",
+    "author": "Monica Arellano-Ongpin",
+    "url": "https://www.flickr.com/photos/maong/3409131686",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/10fd5df6c15ddcad.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "10fd5df6c15ddcad_m04dr76w_251d97a7.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "23c4936af39bedc9",
+    "author": "Hash Milhan",
+    "url": "https://www.flickr.com/photos/hashir/1447457395",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/23c4936af39bedc9.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "23c4936af39bedc9_m02p5f1q_dc6f26e6.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "370406d5365f1adf",
+    "author": "Justin Hall",
+    "url": "https://www.flickr.com/photos/justin/1338801154",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/370406d5365f1adf.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "370406d5365f1adf_m04dr76w_8b0d6c65.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "195157a8957c2b89",
+    "author": "Fr\u00e9d\u00e9rique Voisin-Demery",
+    "url": "https://www.flickr.com/photos/vialbost/6931480031",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/195157a8957c2b89.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "195157a8957c2b89_m0cyhj__72c17258.png": "Orange (fruit)",
+      "195157a8957c2b89_m0cyhj__a31e2516.png": "Orange (fruit)",
+      "195157a8957c2b89_m0cyhj__a81bd5a5.png": "Orange (fruit)"
+    },
+    "split": "train"
+  },
+  {
+    "id": "300deb052677b547",
+    "author": "Martin Burns",
+    "url": "https://www.flickr.com/photos/martinb/48275209",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/300deb052677b547.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "300deb052677b547_m04dr76w_d61838ee.png": "Bottle",
+      "300deb052677b547_m04dr76w_fd65b763.png": "Bottle",
+      "300deb052677b547_m04dr76w_e676934c.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "487815c82c579830",
+    "author": "Kasia",
+    "url": "https://www.flickr.com/photos/mysza/2258189812",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/487815c82c579830.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "487815c82c579830_m04dr76w_184dcbbf.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "49e6a10cc09950c8",
+    "author": "pyntofmyld",
+    "url": "https://www.flickr.com/photos/pyntofmyld/213297601",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/49e6a10cc09950c8.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "49e6a10cc09950c8_m04dr76w_b4fbf065.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "4ce448635c113f11",
+    "author": "Graham Hellewell",
+    "url": "https://www.flickr.com/photos/grahambones/3283887378",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/4ce448635c113f11.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "4ce448635c113f11_m04dr76w_f98fc9cc.png": "Bottle",
+      "4ce448635c113f11_m04dr76w_0e7fd789.png": "Bottle",
+      "4ce448635c113f11_m04dr76w_711c1beb.png": "Bottle"
+    },
+    "split": "val"
+  },
+  {
+    "id": "2fa8fbff5fa99cd0",
+    "author": "Renzelle Mae Abasolo",
+    "url": "https://www.flickr.com/photos/maehabasolo/10555648286",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2fa8fbff5fa99cd0.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2fa8fbff5fa99cd0_m09728_2630cdf7.png": "Bread",
+      "2fa8fbff5fa99cd0_m09728_e2bfec7a.png": "Bread",
+      "2fa8fbff5fa99cd0_m09728_4eb8c0e8.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "474d3e195dade8ad",
+    "author": "Dave Fayram",
+    "url": "https://www.flickr.com/photos/davefayram/4284482154",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/474d3e195dade8ad.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "474d3e195dade8ad_m04dr76w_6f14392f.png": "Bottle"
+    },
+    "split": "test"
+  },
+  {
+    "id": "2ca98d21a076b2ce",
+    "author": "dee &amp; tula monstah",
+    "url": "https://www.flickr.com/photos/deel/4233644399",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2ca98d21a076b2ce.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2ca98d21a076b2ce_m04dr76w_f6f78555.png": "Bottle"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "2db0a13fe42bd957",
+    "author": "Andreas Kontokanis",
+    "url": "https://www.flickr.com/photos/karpidis/1174135127",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2db0a13fe42bd957.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2db0a13fe42bd957_m04dr76w_3b2922c9.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "18c70e4db9166a0c",
+    "author": "whity",
+    "url": "https://www.flickr.com/photos/whitefield_d/20149116901",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/18c70e4db9166a0c.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "18c70e4db9166a0c_m09728_29b049ba.png": "Bread",
+      "18c70e4db9166a0c_m09728_bc4ca964.png": "Bread",
+      "18c70e4db9166a0c_m09728_c4975435.png": "Bread"
+    },
+    "split": "val"
+  },
+  {
+    "id": "1649aecb5b6ad8cb",
+    "author": "antony_mayfield",
+    "url": "https://www.flickr.com/photos/antonymayfield/8242327642",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1649aecb5b6ad8cb.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1649aecb5b6ad8cb_m02p5f1q_3d861e20.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "479049d8c178796a",
+    "author": "Rev Stan",
+    "url": "https://www.flickr.com/photos/revstan/7562528254",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/479049d8c178796a.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "479049d8c178796a_m09728_e9b49267.png": "Bread"
+    },
+    "split": "test"
+  },
+  {
+    "id": "189a9911f39e9afd",
+    "author": "Salvation Army USA West",
+    "url": "https://www.flickr.com/photos/tsausawest/12450871354",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/189a9911f39e9afd.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "189a9911f39e9afd_m04dr76w_3ce507f2.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "4e67aea79a236b7d",
+    "author": "Jonathan Pincas",
+    "url": "https://www.flickr.com/photos/saynototheoffice/7068663227",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/4e67aea79a236b7d.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "4e67aea79a236b7d_m0cyhj__37ab75a2.png": "Orange (fruit)",
+      "4e67aea79a236b7d_m0cyhj__486c0cdb.png": "Orange (fruit)"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "30684018da0c5afd",
+    "author": "M. Schmid",
+    "url": "https://www.flickr.com/photos/marsboot/6168759046",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/30684018da0c5afd.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "30684018da0c5afd_m02p5f1q_76d15140.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "27a69c63898c34d0",
+    "author": "William Andrus",
+    "url": "https://www.flickr.com/photos/wandrus/6118430479",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/27a69c63898c34d0.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "27a69c63898c34d0_m09728_348e7823.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "17416c467792e70f",
+    "author": "berta_pastor",
+    "url": "https://www.flickr.com/photos/60986678@N08/5551396998",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/17416c467792e70f.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "17416c467792e70f_m02p5f1q_d9d15ea4.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "19a9c18bb631cf3f",
+    "author": "Cory Sitko",
+    "url": "https://www.flickr.com/photos/csitko/20986082565",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/19a9c18bb631cf3f.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "19a9c18bb631cf3f_m04dr76w_3b84ffed.png": "Bottle",
+      "19a9c18bb631cf3f_m04dr76w_5165565d.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "16407cf2533cf584",
+    "author": "Andy Nguyen",
+    "url": "https://www.flickr.com/photos/bigburpsx3/4348296854",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/16407cf2533cf584.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "16407cf2533cf584_m04dr76w_54e589b6.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2b64b976ad4eb667",
+    "author": "Justin Kern",
+    "url": "https://www.flickr.com/photos/justin_kern/7284667796/",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2b64b976ad4eb667.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2b64b976ad4eb667_m04dr76w_d005d06f.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3ef5a2893b3df4a4",
+    "author": "Corey Taratuta",
+    "url": "https://www.flickr.com/photos/onthewhiteline/6926910141",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3ef5a2893b3df4a4.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3ef5a2893b3df4a4_m04dr76w_814b2e5d.png": "Bottle"
+    },
+    "split": "val"
+  },
+  {
+    "id": "14f3cf0bf538d81c",
+    "author": "Deeped Niclas &amp; Amanda Strandh",
+    "url": "https://www.flickr.com/photos/nslashdot/14296803258",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/14f3cf0bf538d81c.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "14f3cf0bf538d81c_m04dr76w_12810e68.png": "Bottle"
+    },
+    "split": "test"
+  },
+  {
+    "id": "183d9d5fd2379cf9",
+    "author": "Craig ONeal",
+    "url": "https://www.flickr.com/photos/craigoneal/5341019501",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/183d9d5fd2379cf9.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "183d9d5fd2379cf9_m0cyhj__46915518.png": "Orange (fruit)"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3749a24ae43d82d7",
+    "author": "Roland Tanglao",
+    "url": "https://www.flickr.com/photos/roland/11910668615",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3749a24ae43d82d7.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3749a24ae43d82d7_m09728_c53a7297.png": "Bread",
+      "3749a24ae43d82d7_m09728_97820555.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "270ce982277b7d23",
+    "author": "kellinahandbasket",
+    "url": "https://www.flickr.com/photos/kellinahandbasket/2794308382",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/270ce982277b7d23.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "270ce982277b7d23_m02p5f1q_1533fb1d.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3ecc559c0226cd9e",
+    "author": "Tatiana Duiker",
+    "url": "https://www.flickr.com/photos/97459313@N08/9305587123",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3ecc559c0226cd9e.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3ecc559c0226cd9e_m07j87_412d119d.png": "Tomato",
+      "3ecc559c0226cd9e_m07j87_9b479292.png": "Tomato",
+      "3ecc559c0226cd9e_m07j87_f2a43c86.png": "Tomato"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3a8c046b654f9027",
+    "author": "Bev Sykes",
+    "url": "https://www.flickr.com/photos/basykes/3284983800",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3a8c046b654f9027.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3a8c046b654f9027_m02p5f1q_6480a9fd.png": "Coffee cup"
+    },
+    "split": "val"
+  },
+  {
+    "id": "31f4daa0d941dcae",
+    "author": "Keisuke Mutoh",
+    "url": "https://www.flickr.com/photos/casek/15924809153",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/31f4daa0d941dcae.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "31f4daa0d941dcae_m02p5f1q_1f3a8941.png": "Coffee cup"
+    },
+    "split": "test"
+  },
+  {
+    "id": "25275432b3ec6f9b",
+    "author": "Thomas Quine",
+    "url": "https://www.flickr.com/photos/quinet/147403159",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/25275432b3ec6f9b.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "25275432b3ec6f9b_m04dr76w_2dac1dad.png": "Bottle"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "1df53f6df034ae17",
+    "author": "iamos",
+    "url": "https://www.flickr.com/photos/iamos/11034956284",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1df53f6df034ae17.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1df53f6df034ae17_m09728_11bbc66b.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "4c67d72a6508d64c",
+    "author": "Janels Katlaps",
+    "url": "https://www.flickr.com/photos/smoking2much/7248252860",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/4c67d72a6508d64c.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "4c67d72a6508d64c_m09728_45cbed18.png": "Bread"
+    },
+    "split": "val"
+  },
+  {
+    "id": "34ab650dd6093346",
+    "author": "Jon Lee Clark",
+    "url": "https://www.flickr.com/photos/jon-clark/6395167611/",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/34ab650dd6093346.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "34ab650dd6093346_m0cyhj__399c3e3f.png": "Orange (fruit)",
+      "34ab650dd6093346_m0cyhj__3c07b61e.png": "Orange (fruit)"
+    },
+    "split": "test"
+  },
+  {
+    "id": "40d86cb36246475d",
+    "author": "Boyko Blagoev",
+    "url": "https://www.flickr.com/photos/boykoblagoev/15093731916",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/40d86cb36246475d.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "40d86cb36246475d_m02p5f1q_825ccf3b.png": "Coffee cup"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "1f6886454432c317",
+    "author": "Brian Jeffery Beggerly",
+    "url": "https://www.flickr.com/photos/beggs/4040273044/",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1f6886454432c317.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1f6886454432c317_m04dr76w_d4923f7f.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "2dfd267c3b7e0492",
+    "author": "Emily C",
+    "url": "https://www.flickr.com/photos/603to212/5958244094",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2dfd267c3b7e0492.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2dfd267c3b7e0492_m09728_c982ab2a.png": "Bread"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "48cd906fad6004bf",
+    "author": "Beth",
+    "url": "https://www.flickr.com/photos/laundry/5449441677",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/48cd906fad6004bf.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "48cd906fad6004bf_m02p5f1q_ad77ef02.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "282af40d0a1bf7c8",
+    "author": "JC Awe",
+    "url": "https://www.flickr.com/photos/qqjawe/8452733327",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/282af40d0a1bf7c8.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "282af40d0a1bf7c8_m02p5f1q_f12280d7.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1fc28b889734095e",
+    "author": "Viviendo Madrid",
+    "url": "https://www.flickr.com/photos/viviendomadrid/15896010931",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1fc28b889734095e.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1fc28b889734095e_m09728_aa4e8ef4.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "21656bca9d83702f",
+    "author": "Karl Baron",
+    "url": "https://www.flickr.com/photos/kalleboo/3530157513",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/21656bca9d83702f.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "21656bca9d83702f_m04dr76w_7835665e.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "138171babca75da4",
+    "author": "Rusty Clark - On the Air M-F 8am-noon",
+    "url": "https://www.flickr.com/photos/rusty_clark/9468682078",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/138171babca75da4.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "138171babca75da4_m09728_3ac5dd5f.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "21f8c88ebe002ba4",
+    "author": "Kurman Communications, Inc.",
+    "url": "https://www.flickr.com/photos/kurmanphotos/13315723774",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/21f8c88ebe002ba4.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "21f8c88ebe002ba4_m09728_09066402.png": "Bread",
+      "21f8c88ebe002ba4_m09728_eb19a458.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "1d7929b66a611ea8",
+    "author": "&gt;littleyiye&lt;",
+    "url": "https://www.flickr.com/photos/little_yiye/6317035320",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1d7929b66a611ea8.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1d7929b66a611ea8_m02p5f1q_6f069ed6.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "105433f9d808d18e",
+    "author": "nachans",
+    "url": "https://www.flickr.com/photos/pancakeplan/5880502739",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/105433f9d808d18e.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "105433f9d808d18e_m014j1m_6b4b54d0.png": "Apple"
+    },
+    "split": "train"
+  },
+  {
+    "id": "305e993a9b8f4e3d",
+    "author": "Adam Kent",
+    "url": "https://www.flickr.com/photos/akent/15726780117",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/305e993a9b8f4e3d.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "305e993a9b8f4e3d_m02p5f1q_bc678d34.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "24766458a9f83849",
+    "author": "James Cridland",
+    "url": "https://www.flickr.com/photos/jamescridland/5545661049",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/24766458a9f83849.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "24766458a9f83849_m04dr76w_28fb73d9.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3da025c7f8fd4113",
+    "author": "raneko",
+    "url": "https://www.flickr.com/photos/raneko/5678751605",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3da025c7f8fd4113.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3da025c7f8fd4113_m09728_5913e895.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "41e2356b97f775c4",
+    "author": "Truth 4 all",
+    "url": "https://www.flickr.com/photos/45639276@N05/16689620466",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/41e2356b97f775c4.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "41e2356b97f775c4_m014j1m_908c9ee4.png": "Apple",
+      "41e2356b97f775c4_m014j1m_662796c2.png": "Apple"
+    },
+    "split": "val"
+  },
+  {
+    "id": "3e810338e95a9cee",
+    "author": "Black Zero",
+    "url": "https://www.flickr.com/photos/zillay/6633779563",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3e810338e95a9cee.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3e810338e95a9cee_m014j1m_570e1ed0.png": "Apple"
+    },
+    "split": "test"
+  },
+  {
+    "id": "19611dcf54decdef",
+    "author": "David Armano",
+    "url": "https://www.flickr.com/photos/7855449@N02/5300238652",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/19611dcf54decdef.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "19611dcf54decdef_m02p5f1q_cca331c7.png": "Coffee cup"
+    },
+    "split": "train"
+  },
+  {
+    "id": "26d71e58792aa12c",
+    "author": "Danny Armstrong",
+    "url": "https://www.flickr.com/photos/46748110@N02/6688170499",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/26d71e58792aa12c.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "26d71e58792aa12c_m04dr76w_96a7e912.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "3f68d660d5fd07e5",
+    "author": "Jess Pac",
+    "url": "https://www.flickr.com/photos/7174132@N05/3878609409",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/3f68d660d5fd07e5.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "3f68d660d5fd07e5_m04dr76w_78dac659.png": "Bottle"
+    },
+    "split": "train"
+  },
+  {
+    "id": "34aebaebe39bfaf0",
+    "author": "Carles Ca\u00f1o Valls",
+    "url": "https://www.flickr.com/photos/carlescv/6429975597",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/34aebaebe39bfaf0.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "34aebaebe39bfaf0_m02p5f1q_7a18d35a.png": "Coffee cup"
+    },
+    "split": "val"
+  },
+  {
+    "id": "1172ad179f7d27c6",
+    "author": "Stephan Ridgway",
+    "url": "https://www.flickr.com/photos/stephanridgway/2448023733",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/1172ad179f7d27c6.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "1172ad179f7d27c6_m02p5f1q_9ed8704e.png": "Coffee cup"
+    },
+    "split": "test"
+  },
+  {
+    "id": "2ff993d4c111355a",
+    "author": "Jhong Dizon",
+    "url": "https://www.flickr.com/photos/japokskee/8215077539",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/2ff993d4c111355a.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "2ff993d4c111355a_m09728_92daf181.png": "Bread"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "25d107f1590c1772",
+    "author": "Daniel Farrell",
+    "url": "https://www.flickr.com/photos/danielfarrell/4387451834",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/25d107f1590c1772.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "25d107f1590c1772_m02p5f1q_0ffb43ff.png": "Coffee cup"
+    },
+    "split": "demo"
+  },
+  {
+    "id": "288e6248dfd3a08b",
+    "author": "Joy",
+    "url": "https://www.flickr.com/photos/joyosity/15077289796",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/288e6248dfd3a08b.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "288e6248dfd3a08b_m09728_84ba96f1.png": "Bread"
+    },
+    "split": "train"
+  },
+  {
+    "id": "19dc2e2c1b730f72",
+    "author": "Helena Jacoba",
+    "url": "https://www.flickr.com/photos/69302634@N02/8442098231",
+    "photo": "https://open-images-dataset.s3.amazonaws.com/validation/19dc2e2c1b730f72.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "masks": {
+      "19dc2e2c1b730f72_m09728_8af1e661.png": "Bread"
+    },
+    "split": "train"
+  }
+]

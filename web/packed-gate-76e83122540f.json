@@ -1,0 +1,23 @@
+{
+  "pyramid": {
+    "asset": "wet-9fee0f6f8be8.bin",
+    "sha": "deb9051464d0ff85f916547de1b40f7b38b9f3df8625aa7fe9b64ee99b1ba1f7",
+    "raw": "wet-deb9051464d0.onnx",
+    "wireSha256": "9fee0f6f8be80b0136771f797c6f548ff09656615bd294d6e5554a4d2cdbf8cc",
+    "bytes": 12322501
+  },
+  "occupancy": {
+    "asset": "occupancy-e8a72316ed97.bin",
+    "sha": "3be4c36bb51d787f5565ca36c7f263bc6f36da73925c15a66e5bbd2acf885cfc",
+    "raw": "occupancy-half.onnx",
+    "wireSha256": "e8a72316ed97491f588ee6fd30fcdfc27997196cb8401bd0fc6575e0e3b1fed0",
+    "bytes": 5154515
+  },
+  "model": {
+    "asset": "model-f8b265dccee9.bin",
+    "sha": "80093b9aea606d0329c36df51faa0944c0fb536d7122a0d3bb9fa0a57a06c816",
+    "raw": "model.onnx",
+    "wireSha256": "f8b265dccee915ee722a16899a983277b39645572b88559db33348456e4b1b40",
+    "bytes": 9783117
+  }
+}

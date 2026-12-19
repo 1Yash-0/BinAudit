@@ -1,0 +1,17 @@
+#wardenBatchStatus{font-size:14px;color:var(--wl-muted);overflow-wrap:anywhere}
+#wardenBatchStatus:empty{display:none}
+#wardenWorkspace .wr-folder-connect{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+#wardenWorkspace .wr-floor-group{border-top:1px solid var(--wl-line);background:var(--wl-surface);padding:11px 14px;margin-top:18px;border-radius:5px 5px 0 0}
+#wardenWorkspace .wr-floor-group h3{margin:0 0 3px;color:var(--wl-ink);font:650 17px/1.25 'Instrument Sans',Arial,sans-serif}
+#wardenWorkspace .wr-floor-group p{margin:0;font-size:13px;color:var(--wl-muted);overflow-wrap:anywhere}
+#wardenWorkspace .wr-estimate{color:var(--wl-ink)!important;font-weight:650!important}
+#wardenWorkspace .wr-round-actions:has(#wardenBatchRun:not([hidden])) #wardenContinue{background:none!important;color:var(--wl-ink)!important;border:1px solid var(--wl-line)!important}
+#wardenWorkspace #wardenBatchRun[hidden],#wardenWorkspace #wardenStop[hidden]{display:none!important}
+
+@media(max-width:760px){
+ #wardenWorkspace:has(#readyDemo:not([hidden])) .wr-heading{padding-top:22px!important;padding-bottom:15px!important}
+ #wardenWorkspace:has(#readyDemo:not([hidden])) .wr-heading h1{max-width:none;font-size:clamp(30px,8.4vw,43px)!important}
+ #wardenWorkspace:has(#readyDemo:not([hidden])) .wr-start{padding-block:12px}
+}
+
+#report #samples[hidden]{display:none!important}

@@ -1,0 +1,18 @@
+@font-face{font-family:"Instrument Sans";src:url(./InstrumentSans.ttf) format("truetype");font-weight:400 750;font-display:swap}
+:root{--r6-side:#f7f6ef;--r6-ink:#172420;--r6-line:#c1c9bf;--r6-track:#ecefe6;--r6-active:#d9e8d7;--r6-focus:#1d5a86}
+:root[data-theme=dark]{--r6-side:#151917;--r6-ink:#f4f1e8;--r6-line:#414b44;--r6-track:#1b201d;--r6-active:#33483b;--r6-focus:#a9d7fb}
+.r6-side-shell{position:sticky;top:0;z-index:10;background:var(--r6-side);border-bottom:1px solid var(--r6-line);font-family:"Instrument Sans",Arial,sans-serif}
+.r6-side-inner{min-height:64px;width:min(1080px,90%);margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px}
+.r6-side-shell #brandHome{color:var(--r6-ink);text-decoration:none;width:max-content;display:inline-flex;min-height:44px;align-items:center}
+.r6-side-shell #brandHome strong{display:flex;align-items:center;gap:9px;font:700 22px/1 "Instrument Sans",Arial,sans-serif;letter-spacing:-.048em}
+.r6-side-shell #brandHome svg{width:29px;height:29px}
+.r6-side-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:clamp(270px,32vw,378px);background:var(--r6-track);border:1px solid var(--r6-line);border-radius:10px;padding:3px;gap:0}
+.r6-side-nav a{display:grid;place-items:center;min-height:44px;text-decoration:none;color:var(--r6-ink);font-weight:600;font-size:14px;border-radius:6px}
+.r6-side-nav a[aria-current]{background:var(--r6-active)}
+.r6-side-shell .themeToggle{position:static!important;width:44px!important;height:44px!important;margin:0!important;justify-self:end}
+.r6-side-shell :is(a,button):focus-visible{outline:2px solid var(--r6-focus)!important;outline-offset:2px}
+.r6-brief-page{font-family:"Instrument Sans",Arial,sans-serif}
+:root[data-theme=dark] .r6-brief-page{--ink:#f4f1e8;--muted:#adb9b0;--line:#414b44;--warm:#ffc29c;--surface:#202723;--link:#b5d4b6;background:#151917;color:var(--ink)}
+:root[data-theme=dark] .r6-brief-page th,:root[data-theme=dark] .r6-brief-page td{color:inherit}
+@media(max-width:760px){.r6-side-inner{grid-template-columns:1fr 44px;gap:4px 10px;padding:5px 0 8px}.r6-side-nav{grid-row:2;grid-column:1/-1;width:100%}.r6-side-shell .themeToggle{grid-row:1;grid-column:2}}
+@media print{.r6-side-shell{display:none!important}}

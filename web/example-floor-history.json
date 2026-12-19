@@ -1,0 +1,26 @@
+{
+  "scope": [
+    "B",
+    "2",
+    "Wet"
+  ],
+  "reference": "2026-12-17T12:00:00",
+  "rows": [
+    {
+      "daysBefore": 12,
+      "score": 30.4
+    },
+    {
+      "daysBefore": 9,
+      "score": 34.8
+    },
+    {
+      "daysBefore": 5,
+      "score": 11.8
+    },
+    {
+      "daysBefore": 1,
+      "score": 16.2
+    }
+  ]
+}

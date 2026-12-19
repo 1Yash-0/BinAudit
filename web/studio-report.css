@@ -1,0 +1,34 @@
+/* The complete report is laid out once at its destination width. */
+.proof-story .record-dock {
+  left:auto;
+  right:0;
+  inline-size:71%;
+  block-size:auto;
+  min-block-size:0;
+  max-block-size:none;
+  align-items:start;
+  overflow:visible;
+  opacity:var(--sheet-copy,0);
+  transform:translate(calc(7px * (1 - var(--sheet-copy,0))),-50%);
+}
+.proof-story .record-dock .mini-report,
+.proof-story .inline-ledger .mini-report {
+  min-inline-size:0;
+  overflow-wrap:anywhere;
+}
+.proof-story .record-dock .mini-report>* {
+  opacity:1;
+}
+
+.proof-story .record-handoff {
+  position:absolute;
+  top:50%;
+  left:var(--report-left,101%);
+  right:0;
+  block-size:var(--studio-report-height,0px);
+  transform:translateY(-50%);
+  background:var(--ledger);
+  opacity:calc(var(--studio-paper,0) * (1 - var(--sheet-copy,0)));
+  pointer-events:none;
+}
+

@@ -1,0 +1,56 @@
+/* Same workspace chrome in Collection, Scan, registered review, and Reports. */
+:root[data-binaudit-view=app]{--app-shell:#f7f6ef;--app-shell-line:#c1c9bf;--app-shell-text:#172420;--app-shell-muted:#53635a;--app-shell-track:#ecefe6;--app-shell-slider:#d9e8d7;--app-shell-focus:#315d46;--app-shell-height:65px;scroll-padding-top:calc(var(--app-shell-height) + 18px)}
+:root[data-binaudit-view=app][data-theme=dark]{--app-shell:#151917;--app-shell-line:#414b44;--app-shell-text:#f4f1e8;--app-shell-muted:#abb7ad;--app-shell-track:#1b201d;--app-shell-slider:#33483b;--app-shell-focus:#b5d4b6}
+body>.app-top,body[data-warden-view=home]>.app-top{
+  display:block!important;position:sticky!important;inset:0 0 auto!important;top:0!important;width:100%!important;height:auto!important;min-height:0!important;padding:0!important;margin:0!important;overflow:visible!important;box-sizing:border-box!important;
+  background:var(--app-shell)!important;color:var(--app-shell-text)!important;border:0!important;border-bottom:1px solid var(--app-shell-line)!important;z-index:20!important;box-shadow:none!important;clip-path:none!important
+}
+.app-top-inner{width:min(1080px,90%);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;min-height:64px}
+body>.app-top #brandHome{display:inline-flex;align-items:center;justify-self:start;width:max-content;min-height:44px;text-decoration:none;color:var(--app-shell-text)!important}
+body>.app-top #brandHome strong{font:700 22px/1 'Instrument Sans',Arial,sans-serif!important;letter-spacing:-.048em!important;display:flex;gap:9px;align-items:center;padding:0}
+body>.app-top #brandHome svg{width:29px;height:29px;color:var(--app-shell-focus)!important}
+body>.app-top .themeToggle{position:static!important;width:44px!important;height:44px!important;margin:0!important;justify-self:end}
+body>.app-top .app-nav,body[data-warden-view=home]>.app-top .app-nav{
+  --app-piece:calc((100% - 6px) / 3);position:relative!important;isolation:isolate;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;align-items:stretch!important;
+  box-sizing:border-box;width:clamp(270px,32vw,378px)!important;height:52px!important;max-width:100%;padding:3px!important;margin:0!important;background:var(--app-shell-track)!important;border:1px solid var(--app-shell-line)!important;border-radius:10px!important;
+}
+body>.app-top .app-nav button,body>.app-top .app-nav button[aria-current=true]{position:relative;z-index:1;display:grid!important;place-items:center;min-width:0!important;width:100%!important;height:44px!important;margin:0!important;padding:0 5px!important;white-space:nowrap;background:none!important;border:0!important;border-radius:6px!important;box-shadow:none!important;
+  color:var(--app-shell-muted)!important;font:600 14px/1.15 'Instrument Sans',Arial,sans-serif!important;letter-spacing:-.008em!important
+}
+body>.app-top .app-nav button:hover,body>.app-top .app-nav button[aria-current=true]{color:var(--app-shell-text)!important}
+body>.app-top :is(button,a):focus-visible{outline:2px solid var(--app-shell-focus)!important;outline-offset:2px}
+body>.app-top .app-nav .app-nav-glide{
+  display:block!important;position:absolute!important;left:3px!important;top:3px!important;width:var(--app-piece)!important;height:44px!important;margin:0!important;padding:0!important;pointer-events:none;z-index:0!important;
+  border-radius:6px!important;background:var(--app-shell-slider)!important;opacity:0;transform:translateX(0);transition:none!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--app-shell-focus) 18%,transparent) inset;
+}
+body>.app-top .app-nav[data-active="0"] .app-nav-glide{opacity:1;transform:translateX(0)}
+body>.app-top .app-nav[data-active="1"] .app-nav-glide{opacity:1;transform:translateX(100%)}
+body>.app-top .app-nav[data-active="2"] .app-nav-glide{opacity:1;transform:translateX(200%)}
+body>.app-top .app-nav[data-ready=true] .app-nav-glide{transition:transform .26s cubic-bezier(.26,.8,.24,1)!important}
+@media(min-width:761px){#wardenWorkspace .wr-heading{padding-top:clamp(38px,5.2vw,65px)!important}}
+@media(max-width:760px){
+  :root[data-binaudit-view=app]{--app-shell-height:112px}
+  .app-top-inner{grid-template-columns:minmax(0,1fr) 44px;gap:4px 10px;min-height:0;padding:5px 0 8px}
+  .app-top-inner .app-nav{grid-row:2;grid-column:1/-1}
+  body>.app-top .app-nav,body[data-warden-view=home]>.app-top .app-nav{width:100%!important}
+  .app-top-inner .themeToggle{grid-area:1/2}
+  #wardenWorkspace .wr-heading{padding-top:28px!important}
+}
+#wardenWorkspace .wr-secondary{display:flex;align-items:center;justify-content:space-between;gap:8px 15px;flex-wrap:wrap;border-top:1px solid var(--wl-line);padding:12px 0 0;margin-top:17px}
+#wardenWorkspace .wr-secondary button,#wardenWorkspace .wr-back{
+ color:var(--wl-muted);border:0;background:none;text-decoration:underline;text-decoration-color:var(--wl-line);text-underline-offset:4px;padding:0 6px;font-weight:650;min-height:44px
+}
+#wardenWorkspace .wr-secondary button:hover,#wardenWorkspace .wr-back:hover{color:var(--wl-ink)}
+#wardenWorkspace .wr-back{justify-self:start;margin-top:12px;padding:0 2px;text-decoration:none}
+#wardenWorkspace .wr-back:not([hidden])+.wr-heading{padding-top:10px!important}
+#wardenWorkspace .wr-start-main{grid-column:span 12}
+#wardenWorkspace #wardenPhotoGuide{margin-top:18px}
+#wardenWorkspace .wr-start{border-bottom:0}
+#wardenWorkspace [hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){body>.app-top .app-nav[data-ready=true] .app-nav-glide{transition:none!important}}
+
+.app-skip{position:fixed;top:8px;left:max(12px,5vw);z-index:1000;min-height:44px;padding:11px 15px;border:2px solid var(--app-shell-focus);border-radius:6px;background:var(--app-shell);color:var(--app-shell-text);font:650 15px/1.2 'Instrument Sans',Arial,sans-serif;text-decoration:none;transform:translateY(calc(-100% - 12px))}
+.app-skip:focus{transform:none}
+
+/* Move the selection, not the heading readers need immediately. */
+#wardenWorkspace .wr-heading{animation:none!important}

@@ -1,0 +1,322 @@
+{
+  "manifest": [
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-15_10%3A45%3A01.544198.png",
+      "split": "train",
+      "phash": "c2cd2d36b03b1b71"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-14_15%3A03%3A51.442873.png",
+      "split": "train",
+      "phash": "c3a13c3ccf1f66c0"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-13_17%3A21%3A54.913918.png",
+      "split": "train",
+      "phash": "9a92616de5879ab2"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-09_13%3A01%3A07.710463.png",
+      "split": "train",
+      "phash": "d5b44a6b08f32dc9"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-02_13%3A02%3A14.064864.png",
+      "split": "train",
+      "phash": "9c6e71b2a554a9c3"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-18_18%3A09%3A25.689654.png",
+      "split": "train",
+      "phash": "d0f02d039636cb6f"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-16_23%3A08%3A25.428187.png",
+      "split": "train",
+      "phash": "d1022ef41de9067f"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-11_18%3A03%3A58.862462.png",
+      "split": "train",
+      "phash": "cd417efa1cb93444"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-10_19%3A50%3A23.933756.png",
+      "split": "train",
+      "phash": "c5f14a3a30bd3d8c"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-08_19%3A51%3A10.376320.png",
+      "split": "train",
+      "phash": "c2602dd334cd339f"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-07_10%3A37%3A16.836330.png",
+      "split": "train",
+      "phash": "c3661c193bd076cb"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-06_15%3A36%3A57.229061.png",
+      "split": "train",
+      "phash": "c2661c1b3b9976c6"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-05_11%3A15%3A44.413191.png",
+      "split": "train",
+      "phash": "d2642f927cbd2781"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-04_13%3A51%3A27.316530.png",
+      "split": "train",
+      "phash": "da662d8d6cf8341a"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-03_14%3A08%3A51.003987.png",
+      "split": "train",
+      "phash": "94245d7dc94b665a"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-29_11%3A06%3A22.753772.png",
+      "split": "train",
+      "phash": "d9077e9df03088d3"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-28_18%3A56%3A57.811374.png",
+      "split": "train",
+      "phash": "d981769af1332c53"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-27_12%3A52%3A40.531987.png",
+      "split": "train",
+      "phash": "92856d1e7538d72a"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-26_11%3A01%3A37.880863.png",
+      "split": "train",
+      "phash": "8ca4649f69dcb361"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-25_20%3A40%3A44.866658.png",
+      "split": "train",
+      "phash": "c0f67e0d191647b3"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-24_22%3A56%3A40.433633.png",
+      "split": "train",
+      "phash": "f7dc54094d2d4a9a"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-02-23_14%3A15%3A21.722801.png",
+      "split": "train",
+      "phash": "859917c35c3817db"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-30_07%3A13%3A39.237652.png",
+      "split": "dev",
+      "phash": "99d148d81d9b563e"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-03-29_18%3A22%3A53.372544.png",
+      "split": "dev",
+      "phash": "92f76c781d99161a"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-28_14%3A08%3A45.279176.png",
+      "split": "dev",
+      "phash": "912d1c091eedae3b"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-27_14%3A07%3A01.421113.png",
+      "split": "dev",
+      "phash": "944f68a328dc6faa"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-26_18%3A26%3A43.810729.png",
+      "split": "dev",
+      "phash": "d04766980b7b6f94"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-03-25_08%3A40%3A08.084703.png",
+      "split": "dev",
+      "phash": "d51c38c908a9feb5"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-04-27_13%3A14%3A41.003684.png",
+      "split": "test",
+      "phash": "c0133f2f19f00ff1"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-04-26_18%3A29%3A16.850844.png",
+      "split": "test",
+      "phash": "c0133f2f19f00ff1"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-04-25_14%3A56%3A41.857143.png",
+      "split": "test",
+      "phash": "d0b63f4d60619bd2"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/organic/2024-04-24_20%3A14%3A57.171199.png",
+      "split": "test",
+      "phash": "d8992f6c22272eb3"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-04-23_10%3A17%3A34.174845.png",
+      "split": "test",
+      "phash": "96962d69d9b29689"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-04-22_11%3A42%3A45.932016.png",
+      "split": "test",
+      "phash": "d6962d69d9b29681"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-04-21_14%3A22%3A36.463987.png",
+      "split": "test",
+      "phash": "c4c62d69d9b19497"
+    },
+    {
+      "file": "TUW_2024-SmartTrashCan_Organic_Waste_Dataset/images/non-organic/2024-04-19_13%3A03%3A22.816367.png",
+      "split": "test",
+      "phash": "cccc3236c9d9ccc6"
+    }
+  ],
+  "choice": {
+    "epoch": 1,
+    "threshold": 0.5,
+    "dev_cost": 10.02877417437708,
+    "sha256": "be3e0dfa24831bd4ffb7295cd4106e99210645c8aa5c7adcbc4d9095a9c5af33"
+  },
+  "device": "cuda",
+  "seconds": 4.032198400003836,
+  "rows": [
+    {
+      "key": "organic-2024-04-27",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "specialist": 0.0,
+      "zero": 0.0,
+      "intersection": 0,
+      "union": 0
+    },
+    {
+      "key": "organic-2024-04-26",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "specialist": 0.0,
+      "zero": 0.0,
+      "intersection": 0,
+      "union": 0
+    },
+    {
+      "key": "organic-2024-04-25",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "specialist": 0.0,
+      "zero": 0.0,
+      "intersection": 0,
+      "union": 0
+    },
+    {
+      "key": "organic-2024-04-24",
+      "truth": 0.0,
+      "real": 0.0,
+      "mixed": 0.0,
+      "specialist": 1.1815675462780622,
+      "zero": 0.0,
+      "intersection": 0,
+      "union": 30
+    },
+    {
+      "key": "non-organic-2024-04-23",
+      "truth": 1.1601987133064346,
+      "real": 0.0,
+      "mixed": 0.0,
+      "specialist": 0.04310344827586207,
+      "zero": 0.0,
+      "intersection": 0,
+      "union": 24
+    },
+    {
+      "key": "non-organic-2024-04-22",
+      "truth": 0.9190421664424422,
+      "real": 0.0,
+      "mixed": 0.0,
+      "specialist": 0.16863406408094436,
+      "zero": 0.0,
+      "intersection": 1,
+      "union": 21
+    },
+    {
+      "key": "non-organic-2024-04-21",
+      "truth": 1.5596400927424257,
+      "real": null,
+      "mixed": null,
+      "specialist": 0.3382663847780127,
+      "zero": 0.0,
+      "intersection": 4,
+      "union": 35
+    },
+    {
+      "key": "non-organic-2024-04-19",
+      "truth": 32.505077330490934,
+      "real": 0.0,
+      "mixed": 0.0,
+      "specialist": 5.69620253164557,
+      "zero": 0.0,
+      "intersection": 92,
+      "union": 420
+    }
+  ],
+  "summary": {
+    "mixed": {
+      "contaminated": 4,
+      "flagged": 0,
+      "false_alerts": 0,
+      "n": 8,
+      "scored": 7,
+      "mae": 16.823039776279977,
+      "interval": [
+        0.22976054161061055,
+        41.823793390488916
+      ],
+      "scored_mae": 4.940616887177116,
+      "empty": 0,
+      "false_scores": 0
+    },
+    "specialist": {
+      "contaminated": 4,
+      "flagged": 4,
+      "false_alerts": 1,
+      "n": 8,
+      "scored": 8,
+      "mae": 3.884914927559989,
+      "interval": [
+        0.30534342699110323,
+        10.528262926570966
+      ],
+      "scored_mae": 3.884914927559989,
+      "empty": 0,
+      "false_scores": 0
+    },
+    "zero": {
+      "contaminated": 4,
+      "flagged": 0,
+      "false_alerts": 0,
+      "n": 8,
+      "scored": 8,
+      "mae": 4.51799478787278,
+      "interval": [
+        0.1949550115928032,
+        12.644264120495514
+      ],
+      "scored_mae": 4.51799478787278,
+      "empty": 0,
+      "false_scores": 0
+    }
+  },
+  "contaminant_iou": 0.1830188679245283
+}

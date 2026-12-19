@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="packed.json" as="fetch" crossorigin>
+<link rel="modulepreload" href="ort-wasm-simd-threaded.mjs">
+<title>BinAudit · Floor audits</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:#1b2125;background:#fafaf9;font:16px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header{width:min(1120px,92%);margin:auto}
+header,nav,.row,#settings{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{height:78px;justify-content:space-between;border-bottom:1px solid #d6d9d9}
+strong{display:flex;gap:10px;align-items:center;font-size:23px;letter-spacing:-.04em}
+svg{width:32px;height:32px}
+button,.upload,select{font:inherit;font-size:15px;font-weight:600;padding:10px 15px;min-height:44px;background:white;color:inherit;cursor:pointer;border:1px solid #ccd0d2;border-radius:8px}
+button:hover,.upload:hover,select:hover{background:#eceeee}
+button:disabled{opacity:.6;cursor:progress}
+nav{gap:4px}nav button{background:none;border-color:transparent;color:#525b62}
+button[aria-current=true]{background:#e9ebeb;color:#11171c;border-color:transparent}
+button.primary,.upload{background:#1c2328;color:white;border-color:#1c2328}
+button.primary:hover,.upload:hover{background:#394449}
+:focus-visible,.upload:focus-within{outline:3px solid #1d5fbf;outline-offset:3px}
+::selection{background:#d3e7ff}
+#settings{margin:20px 0;gap:24px;justify-content:flex-start}
+#settings label{display:flex;align-items:center;gap:8px;color:#566069;font-size:14px}
+select{padding:7px 12px;color:#191e22}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(24px,3vw,32px);font-weight:600;letter-spacing:-.04em;line-height:1.16}
+h2{font-size:22px;letter-spacing:-.025em;font-weight:600}
+.row{justify-content:space-between;margin:14px 0}
+.grid{display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(24px,5vw,72px);align-items:start;margin:24px 0}
+article{min-width:0}
+#photo,#card,#proof img{display:block;width:100%;border-radius:12px}
+#photo.edit{touch-action:none;cursor:crosshair}
+#photo{aspect-ratio:1;background:#151719}
+#viewer{position:relative}
+#origin{position:absolute;top:16px;left:16px;padding:7px 11px;background:#ffffffed;border-radius:6px;font-size:13px;font-weight:600;pointer-events:none}
+#review{padding:4px 0}
+#review .row:first-child{margin-top:0}
+#message{font-size:18px;max-width:43ch;margin:12px 0 20px}
+#tips p{display:flex;align-items:center;gap:16px;font-size:20px;font-weight:600;margin:12px 0}
+#tips canvas{width:52px;height:52px;border-radius:6px}
+small,footer,#originCaption{font-size:14px;color:#515d64}
+#number{font-size:32px;font-weight:600;letter-spacing:-.03em}
+#measure,#tools,#confirm,#trend,.note{border-top:1px solid #d6d9d9;padding-top:16px;margin-top:18px}
+#measure{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#actions button,#save{width:100%;margin-top:10px}
+#check{width:18px;height:18px;vertical-align:middle}
+input{accent-color:#1d5fbf}
+input[type=file]{position:absolute;opacity:0;width:1px}
+#compare{width:100%}
+#wipe{display:block;margin-top:10px;font-size:14px;color:#434d53}
+#trend div{padding:12px 0;border-bottom:1px solid #ddd}
+#proof{padding:36px 0}
+#proof h2{margin:28px 0 10px}
+#proof p,#report p{margin:14px 0;max-width:74ch}
+#proof .grid{grid-template-columns:1fr 1fr;gap:20px}
+#proof .grid h2{margin:0 0 10px}
+#proof label{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+#proof article{padding:18px 0;border-top:1px solid #d6d9d9}
+#proof table{border-collapse:collapse;width:100%;text-align:right}
+th,td{padding:12px 4px;border-bottom:1px solid #dadcdd}
+th:first-child,td:first-child{text-align:left}
+#proof select{max-width:100%}
+footer{border-top:1px solid #d6d9d9;padding:20px 0 40px}
+a{color:#1456a4;text-underline-offset:3px}
+summary{cursor:pointer;margin-bottom:10px}
+.note{color:#515d64;font-size:14px}
+#guide{border-left:3px solid #e86929;padding-left:14px;margin:16px 0}
+#guide b{display:block;margin-bottom:5px}
+#guide p{font-size:15px}
+#reading{display:block;margin-top:12px}
+#reading:empty{display:none}
+#tools select{max-width:100%}
+@media(max-width:760px){
+main,header{width:calc(100% - 40px)}header{height:auto;padding:14px 0;gap:8px}nav{width:100%;justify-content:space-between}
+nav button{font-size:14px;padding:8px}
+.grid,#proof .grid{grid-template-columns:1fr;gap:14px;margin:16px 0}
+#settings{gap:8px;margin:14px 0}
+#settings label{display:grid;gap:4px;flex:1}
+select,button,.upload{padding:9px;font-size:14px}
+#settings select{width:100%;padding:6px}#settings label:last-child{flex:1.5}
+#proof table{font-size:13px}#proof{padding:22px 0}
+#review{padding-bottom:20px}.row{gap:8px}
+}
+
+#gallery{padding:28px 0}
+#gallery p{max-width:78ch;margin:10px 0}
+#gallery .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:24px 0}
+#gallery label{display:grid;gap:6px;font-size:14px}
+#gallery select{max-width:100%}
+#gallery .tools label{flex:1;min-width:145px}
+#gallery figure{margin:0;min-width:0}
+#gallery .frames{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+.frames div{aspect-ratio:1;overflow:hidden;border-radius:8px;background:#dedfda}
+.frames img{width:600%;max-width:none;display:block}
+.frames figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;font-weight:600;gap:4px;margin-bottom:6px}
+#gallery article{border-top:1px solid #c8cdcc;padding:20px 0}
+#gallery .status{font-size:15px;color:#404a51}
+#gallery .row{margin:0}
+#gallery h2{font-size:18px}
+#gallery .pager{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+#gallery article button{font-size:14px}
+#preview{padding:14px;border:0;border-radius:12px;width:min(94vw,820px)}
+#preview::backdrop{background:#111a}
+#preview .frames{grid-template-columns:1fr}
+#preview div.frame{max-width:72vh;margin:auto}
+@media(max-width:760px){
+#gallery .frames{grid-template-columns:1fr 1fr}
+#gallery .frames figcaption{font-size:13px}
+#gallery .tools label{min-width:135px}
+nav button{font-size:13px;padding:5px}
+#gallery .row{gap:3px}
+}
+
+:root{--ink:#102e28;--line:#d4ded8;--accent:#00674e}
+body{color:var(--ink);background:#f4f6f3;font-family:"Segoe UI",system-ui,sans-serif}
+main,header{width:min(1184px,92%)}
+header{height:72px;border:0;position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 0 0 100vmax white;clip-path:inset(0 -100vmax)}
+strong svg{color:var(--accent)}
+nav{height:100%;gap:16px}nav button,nav button[aria-current=true]{background:none;border:0;border-radius:0;height:100%;color:#51655e;padding:0 12px}
+nav button[aria-current=true]{box-shadow:inset 0 -3px var(--accent);color:var(--accent)}
+nav button:hover{color:var(--accent);background:#eff6f2}
+#settings{padding:10px 0;border-bottom:1px solid var(--line);gap:22px;margin:8px 0 18px}
+#settings select{min-height:38px;border:1px solid var(--line);border-radius:7px}
+#settings:after{content:"On-device processing";margin-left:auto;color:#486459;font-size:14px}
+#scan>.grid{grid-template-columns:1.08fr 1fr;gap:36px;margin:18px 0 28px}
+#review,#report article{padding:26px 28px;background:white;border:1px solid var(--line);border-radius:16px}
+h1{letter-spacing:-.035em;font-weight:650}h2{font-size:21px}
+button,select,.upload{color:var(--ink);border-color:var(--line);transition:background .16s ease}
+button.primary,#save{background:var(--accent);border-color:var(--accent);color:white}
+button.primary:hover,#save:hover{background:#004d3a}
+.upload{background:white;color:var(--accent);border-color:#97b8ad}
+.upload:hover{background:#e5f1eb}
+#viewer{overflow:hidden;border-radius:16px}
+#origin{border-radius:6px;background:#102e28e6;color:white}
+#guide{padding:14px 16px;background:#fff5e8;border-left:3px solid #d96623;border-radius:0 9px 9px 0;color:#69340e}
+#guide p{margin-top:6px;font-size:14px}
+#measure{margin:22px 0 4px;padding:16px 0 0;border-color:var(--line);font-weight:600}
+#number{font-size:36px;color:#a44110}
+#actions button{min-height:48px}
+#tools{background:#f1f6f3;padding:14px;border-radius:10px;border:0}
+#gallery .frames div,#proof img{background:#e3eae5}
+#gallery .tools{border-bottom:1px solid var(--line);padding-bottom:18px}
+#gallery .tools select{max-width:100%;width:100%}
+#proof h2{max-width:760px}
+#proof p{line-height:1.7}
+#proof table{background:white}
+#proof td,#proof th{padding:12px}
+#proof th{color:#476158}
+#report{padding-top:6px}
+#report .grid{gap:28px}
+#report #card{max-width:480px}
+#trend{max-height:320px;overflow:auto}
+#trend div{padding:12px 0}
+#scan,#report,#proof,#gallery{animation:appear .22s ease-out}
+@keyframes appear{from{opacity:.65;transform:translateY(4px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:850px){#settings:after{display:none}#review,#report article{padding:18px}#scan>.grid{gap:16px}nav{gap:4px}}
+@media(max-width:760px){header{height:auto;padding:12px 0 0;gap:6px}nav{height:46px;gap:0}nav button,nav button[aria-current=true]{padding:0 5px;font-size:13px}
+#scan>.grid{grid-template-columns:1fr}#settings{gap:6px;margin-top:4px}#originCaption{font-size:12px}#proof td,#proof th{padding:7px 3px}#settings select{min-width:0}#settings label{min-width:0}#gallery select{font-size:13px}#review{padding:16px}}
+</style><link rel="stylesheet" href="workspace.css"><link rel="stylesheet" href="field.css"></head>
+<body><header><strong><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8M10 10h12l-1 13H11ZM8 10h16M13 6h6"/></svg>BinAudit</strong>
+<nav><button aria-current="true" id="scanTab"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></svg>Inspect</button><button id="floorTab"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4h16v16ZM8 16v-3m4 3V8m4 8v-5"/></svg>Floor report</button><button id="proofTab"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4v5q-1 6-9 10-8-4-9-10V7zM8 12l3 3 5-6"/></svg>Evidence</button><button id="galleryTab"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3zM3 16l6-6 6 6 3-3 3 3M16 8h1"/></svg>Gallery</button></nav><aside><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h14v11H5zM8 10V7a4 4 0 018 0v3"/></svg><div>On device<small>Photos stay on this device</small></div></aside></header>
+<main><div id="settings" class="row"><label>Block<select id="block"><option>A</option><option>B</option></select></label>
+<label>Floor<select id="floor"><option>2</option><option>1</option><option>3</option></select></label>
+<label>Stream<select id="bin"><option>Dry</option><option>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
+<section id="scan">
+<div class="row"><h1>Bin inspection</h1><div class="capture"><label class="camera">Camera<input id="camera" type="file" accept="image/*" capture="environment"></label><label class="upload"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Upload photo<input id="file" type="file" accept="image/*"></label></div></div>
+<div class="grid"><article id="plate">
+<div class="folio">Photo<span id="origin">Loading photo…</span></div><div id="viewer"><canvas id="photo" width="640" height="640" aria-label="Bin photo with editable waste masks"></canvas></div>
+<div id="wipe" hidden><button type="button" id="maskSwitch" role="switch" aria-checked="true">Mask<i></i></button><span>Original</span><span>Overlay</span><input aria-label="Overlay coverage" type="range" min="0" max="100" value="100" id="compare"></div>
+<div id="tools" hidden>
+<div class="row"><select id="brush" aria-label="Paint region"><option>Correct stream</option><option>Misplaced</option><option>Erase</option></select><button id="undo">Undo</button><button id="reset">Clear</button><button id="done">Done</button></div></div>
+<div class="row sources"><button id="realSample"><img alt="" src="field.png">Real bin</button><button id="next"><img alt="" src="sample0.jpg">Synthetic bin</button></div>
+<small id="originCaption">Crop · <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+</article>
+<article id="review"><div id="pick"><div class="folio">Photo</div><button id="dropPhoto" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2zM3 17l5-5 4 4 4-5 5 6"/><circle cx="9" cy="9" r="1.5"/></svg><span>Drop a photo or <u>browse</u></span></button></div><div class="folio">Bin details</div><div id="locationSlot"></div><div class="row folio"><h2>Review</h2><button hidden id="language" aria-label="Switch correction language">हिन्दी</button></div>
+<div id="guide" hidden><b>Move the wrapper to Dry.</b></div>
+<div id="tips"></div><div id="message" role="status"></div>
+<div id="actions"><small id="traffic" hidden></small><button id="run" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M4 12h16"/></svg><span id="runLabel">Scan photo</span><span id="scanStage" hidden></span></button><details id="moreScans" hidden><summary>Other scans</summary><button id="wetRun" hidden>General scan</button><button id="material" hidden>Identify one item</button></details></div>
+<output id="reading"></output>
+<div id="measure"><span>Misplaced area</span><div id="number">—</div></div>
+<div id="benchmark" hidden>Human estimate <b>32.5%</b></div><div id="distribution" hidden><div></div></div><div class="legend"><span>Misplaced</span><span>Correct stream</span></div>
+<div class="row"><button id="edit">Edit mask</button><button id="empty">Skip bin</button></div>
+<div id="confirm" hidden><label><input id="check" type="checkbox"> Mask checked</label><button id="save" class="primary">Save scan</button></div>
+<details class="note"><summary>Scan tips</summary><p>Shoot from above. Keep waste in frame. Skip empty bins.</p>
+<small>Orange = misplaced. Green = correct.</small></details>
+</article></div></section>
+<section id="report" hidden><h1>Weekly floor report</h1><div id="reportSlot"></div><div class="grid"><article>
+<div class="row"><button id="samples">Sample history</button><button id="personal">My scans</button></div>
+<p id="summary"></p><div id="trend"></div><button class="primary" id="download">Download report PNG</button>
+</article>
+<canvas id="card" width="1080" height="1350"></canvas></div></section>
+<section id="gallery" hidden>
+<div class="galleryTitle"><h1>Compare masks</h1>
+<div class="find"><button id="openSearch" aria-label="Search photos" aria-expanded="false" aria-controls="query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><input type="search" hidden id="query" aria-label="Search by date or result" placeholder="Date or result"></div>
+<button id="onlySaved" aria-pressed="false">Saved <span>0</span></button></div>
+<div class="legend"><span>Misplaced</span><span>Organic</span></div>
+<div class="tools">
+<label>Photos<select id="cohort"><option value="fresh">24 recent</option><option value="replay">53 earlier</option><option value="all">All 77</option></select></label>
+<label>Compare<select id="pair"><option value="candidate,mirror">Single vs two passes</option><option value="current,candidate">Previous vs single pass</option><option value="original,current">Original vs previous</option><option value="original,candidate">Original vs single pass</option></select></label>
+<label>Result<select id="outcome"><option>All</option><option>Better</option><option>Worse</option><option>Tie</option><option>Empty</option><option>Paused</option></select></label>
+<div class="sort">Sort by<button id="sortButton" aria-expanded="false" aria-controls="sortList">Date</button><div id="sortList" hidden></div></div>
+<label hidden>Order<select id="order"><option>Date</option><option>Biggest gain</option><option>Biggest loss</option></select></label>
+</div>
+<div class="row"><b id="total" role="status">Loading photos…</b><button id="resetGallery">Reset filters</button></div>
+<small id="scope" hidden></small>
+<div id="cases"></div>
+<div class="pager"><button id="prev">Previous</button><span id="position"></span><button id="forward">Next</button></div>
+<p><small>Photos and masks by <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal, TU Wien</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Cropped and overlaid · <a href="gallery.json">Raw results</a></small></p>
+<dialog id="preview"><div class="row"><h2 id="caption" aria-live="polite"></h2><button id="close">Close</button></div><div class="frames"><div class="frame"><img id="large" alt=""></div></div><div class="row"><button id="backView">← Previous view</button><button id="nextView">Next view →</button></div></dialog>
+</section>
+<section id="proof"  hidden><h1>Evidence</h1>
+<article class="findings"><h2>Wet bins · 24 photos</h2>
+<div class="figures"><div><b>3.81 → 3.63</b>Area error (pp)</div><div><b>89.13 → 89.27%</b>Organic mask overlap</div></div>
+<small>Single vs two passes · One household</small>
+<button onclick="document.getElementById('galleryTab').click()">Compare photos →</button></article>
+<article class="findings"><h2>Empty check · 74 photos</h2>
+<div class="figures"><div><b>22 / 22</b>Empty bins paused</div><div><b>26 / 52</b>Occupied bins also paused</div></div>
+<p><a href="https://huggingface.co/datasets/akirsch1/waste-bin-dataset">Kirsch &amp; Rexilius</a> · Independent photos</p>
+<small>Independent camera data · Location unverified · Fill labels only</small></article>
+<details><summary>Packaging · Germany</summary><article><h2>Packaging from Iserlohn, Germany</h2>
+<p>On 84 of 88 test frames from <a href="https://fordatis.fraunhofer.de/handle/fordatis/463.2">Fraunhofer PackWISE v2</a>, the single pass found 58.5% of marked packaging pixels. Two passes found 58.1%. Four frames lacked eligible pixels. These masks show conveyor waste from a German plant. They cannot establish bin accuracy.</p>
+<a href="results/packwise.json">Per-frame results</a></article></details>
+<details><summary>Training decisions and earlier empty-bin checks</summary>
+<p>We kept the household weights. Adding West Bengal training data raised dry pixel recall on DWSD but reduced organic recall on ReciclAI from 74.4% to 54.7%. With the household weights, two passes reached 74.7% on that same organic task. <a href="results/mirror_transfer.json">Two-pass results</a></p>
+<p>We selected the empty-bin threshold after reviewing seven empty and 71 occupied photos. It paused all seven empties and nine occupied bins. Six of those empty photos appear in Gallery. The independent test above used the same threshold.</p></details>
+<details><summary>Earlier segmentation results</summary><h2>Single pass · 24 previously unseen photos</h2>
+<p>On 16 contaminated and eight clean photos, mean error fell from 6.61 to 3.81 percentage points. Pooled contaminant overlap rose from 62.6% to 71.1%. The single pass was closer on 18 photos. These are captures from the same household and camera on held-out dates. Eight similar captures were excluded. There were no new empty controls.</p>
+<button id="seeGallery">Compare all photos</button>
+<h2>Collection trucks · independent source</h2><p id="truckResult">On 557 eligible frames from the <a href="https://zenodo.org/records/8248169">Remondis validation folder</a>, the strongest contamination prediction landed inside an annotated plastic-bag box in 28.7% of frames, up from 19.2%. The center pixel scored 14.0%. Seven more frames had no box inside the crop. Video frames can repeat the same scene. <a href="truck.json">Frame results</a> test bag location only. They cannot measure waste area.</p>
+<h2>Original vs previous · 53 earlier photos</h2>
+<p>We added 36 real mixed-waste photos from training dates and fine-tuned the segmentation network. The same 47 nonempty photos and six empty controls were kept out of training. All came from one household. These dates were used in earlier evaluations.</p>
+<img src="comparison.png" alt="April 19 packaging masks. Original model 5.7%, updated model 30.8%, human annotation 32.5%."/>
+<table><thead><tr><th>Measure</th><th>Before</th><th>After</th></tr></thead><tbody>
+<tr><td>Mean error on 47 nonempty bins</td><td>14.18 pp</td><td>4.99 pp</td></tr>
+<tr><td>Contaminant overlap (IoU)</td><td>8.0%</td><td>48.5%</td></tr>
+<tr><td>Background marked as waste</td><td>10.4%</td><td>5.0%</td></tr>
+<tr><td>Empty bins scored in error</td><td>6/6</td><td>6/6</td></tr>
+</tbody></table>
+<p>Area error is in percentage points. Overlap and background rates pool pixels across all 53 photos. Empty bins require manual review. <a href="refined.json">Per-photo results and splits</a></p>
+</details><details id="itemEvidence"><summary>Single items · 1,292 photos</summary><h2>Wollongong, Australia · single-item identification</h2>
+<p>Can the model distinguish food from dry material? We tested the first three complete classes from <a href="https://archive.ics.uci.edu/dataset/908/realwaste">RealWaste</a> at Whyte’s Gully. The new classifier learned from 70 Open Images photos. We chose settings on 15 other photos. The earlier wet model had already been checked on this Australian set, so this comparison is exploratory.</p>
+<table><thead><tr><th>Material</th><th>Correct</th><th>Photos</th><th>Accuracy</th></tr></thead><tbody id="materials"></tbody></table>
+<p>FP16 weights. Each photo gets one food or dry label. Scores use ONNX Runtime on CPU with fixed resizing. Browser resizing can change predictions. This test cannot measure the contaminated area inside a bin.</p>
+</details><details id="oldEvidence"><summary>Previous models and masks</summary><h2>Previous wet model · 19 contaminated dates</h2><p id="challenge"></p>
+<p><a href="challenge.json">Date-level results</a> · <a href="results/material-half.json">Material results</a></p>
+<p>One household in the TU Wien study. Each date appears once. The camera stayed fixed and the family added some contaminants deliberately. These results cannot establish accuracy in hostels.</p>
+<article><h2>Previous wet model · April subset</h2><p id="wetStats"></p>
+<label>April holdout<select id="april"></select></label>
+<div class="grid"><figure><h2 id="truthLabel"></h2><img id="truthView" alt="Human reference crop"></figure><figure><h2 id="wetLabel"></h2><img id="wetView" alt="Wet-only prediction"></figure></div>
+<p>Orange marks non-organic waste. Green marks organic waste. A flag means any predicted orange area, even one pixel. These comparisons use fixed crops. Uploading the eight original photos in Chrome gave 3.94 percentage points of mean error after browser resizing. The model can flag a bin and still highlight the wrong object.</p>
+<a href="specialist.json">Download April results</a></article>
+<h2>Original scanner · separate 26-photo test</h2><div class="grid"><article id="mixed"></article><article id="real"></article></div>
+<p id="zero"></p><label>Compare a held-out photo<select id="case"></select></label>
+<div class="grid"><figure><h2 id="referenceTitle"></h2><img id="reference" alt="Human annotation"></figure><figure><h2 id="predictionTitle"></h2><img id="prediction" alt="Model prediction"></figure></div>
+<p>Orange marks non-organic waste. Green marks organic waste. Both views use the same square crop. A missed nonempty bin costs 100 percentage points. Intervals resample dates within this household.</p>
+<small>Cropped overlays from <a href="https://doi.org/10.48436/27k90-dvw73">Florian Wolling and Gabor Pal, TU Wien</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="wet.json">Download measurements</a></small>
+</details><details><summary>Synthetic tests</summary><p id="sim"></p></details><footer><details><summary>How reliable is this estimate?</summary><p id="evidence"></p><p>The model divides misplaced mask area by all detected area. Scores describe the visible surface. Weekly averages weight each saved scan equally.</p></details>
+<a href="https://huggingface.co/spaces/Neur0n1/binaudit-hosting/tree/main">Source, model and photo credits</a> · AGPL-3.0</footer></section></main>
+<script src="ort.wasm.min.js"></script><script src="audit.js"></script><script src="gallery.js"></script><script src="interactions.js"></script></body></html>
