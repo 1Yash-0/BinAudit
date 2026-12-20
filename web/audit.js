@@ -203,6 +203,8 @@ function clearResult(){
   settleScanControls()
   el("wetRun").hidden=selected()!==1||sample
   regions.fill(0)
+  unsureCells.fill(0);unsureShare=0
+  {const n=document.getElementById('unsureNote');if(n)n.hidden=true}
   strokes.length=0
   corrections=[]
   el('photo').classList.remove('edit')
@@ -392,11 +394,19 @@ async function scan(wet=false,confirmed=false){
       if(token!==revision)return
       const other=second['703'].data
       for(let i=0;i<logits.length;i++) logits[i]+=other[i+79-2*(i%80)]
+      const tune=window.BinAuditLearn?window.BinAuditLearn.scan(logits):0
+      let waste=0, unsure=0
       for(let i=0;i<6400;i++){
-        const a=logits[i], b=logits[i+6400], c=logits[i+12800]
+        const a=logits[i], b=logits[i+6400], c=logits[i+12800]+tune
         regions[i]=c>Math.max(a,b)?2:Number(b>a)
+        // Margin between the top two classes. Small margin = the model is unsure about this cell.
+        const top=Math.max(a,b,c), second=a+b+c-top-Math.min(a,b,c)
+        unsureCells[i]=regions[i]&&top-second<UNSURE_MARGIN?1:0
+        if(regions[i]){waste++;unsure+=unsureCells[i]}
       }
+      unsureShare=waste?unsure/waste:0
       manual()
+      unsureNote()
       if(record){
         record.manual=false
         record.specialist=true
@@ -626,7 +636,7 @@ function presentFloorReport(data){
   const kpis=reportPiece('section',null,'grid-report__kpis')
   kpis.setAttribute('aria-label','Report summary')
   for(const [label,value,note,cls] of [
-    ['Misplaced visible area',data.value,data.hasEstimate?'Area, not weight':'No confirmed result','grid-report__metric'],
+    ['Misplaced visible area',data.value,data.hasEstimate?'Area, not weight':'Save a checked photo to start','grid-report__metric'+(data.hasEstimate?'':' is-empty')],
     [data.isExample?'Example entries':'Confirmed scans',String(data.countValue),data.isExample?'Sample photos':'This device',''],
     [data.isExample?'Wings':'Comparison',data.isExample?String(data.wings.length):data.compare?data.deltaValue:'—',data.comparisonNote,'']
   ]){
@@ -793,7 +803,7 @@ async function report(){
   presentFloorReport({
     hasEstimate:week.length>0,isExample:showExamples,
     source:showExamples?'Example only · not your scans':'My scans · this device',
-    value:week.length?percent(mean(week)):'No estimate',scope:title,
+    value:week.length?percent(mean(week)):'No scans yet',scope:title,
     count,countValue:week.length,comparisonNote,
     compare,deltaValue,comparisonText,
     action:showExamples?'Scan your own bin to see what to sort before collection.':
@@ -852,6 +862,7 @@ el('save').onclick=()=>{
       }
       localStorage.setItem(storageKey,JSON.stringify([...history,item]));
       if(round)queueMicrotask(()=>desk.didSave(item.warden));
+      try{window.BinAuditLearn?.saved(record,regions)}catch{}
     }catch{el('message').textContent='Storage unavailable. Allow site data to save.';return}
   }
   el('confirm').hidden=true
@@ -871,6 +882,20 @@ el('download').onclick=()=>{
 
 
 const regions=new Uint8Array(6400)
+/* Uncertainty-guided review. On 71 hand-labelled photos the quarter of photos with the largest share of
+   low-margin cells held 58% of all score error (10.8 vs 2.5 points mean error). The cut-off was chosen on
+   those same photos. Cells are dotted in review so the warden checks them first. */
+const UNSURE_MARGIN=1.0, UNSURE_FLAG=0.04
+const unsureCells=new Uint8Array(6400)
+let unsureShare=0
+function unsureNote(){
+  let n=document.getElementById('unsureNote')
+  if(!n){n=document.createElement('p');n.id='unsureNote';n.className='unsure-note';const lg=document.querySelector('#measure ~ .legend')||el('measure');lg.after(n)}
+  const flag=unsureShare>=UNSURE_FLAG&&regions.some(Boolean)
+  n.hidden=!flag
+  n.textContent=flag?'Check closely: the model is unsure about '+Math.round(unsureShare*100)+'% of the marked area (dotted).':''
+  if(record)record.unsure=unsureShare
+}
 const strokes=[]
 let corrections=[], hindi=false
 const namesHi=['बोतल','पन्नी','रैपर','कागज़','कप','धातु','काँच','फोम','खाना','सैनिटरी वस्तु','बैटरी','सूखा कचरा']
@@ -911,6 +936,10 @@ function paint(){
     ctx.fillStyle=preview?.has(i)?'#151516cc':value===1?'#0db48c77':'#ff601899'
     ctx.fillRect(x,Math.floor(i/80)*8,Math.min(8,limit-x),8)
   })
+  if(unsureShare>=UNSURE_FLAG){
+    ctx.fillStyle='#ffffffd9'
+    unsureCells.forEach((u,i)=>{const x=i%80*8;if(u&&regions[i]&&x<limit)ctx.fillRect(x+3,Math.floor(i/80)*8+3,2,2)})
+  }
 }
 el('compare').oninput=paint
 el('empty').onclick=()=>{

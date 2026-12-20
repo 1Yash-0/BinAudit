@@ -185,13 +185,20 @@
     for (const [value, text] of [['en','English'],['hi','\u0939\u093f\u0928\u094d\u0926\u0940']]) {
       const option = create('option', text);option.value = value;lang.append(option);
     }
-    const shareNote = create('p', 'WhatsApp opens with this draft. You choose the group and press send.', 'wing-message-help');
-    controls.append(copy,whatsapp,lang,close);
+    const email = create('a', 'Send by email', 'wing-email');
+    const shareNote = create('p', 'WhatsApp or your email app opens with this draft. You choose who gets it and press send.', 'wing-message-help');
+    lang.value = 'en';
+    controls.append(copy,whatsapp,email,close);
     let current = null;
     function syncShare() {
       const text = field.value.trim();
       if (text) {whatsapp.href = 'https://wa.me/?text=' + encodeURIComponent(text);whatsapp.removeAttribute('aria-disabled');whatsapp.tabIndex = 0;}
       else {whatsapp.removeAttribute('href');whatsapp.setAttribute('aria-disabled','true');whatsapp.tabIndex = -1;}
+      if (text) {
+        const subject = 'Waste sorting reminder' + (current ? ': ' + label(current.name) : '');
+        email.href = 'mailto:?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+        email.removeAttribute('aria-disabled');email.tabIndex = 0;
+      } else {email.removeAttribute('href');email.setAttribute('aria-disabled','true');email.tabIndex = -1;}
     }
     function messageText(group, bin, language) {
       const wing = label(group.name), block = label(bin.block), floor = label(bin.floor);
@@ -259,6 +266,12 @@
     lang.addEventListener('change',() => {
       if (!current || !selected) return;
       field.value = messageText(current, selected, lang.value);copy.disabled = !field.value.trim();syncShare();status.textContent = '';
+    });
+    email.addEventListener('click',event => {
+      if (!selected || !field.value.trim() || !stillVerified(selected)) {
+        event.preventDefault();status.textContent = 'This review changed. Reopen the report before sharing.';return;
+      }
+      status.textContent = 'Your email app opened with the draft. Nothing is sent until you press send there.';
     });
     whatsapp.addEventListener('click',event => {
       if (!selected || !field.value.trim() || !stillVerified(selected)) {

@@ -208,6 +208,7 @@ function render(){
    const info=node('div',null,'wr-info');
    info.append(node('strong',r.file.name),...(r.station&&group.g.key!=='~'?[node('small',r.station.code,'wr-filename')]:[]));
    if(r.status==='estimated'&&Number.isFinite(r.estimate))info.append(node('small',percent(r.estimate)+' of visible waste marked misplaced','wr-estimate'));
+   if(r.status==='estimated'&&r.unsure>=0.04)info.append(node('small','Check first: the model is unsure about parts of this photo','wr-unsure'));
    if(r.message)info.append(node('small',r.message));
    line.append(info,node('span',states[r.status]||r.status,'wr-pill'));
    const acts=node('div',null,'wr-actions');line.append(acts);
@@ -303,7 +304,7 @@ async function runBatch(){
     try{
      if(!model){stage('Starting the local scanner');model=await engine();}
      const out=await model.run(r.file,r.station,stage);
-     r.status=out.kind;r.inReviewCount=canReview(r);r.estimate=out.kind==='estimated'?out.score:null;r.message=out.note||'';
+     r.status=out.kind;r.inReviewCount=canReview(r);r.estimate=out.kind==='estimated'?out.score:null;r.unsure=out.unsure||0;r.message=out.note||'';
     }catch(e){r.status='error';r.message=e?.message||'This photo could not be scanned.';}
     render();
    }

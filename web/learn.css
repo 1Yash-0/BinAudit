@@ -1,0 +1,9 @@
+/* Learning panel shown in the collection summary: a quiet record, not a callout. */
+.learn-panel{margin-top:18px;padding:16px 0 0;border-top:1px solid var(--wl-line,#d6d2c8)}
+.learn-panel h3{margin:0 0 6px;font-size:1rem;font-weight:680;letter-spacing:-.01em}
+.learn-panel .learn-line{margin:0;font-weight:600}
+.learn-panel .learn-sub{margin:4px 0 12px;color:var(--wl-muted,#5b6159)}
+.learn-panel .learn-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.learn-panel .learn-actions label{display:flex;flex-direction:row;gap:8px;align-items:center;font-size:.95rem;white-space:nowrap}
+.learn-panel .learn-actions input[type=checkbox]{width:auto;margin:0}
+.learn-panel button{padding:8px 14px;border-radius:8px}

@@ -1,0 +1,88 @@
+/* BinAudit design layer: one palette, one type scale.
+   Green = food / go. Orange = waste in the wrong bin. Nothing else is coloured. */
+:root{
+  --ba-paper:#f5f2ea; --ba-panel:#fffdf8; --ba-ink:#17201b; --ba-muted:#59615b; --ba-line:#d9d3c6;
+  --ba-go:#1f5a43; --ba-go-hover:#174734; --ba-food:#22805f; --ba-wrong:#a9441a; --ba-warn:#a5660a;
+  --ba-focus:#1f5a43;
+}
+:root[data-theme=dark]{
+  --ba-paper:#121614; --ba-panel:#1a1f1c; --ba-ink:#ecebe5; --ba-muted:#a9b0a9; --ba-line:#323a35;
+  --ba-go:#7fd1a8; --ba-go-hover:#9be0bd; --ba-food:#5fc59b; --ba-wrong:#ff8a5c; --ba-warn:#f0b357;
+  --ba-focus:#9be0bd;
+}
+body{font-size:17px}
+body{font-family:"Instrument Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:color-mix(in srgb,var(--ba-go) 24%,transparent);color:inherit}
+html{scrollbar-color:var(--ba-line) transparent;caret-color:var(--ba-go)}
+:focus-visible{outline:3px solid var(--ba-focus)!important;outline-offset:3px!important}
+
+/* Header and navigation: plain tabs with a clear underline for where you are */
+body>.app-top{border-bottom:1px solid var(--ba-line)}
+html body>.app-top .app-nav,html body[data-warden-view]>.app-top .app-nav{background:transparent!important;border:0!important;box-shadow:none!important;gap:4px!important;padding:0!important;height:auto!important}
+html body>.app-top .app-nav .app-nav-glide{display:none!important}
+html body>.app-top .app-nav button,html body>.app-top .app-nav button[aria-current=true]{font:600 16px/1.2 'Instrument Sans',Arial,sans-serif!important;height:48px!important;color:var(--ba-muted)!important;background:transparent!important;
+  border:0!important;border-radius:0!important;padding:10px 16px!important;box-shadow:inset 0 -2px 0 transparent;transition:color .2s,box-shadow .2s}
+html body>.app-top .app-nav button:hover{color:var(--ba-ink)!important}
+html body>.app-top .app-nav[data-active="0"] #wardenOpen,
+html body>.app-top .app-nav[data-active="1"] #floorTab,
+html body>.app-top .app-nav[data-active="2"] #toolsTab{
+  color:var(--ba-ink)!important;box-shadow:inset 0 -2px 0 var(--ba-go)!important}
+
+/* Landing */
+.r5-landing #r5HomeTitle{letter-spacing:-.035em!important;line-height:1.02!important}
+.r5-landing #r5HomeTitle span:first-child{color:var(--ba-wrong)!important}
+.r5-landing #r5HomeTitle span:last-child{color:var(--ba-ink)!important}
+.r5-landing-deck{font-size:1.15rem!important;max-width:34ch}
+a.r5-landing-primary{background:var(--ba-go)!important;color:#fff!important;border-radius:10px!important}
+:root[data-theme=dark] a.r5-landing-primary{color:#0f1512!important}
+a.r5-landing-primary:hover{background:var(--ba-go-hover)!important}
+.r6-steps li h3{font-size:1.2rem!important}
+.r6-steps li p{font-size:1rem!important}
+.r6-step-symbol{color:var(--ba-go)!important}
+
+/* Buttons that move work forward share one green */
+#wardenWorkspace .wr-primary,#wardenConnect,#wardenReread,#wardenWorkspace label.wr-folder,button.primary,#review #save,#review #actions #run,#report #download{
+  background:var(--ba-go)!important;border-color:var(--ba-go)!important;color:#fff!important;border-radius:10px!important}
+:root[data-theme=dark] :is(#wardenWorkspace .wr-primary,#wardenConnect,#wardenReread,#wardenWorkspace label.wr-folder,button.primary,#review #save,#review #actions #run,#report #download){color:#0f1512!important}
+
+/* Collection steps: bigger, readable labels */
+#wardenSteps li{font-size:15px!important;padding:12px 6px!important}
+#wardenSteps li[aria-current=step]{border-bottom-color:var(--ba-go)!important}
+
+/* Report: numbers carry colour only when they mean something */
+#report>h1{color:var(--ba-ink)!important}
+#report .grid-report__kpi{background:transparent!important}
+#report #reportReading .grid-report__metric strong{color:var(--ba-wrong)!important}
+#report #reportReading .grid-report__table td[data-ba-level=high]{color:var(--ba-wrong);font-weight:700}
+#report #reportReading .grid-report__table td[data-ba-level=low]{color:var(--ba-food);font-weight:650}
+#report #reportReading .grid-report__table th,#report #reportReading .grid-report__label{font-size:.85rem!important}
+#report #reportReading .ba-bar{display:inline-block;vertical-align:middle;width:72px;height:6px;margin-right:10px;border-radius:3px;background:var(--ba-line);overflow:hidden}
+#report #reportReading .ba-bar i{display:block;height:100%;background:currentColor}
+#report button[aria-current=true],#personal[aria-current=true],#samples[aria-current=true]{background:var(--ba-ink)!important;color:var(--ba-paper)!important;border-color:var(--ba-ink)!important}
+
+/* Small print never drops below a readable size */
+:is(small,.note,.grid-report__note,.grid-report__method,.wr-tool-note,#wardenWorkspace .wr-sub){font-size:max(.85rem,14px)!important}
+
+/* Today's checklist on the empty collection screen */
+.ba-today{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;align-items:start;margin:28px 0 8px;padding-top:22px;border-top:1px solid var(--ba-line)}
+.ba-today h2{font:680 1.25rem/1.2 'Instrument Sans',Arial,sans-serif;letter-spacing:-.02em;margin:0 0 12px;color:var(--ba-ink)}
+.ba-today ol{margin:0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:ba}
+.ba-today li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:baseline;color:var(--ba-ink);font-size:1rem;line-height:1.45}
+.ba-today li::before{counter-increment:ba;content:counter(ba);font:700 .9rem/1 'Instrument Sans',Arial,sans-serif;color:var(--ba-go);
+  font-variant-numeric:tabular-nums;border:1.5px solid var(--ba-go);border-radius:50%;width:24px;height:24px;display:grid;place-items:center}
+.ba-today li span{color:var(--ba-muted)}
+.ba-today figure{margin:0}
+.ba-today img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.ba-today figcaption{font-size:14px;color:var(--ba-muted);margin-top:8px}
+@media(max-width:760px){.ba-today{grid-template-columns:1fr}.ba-today figure{max-width:220px}}
+
+/* Uncertainty-guided review */
+.unsure-note{margin:.5rem 0 0;padding:.45rem .7rem;border-radius:8px;background:color-mix(in oklab,var(--ba-warn) 14%,transparent);color:var(--ba-ink);font-size:15px;line-height:1.35}
+.unsure-note[hidden]{display:none}
+.wr-unsure{color:var(--ba-warn);font-weight:600}
+.wing-message-actions .wing-email{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--r-line,var(--wr-line));border-radius:8px;color:inherit;text-decoration:none;font-weight:600;font-size:.9rem}
+.wing-message-actions .wing-email:hover{border-color:currentColor}
+.wing-message-actions .wing-email[aria-disabled]{opacity:.55;pointer-events:none}
+
+/* empty report: neutral, not an alarm */
+#report #reportReading .grid-report__kpi.is-empty strong{color:var(--ba-muted)!important;font-size:clamp(1.4rem,2.4vw,1.9rem)}

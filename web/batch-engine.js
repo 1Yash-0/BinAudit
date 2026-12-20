@@ -24,7 +24,7 @@ window.BinAuditCollectionEngine=Object.freeze({
    watch=new MutationObserver(()=>{if(!label.hidden&&label.textContent)showStage(label.textContent);});
    watch.observe(label,{childList:true,characterData:true,attributes:true,subtree:true});
    await scan(location.stream===1,false);
-   if(record&&Number.isFinite(record.score))return {kind:'estimated',score:record.score};
+   if(record&&Number.isFinite(record.score))return {kind:'estimated',score:record.score,unsure:record.unsure||0};
    if(!document.getElementById('pauseChoice').hidden)return {kind:'paused',note:"Can't tell if there is waste. Open this photo to decide."};
    const note=document.getElementById('message').textContent.trim();
    if(/unable to scan/i.test(note))throw Error(note);
