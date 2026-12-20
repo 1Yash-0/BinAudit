@@ -13,7 +13,7 @@ A wrapper in the wet bin can spoil a whole batch of compost. Hostel wardens hear
 1. **One photo per bin.** Each bin has a printed QR label (make them on the Tools page). The cleaner photographs the bin from above with the label at the edge.
 2. **Scan the day's folder.** The warden opens the folder in BinAudit. The label tells it the hostel, block, floor, wing and bin type, so nobody types locations.
 3. **Check before saving.** Orange marks waste that looks like it is in the wrong bin; green is in the right one. The warden compares with the original photo, fixes the marking with a brush if needed, and saves. Only checked photos count.
-4. **Weekly floor report.** Saved photos roll up by floor and wing, with the change from the previous week. The worst wing gets a one-tap reminder draft (English or Hindi) that the warden can copy or open in WhatsApp. BinAudit never sends anything itself.
+4. **Weekly floor report.** Saved photos roll up by floor and wing, with the change from the previous week. The worst wing gets a one-tap reminder draft that the warden can copy, open in WhatsApp or send by email. BinAudit never sends anything itself.
 
 The number is the **share of visible waste area that is in the wrong bin**. It is not weight, and it cannot see waste buried under the top layer.
 

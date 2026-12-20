@@ -15,7 +15,7 @@ I live in a college hostel. The wet and dry bins sit side by side on every floor
 - The cleaner takes one photo per bin during the normal round. Each bin has a printed QR label, so the photo knows its hostel, block, floor, wing and bin type.
 - The warden opens the day's folder in BinAudit. A segmentation model marks every visible patch of waste as in the right bin (green) or wrong bin (orange) and gives the misplaced share of visible area.
 - The warden compares each marking with the original photo, fixes mistakes with a brush, and saves. Only checked photos count.
-- A weekly floor report groups results by wing and compares with the previous week. For the worst wing, BinAudit drafts a short reminder with that wing's own number, in English or Hindi, which the warden can copy or open in WhatsApp. It never sends anything on its own.
+- A weekly floor report groups results by wing and compares with the previous week. For the worst wing, BinAudit drafts a short reminder with that wing's own number, which the warden can copy, open in WhatsApp or send by email. It never sends anything on its own.
 
 ## How I built it
 
