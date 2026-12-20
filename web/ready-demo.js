@@ -22,7 +22,7 @@ const retry=button('Retry examples',()=>start(),'rd-retry');retry.hidden=true;
 const foot=node('div','','rd-foot'), credits=node('p','Photos: ');
 credits.append(link('Wolling & Pal','https://doi.org/10.48436/27k90-dvw73'),document.createTextNode(' · '),link('CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'),document.createTextNode(' · cropped and marked by BinAudit'));
 foot.append(credits);floorChoices.hidden=board.hidden=foot.hidden=true;
-const startToday=link('Start today’s collection','./index.html?view=warden');startToday.setAttribute('data-r5-collection','');startToday.className='rd-start-today';
+const startToday=link('Review today’s photos','./index.html?view=warden');startToday.setAttribute('data-r5-collection','');startToday.className='rd-start-today';
 const reportLink=link('View floor report','./index.html#report-example');reportLink.className='rd-report rd-start-today';reportLink.hidden=true;
 reportLink.addEventListener('click',event=>{
  if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;

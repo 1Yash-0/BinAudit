@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-binaudit-view="app" data-binaudit-boot="pending"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="theme.js"></script>
 <script>(()=>{let seen=false;try{seen=localStorage.getItem('binaudit-desk-visited-v1')==='yes'}catch{}if(!seen&&!location.search&&!location.hash||location.hash==='#home'&&!new URLSearchParams(location.search).has('engine'))document.documentElement.dataset.binauditBoot='landing';})();</script>
-<title>BinAudit · Floor audits</title>
+<title>BinAudit · Wet bin checks for hostels</title>
 <style>
 *{box-sizing:border-box}
 /* Never paint the default scanner before the requested route has mounted. */
@@ -163,22 +163,22 @@ button.primary:hover,#save:hover{background:#004d3a}
 @media(max-width:850px){#settings:after{display:none}#review,#report article{padding:18px}#scan>.grid{gap:16px}nav{gap:4px}}
 @media(max-width:760px){header{height:auto;padding:12px 0 0;gap:6px}nav{height:46px;gap:0}nav button,nav button[aria-current=true]{padding:0 5px;font-size:13px}
 #scan>.grid{grid-template-columns:1fr}#settings{gap:6px;margin-top:4px}#originCaption{font-size:12px}#proof td,#proof th{padding:7px 3px}#settings select{min-width:0}#settings label{min-width:0}#gallery select{font-size:13px}#review{padding:16px}}
-</style><link rel="stylesheet" href="workspace.css"><link rel="stylesheet" href="field.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="./grid-scanner.css"><link rel="stylesheet" href="./grid-report.css"><link rel="stylesheet" href="./warden.css"><link rel="stylesheet" href="./warden-setup.css"><link rel="stylesheet" href="./warden-reminder.css"><link rel="stylesheet" href="./warden-review.css"><link rel="stylesheet" href="./app-nav.css"><link rel="stylesheet" href="./ready-demo.css"><link rel="stylesheet" href="./batch.css"><link rel="stylesheet" href="./collection-flow.css"><link rel="stylesheet" href="./r5-landing.css"><link rel="stylesheet" href="./learn.css"><link rel="stylesheet" href="./design.css"></head>
+</style><link rel="stylesheet" href="workspace.css"><link rel="stylesheet" href="field.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="./grid-scanner.css"><link rel="stylesheet" href="./grid-report.css"><link rel="stylesheet" href="./warden.css"><link rel="stylesheet" href="./warden-setup.css"><link rel="stylesheet" href="./warden-reminder.css"><link rel="stylesheet" href="./warden-review.css"><link rel="stylesheet" href="./app-nav.css"><link rel="stylesheet" href="./ready-demo.css"><link rel="stylesheet" href="./batch.css"><link rel="stylesheet" href="./collection-flow.css"><link rel="stylesheet" href="./r5-landing.css"><link rel="stylesheet" href="./learn.css"><link rel="stylesheet" href="./design.css"><link rel="stylesheet" href="./collect.css"><link rel="stylesheet" href="./polish.css"></head>
 <body><a class="app-skip" href="#appMain">Skip to content</a><header class="app-top"><div class="app-top-inner"><a id="brandHome" href="./index.html#home" aria-label="BinAudit home"><strong><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8M10 10h12l-1 13H11ZM8 10h16M13 6h6"/></svg>BinAudit</strong></a>
-<nav class="app-nav" aria-label="BinAudit workspace"><i class="glide app-nav-glide" aria-hidden="true"></i><button type="button" id="wardenOpen">Collection</button><button type="button" id="floorTab">Reports</button><button type="button" id="toolsTab">Tools</button></nav><button type="button" class="themeToggle" data-theme-toggle hidden aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"></button></div></header>
+<nav class="app-nav" aria-label="Main"><i class="glide app-nav-glide" aria-hidden="true"></i><button type="button" id="collectTab" aria-current="false">Collect</button><button type="button" id="wardenOpen">Review</button><button type="button" id="floorTab">Reports</button><button type="button" id="toolsTab">Tools</button></nav><button type="button" class="themeToggle" data-theme-toggle hidden aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"></button></div></header>
 <main id="appMain" tabindex="-1"><!-- R5-LANDING-START -->
 <section id="home" class="r5-landing" aria-labelledby="r5HomeTitle">
   <div class="r5-landing-hero">
     <div class="r5-landing-intro">
       <h1 id="r5HomeTitle" tabindex="-1"><span>A dry wrapper</span> <span>in a wet bin.</span></h1>
-      <p class="r5-landing-deck">Scan the hostel’s daily bin photos and see which floors and wings need another look.</p>
+      <p class="r5-landing-deck">Housekeeping scans the label above each bin and takes one photo. The warden checks the marked photos and sees which wings need a reminder.</p>
       <div class="r5-landing-actions">
-        <a class="r5-landing-primary" href="./index.html?view=warden" data-r5-collection>Start today’s collection <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        <a class="r5-landing-primary" href="./index.html?view=collect#collect" data-collect-open>Collect photos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
         <a class="r5-landing-demo" href="./index.html?view=warden#demo" data-r5-demo>See an example collection</a>
       </div>
       <ul class="r6-trust-list" aria-label="Privacy and reporting">
-        <li class="r6-hero-trust"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg> <span>Photos are analysed in this browser. Folders are only read.</span></li>
-        <li class="r6-hero-trust"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg> <span>Only reviewed scans enter reports.</span></li>
+        <li class="r6-hero-trust"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg> <span>Photos stay on this device. Nothing is uploaded.</span></li>
+        <li class="r6-hero-trust"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg> <span>Only checked photos go into reports.</span></li>
       </ul>
     </div>
     <figure class="r5-landing-figure" id="r5HomeFigure">
@@ -205,18 +205,18 @@ button.primary:hover,#save:hover{background:#004d3a}
     <ol class="r6-steps" role="list">
       <li>
         <div class="r6-step-symbol" aria-hidden="true"><span>01</span><svg viewBox="0 0 48 32"><path d="M12 7H5v6m0 6v6h7m23-18h7v6m0 6v6h-7"/><path d="M10 22l7-7 7 5 5-8 5 10z"/><rect x="32" y="9" width="7" height="7" rx="1"/><path d="M34.5 11.5h2m-2 2h2"/></svg></div>
-        <h3>One photo per bin</h3>
-        <p>Housekeeping snaps the open bin before emptying it, with its label in the shot.</p>
+        <h3>Collect: scan the label, photograph the bin</h3>
+        <p>On a phone, the camera reads the QR label on the wall, then takes one photo of the open bin. Each photo is filed under its floor, wing and bin.</p>
       </li>
       <li>
         <div class="r6-step-symbol" aria-hidden="true"><span>02</span><svg viewBox="0 0 48 32"><path d="M7 9V6a2 2 0 0 1 2-2h10l4 4h14a2 2 0 0 1 2 2v3M6 25l2-12h33l-3 12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2Z"/><path d="M24 17v6m-3-3h6"/></svg></div>
-        <h3>Scan the day’s folder</h3>
-        <p>The labels sort the photos by floor and wing.</p>
+        <h3>Review: check the marks</h3>
+        <p>The model marks food waste green and waste in the wrong bin orange. The warden checks each photo, fixes any mistakes and saves. Photos the model is unsure about are tagged “Check first”.</p>
       </li>
       <li>
         <div class="r6-step-symbol" aria-hidden="true"><span>03</span><svg viewBox="0 0 48 32"><path d="M7 27h34M8 27V8h14v19m4-19h14v19M8 15h14m-14 6h14m4-6h14m-14 6h14"/><path d="m30 11 2 2 4-4" stroke-width="2"/></svg></div>
-        <h3>Review before saving</h3>
-        <p>Check the marked photos before they go into floor reports.</p>
+        <h3>Reports: see which wing slipped</h3>
+        <p>The weekly floor report shows each wing’s share of misplaced waste. Send a slipping wing a reminder by WhatsApp or email.</p>
       </li>
     </ol>
   </section>
@@ -224,7 +224,7 @@ button.primary:hover,#save:hover{background:#004d3a}
     <div>
       <h2 id="r6LimitsTitle">Only what the camera sees</h2>
       <p>BinAudit estimates how much of the visible waste is in the wrong bin. It can’t weigh the waste or see what’s underneath.</p>
-      <a href="./index.html#tools" class="r6-prep-link" data-r6-tools>Tools: bin labels and photo guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      <a href="./index.html#tools" class="r6-prep-link" data-r6-tools>Print bin labels and see the photo guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
     </div>
     <figure class="r6-limit-proof">
       <div class="r6-proof-photos">
@@ -236,23 +236,23 @@ button.primary:hover,#save:hover{background:#004d3a}
   </section>
 </section>
 <!-- R5-LANDING-END --><section id="wardenWorkspace" class="wr-workspace" hidden aria-labelledby="wardenTitle">
-<button type="button" id="wardenCollectionNav" class="wr-back" data-wr-pane="collection" hidden>← Back to collection</button>
-<header class="wr-heading"><div class="wr-kicker" id="wardenKicker">WARDEN DESK / COLLECTION</div><h1 id="wardenTitle" tabindex="-1">Today's collection</h1><p id="wardenIntro"></p></header>
+<button type="button" id="wardenCollectionNav" class="wr-back" data-wr-pane="collection" hidden>← Back to Review</button>
+<header class="wr-heading"><div class="wr-kicker" id="wardenKicker">WARDEN DESK / COLLECTION</div><h1 id="wardenTitle" tabindex="-1">Review today’s photos</h1><p id="wardenIntro"></p></header>
 <section id="wardenCollectionPane" aria-labelledby="wardenTitle">
 <div id="wardenDaily">
 <ol id="wardenSteps" aria-label="Collection steps">
-<li data-stage="folder"><span>1</span> Folder</li><li data-stage="scan"><span>2</span> Scan</li><li data-stage="review"><span>3</span> Review</li><li data-stage="report"><span>4</span> Report</li>
+<li data-stage="folder"><span>1</span> Photos</li><li data-stage="scan"><span>2</span> Scan</li><li data-stage="review"><span>3</span> Check</li><li data-stage="report"><span>4</span> Report</li>
 </ol>
 <section id="wardenImportCard" class="wr-start">
 <div class="wr-start-main">
 <div id="wardenImportControls" class="wr-import">
-<div id="wardenImportPrimary" class="wr-import-actions"><button type="button" id="wardenConnect" hidden>Connect folder</button><button type="button" id="wardenReread" hidden>Scan connected folder</button><label class="wr-file wr-folder" id="wardenFolderOption"><span id="wardenFolderLabel">Choose folder</span><input type="file" id="wardenFolder" webkitdirectory multiple aria-label="Choose collection folder"></label><label class="wr-file wr-photos" id="wardenFilesOption">Select photos<input type="file" accept="image/*" multiple id="wardenFiles" aria-label="Select collection photos"></label></div>
+<p id="collectedNotice" class="ba-collected" hidden><span id="collectedText"></span><button type="button" id="collectedReview">Review them</button></p><div id="wardenImportPrimary" class="wr-import-actions"><button type="button" id="wardenConnect" hidden>Connect folder</button><button type="button" id="wardenReread" hidden>Scan connected folder</button><label class="wr-file wr-folder" id="wardenFolderOption"><span id="wardenFolderLabel">Choose folder</span><input type="file" id="wardenFolder" webkitdirectory multiple aria-label="Choose collection folder"></label><label class="wr-file wr-photos" id="wardenFilesOption">Select photos<input type="file" accept="image/*" multiple id="wardenFiles" aria-label="Select collection photos"></label></div>
 <div class="wr-import-context"><details id="wardenImportOptions"><summary>More ways to add photos</summary><div id="wardenImportAlternate"></div></details><details id="wardenDateOptions"><summary id="wardenDateSummary">Today</summary><label class="wr-date">Collection date<input id="wardenDate" type="date" required></label></details></div></div>
 <div class="ba-today"><div><h2>Today's round</h2><ol>
-<li><p>Housekeeping takes one photo of each bin before emptying it. <span>Keep the bin's printed label in the shot.</span></p></li>
-<li><p>Put the day's photos in one folder and choose it here. <span>BinAudit reads them in this browser.</span></p></li>
-<li><p>Check the orange marks, fix any mistakes, then save. <span>The floor report updates by itself.</span></p></li>
-</ol></div><figure><img src="example-photo.webp" alt="A wet bin photographed from above with its label in view" loading="lazy"><figcaption>A good photo: the open bin from above, label visible.</figcaption></figure></div>
+<li><p>Housekeeping opens Collect before emptying each bin. <span>The camera reads the label on the wall, then takes one photo of the bin.</span></p></li>
+<li><p>On that phone, tap Review today’s photos. <span>Photos from another phone can be added here with the button above.</span></p></li>
+<li><p>Check the orange marks, fix any mistakes, then save. <span>The floor report in Reports updates by itself.</span></p></li>
+</ol><p class="ba-today-next">No photos yet? <a href="./index.html?view=collect#collect" data-collect-open>Collect photos</a> or <a href="./index.html?view=warden#demo" data-r5-demo>see an example collection</a>.</p></div><figure><img src="example-good-photo.webp" alt="A wet bin photographed from above, with its BinAudit label on the wall just above the rim" loading="lazy"><figcaption>A good photo: the open bin from above, wall label in view.</figcaption></figure></div>
 </div>
 </section>
 <div id="wardenQueueNotice" class="wr-notice" role="status" aria-live="polite" aria-atomic="true"></div>
@@ -264,11 +264,12 @@ button.primary:hover,#save:hover{background:#004d3a}
 <div id="wardenBatchGroups"><div id="wardenQueue"></div></div><div id="wardenPager" hidden><button type="button" id="wardenPrev">Previous</button><span id="wardenPage"></span><button type="button" id="wardenNext">Next</button></div><button type="button" hidden id="wardenNew">Start another collection</button></section>
 </div>
 <section id="r6ToolsPanel" aria-labelledby="wardenTitle" hidden><div class="wr-tools-list">
-<button type="button" id="scanTab" aria-labelledby="r7-tool-single" aria-describedby="r7-tool-single-note"><span id="r7-tool-single">Single photo</span><span class="wr-tool-note" id="r7-tool-single-note">Check one bin without a QR label.</span></button><a href="./bin-label-tool.html" aria-labelledby="r7-tool-labels" aria-describedby="r7-tool-labels-note"><span id="r7-tool-labels">Bin labels</span><span class="wr-tool-note" id="r7-tool-labels-note">Make and print a QR label for a bin.</span></a>
-<a href="./index.html?view=warden#demo" id="wardenDemoEntry" data-r5-demo aria-labelledby="r7-tool-example" aria-describedby="r7-tool-example-note"><span id="r7-tool-example">Example collection</span><span class="wr-tool-note" id="r7-tool-example-note">Explore a finished round with sample photos.</span></a>
-<a href="./index.html?view=warden&amp;guide=photo#photo-guide" data-r6-guide aria-labelledby="r7-tool-guide" aria-describedby="r7-tool-guide-note"><span id="r7-tool-guide">Photo guide</span><span class="wr-tool-note" id="r7-tool-guide-note">Get the waste and QR label in one photo.</span></a>
-<a href="./BinAudit-Technical-Brief.html" aria-labelledby="r7-tool-credits" aria-describedby="r7-tool-credits-note"><span id="r7-tool-credits">About &amp; credits</span><span class="wr-tool-note" id="r7-tool-credits-note">See photo credits and how scans are measured.</span></a>
-<button type="button" id="wardenRemindersNav" data-wr-pane="reminders" aria-labelledby="r7-tool-reminders" aria-describedby="r7-tool-reminders-note"><span id="r7-tool-reminders">Wing reminders</span><span class="wr-tool-note" id="r7-tool-reminders-note">Draft a sorting message for residents.</span></button>
+<a href="./bin-label-tool.html" aria-labelledby="r7-tool-labels" aria-describedby="r7-tool-labels-note"><span id="r7-tool-labels">Bin labels</span><span class="wr-tool-note" id="r7-tool-labels-note">Print the QR label for the wall above each bin.</span></a>
+<a href="./index.html?view=warden&amp;guide=photo#photo-guide" data-r6-guide aria-labelledby="r7-tool-guide" aria-describedby="r7-tool-guide-note"><span id="r7-tool-guide">Photo guide</span><span class="wr-tool-note" id="r7-tool-guide-note">How to frame a bin photo so it scans well.</span></a>
+<button type="button" id="wardenRemindersNav" data-wr-pane="reminders" aria-labelledby="r7-tool-reminders" aria-describedby="r7-tool-reminders-note"><span id="r7-tool-reminders">Wing reminders</span><span class="wr-tool-note" id="r7-tool-reminders-note">Draft a WhatsApp or email reminder for a wing.</span></button>
+<a href="./index.html?view=warden#demo" id="wardenDemoEntry" data-r5-demo aria-labelledby="r7-tool-example" aria-describedby="r7-tool-example-note"><span id="r7-tool-example">Example collection</span><span class="wr-tool-note" id="r7-tool-example-note">See a finished round with sample photos.</span></a>
+<button type="button" id="scanTab" aria-labelledby="r7-tool-single" aria-describedby="r7-tool-single-note"><span id="r7-tool-single">Single photo</span><span class="wr-tool-note" id="r7-tool-single-note">Check one bin photo that has no wall label.</span></button>
+<a href="./BinAudit-Technical-Brief.html" aria-labelledby="r7-tool-credits" aria-describedby="r7-tool-credits-note"><span id="r7-tool-credits">About &amp; credits</span><span class="wr-tool-note" id="r7-tool-credits-note">How scans are measured, and photo credits.</span></a>
 </div></section><section id="wardenPhotoGuidePane" aria-labelledby="wardenTitle" hidden><div id="wardenPhotoGuide"></div></section>
 <section id="readyDemo" hidden></section>
 </section>
@@ -276,11 +277,11 @@ button.primary:hover,#save:hover{background:#004d3a}
 </section>
 <section id="wardenReviewHead" class="wr-review-head" hidden aria-label="Collection photo review"><div><small id="wardenReviewProgress"></small><span id="wardenReviewDate"></span><strong id="wardenReviewScope"></strong><span id="wardenReviewFile"></span></div><div><button type="button" id="wardenReturn">Back to collection</button><button type="button" id="wardenSkipActive">Skip this photo</button></div></section><div id="settings" class="row"><label>Block<select id="block"><option>A</option><option>B</option></select></label>
 <label>Floor<select id="floor"><option>2</option><option>1</option><option>3</option></select></label>
-<label>Stream<select id="bin"><option>Dry</option><option selected>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
+<label>Bin type<select id="bin"><option>Dry</option><option selected>Wet</option><option>Sanitary</option><option>Special care</option></select></label></div>
 <section id="scan" data-photo-state="empty" tabindex="-1" aria-label="Scan a bin">
-<div class="row"><div class="inspectionTitle"><a class="single-tools-back" href="./index.html#tools" data-r6-tools><span aria-hidden="true">&larr; </span>Back to Tools</a><h1 id="singlePhotoTitle">Single photo</h1><p>Check sorting before collection.</p></div><div class="capture"><label class="camera">Camera<input id="camera" type="file" accept="image/*" capture="environment"></label><label class="upload"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Upload photo<input id="file" type="file" accept="image/*"></label></div></div>
+<div class="row"><div class="inspectionTitle"><a class="single-tools-back" href="./index.html#tools" data-r6-tools><span aria-hidden="true">&larr; </span>Back to Tools</a><h1 id="singlePhotoTitle">Single photo</h1><p>Check one bin photo that has no wall label.</p></div><div class="capture"><label class="camera">Camera<input id="camera" type="file" accept="image/*" capture="environment"></label><label class="upload"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Upload photo<input id="file" type="file" accept="image/*"></label></div></div>
 <div class="grid"><article id="plate">
-<div id="scanStarter"><h2>Start with a bin photo</h2><p>Photograph the contents from above. Then choose the block, floor and waste stream.</p><p id="photoProcessing">This browser analyzes the photo.</p></div>
+<div id="scanStarter"><h2>Start with a bin photo</h2><p>Photograph the open bin from above. Then choose the block, floor and bin type.</p><p id="photoProcessing">The photo is checked on this device. Nothing is uploaded.</p></div>
 <div class="folio">Bin photo<span id="origin">Loading photo…</span></div><div id="viewer"><canvas id="photo" width="640" height="640" aria-label="Bin photo with editable waste masks"></canvas></div>
 <div id="wipe" hidden><button type="button" id="maskSwitch" role="switch" aria-label="Show mask" aria-controls="photo" aria-checked="true">Mask<i></i></button><span>Original</span><span>Overlay</span><input aria-label="Overlay coverage" aria-controls="photo" title="Drag to compare the photo and the mask" type="range" min="0" max="100" value="100" id="compare"></div>
 <button id="reviewResult" type="button" aria-controls="confirm" hidden>Review before saving <span aria-hidden="true">↓</span></button>
@@ -292,7 +293,7 @@ button.primary:hover,#save:hover{background:#004d3a}
 <p id="sampleUnavailable" hidden>Sample photos are hidden while your photo is open.</p>
 <small id="originCaption">Crop · <a href="https://doi.org/10.48436/27k90-dvw73">Wolling &amp; Pal</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
 </article>
-<article id="review"><div id="pick"><div class="folio">Choose a photo</div><button id="dropPhoto" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2zM3 17l5-5 4 4 4-5 5 6"/><circle cx="9" cy="9" r="1.5"/></svg><span>Drop a photo or <u>browse</u></span></button></div><div class="folio">Bin details</div><div id="locationSlot"></div>
+<article id="review"><div id="pick"><div class="folio">Choose a photo</div><button id="dropPhoto" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2zM3 17l5-5 4 4 4-5 5 6"/><circle cx="9" cy="9" r="1.5"/></svg><span>Drop a photo here or <u>browse</u></span></button></div><div class="folio">Bin details</div><div id="locationSlot"></div>
 <p id="exampleNote"><span>Sample only.</span> Use your own photo to save a floor audit.</p><div class="row folio"><h2>Review</h2><button hidden id="language" aria-label="Switch correction language">हिन्दी</button></div>
 <div id="guide" hidden><b>Move the wrapper to Dry.</b></div>
 <div id="tips"></div><div id="message" role="status" aria-atomic="true"></div>
@@ -355,4 +356,35 @@ button.primary:hover,#save:hover{background:#004d3a}
     <button type="submit" value="leave">Leave audit</button>
   </form>
 </dialog>
-<script defer src="ort.wasm.min.js"></script><script defer src="audit.js"></script><script defer src="gallery.js"></script><script defer src="interactions.js"></script><script defer src="./warden-vendor/jsQR.min.js"></script><script defer src="./warden-vendor/qrcode.js"></script><script defer src="./warden-core.js"></script><script defer src="./warden-setup.js"></script><script defer src="./warden-reminder.js"></script><script defer src="./warden.js"></script><script defer src="./warden-review.js"></script><script defer src="./batch-engine.js"></script><script defer src="./ready-demo.js"></script><script defer src="./r5-landing.js"></script><script defer src="./learn.js"></script><script defer src="./design.js"></script></body></html>
+<section id="collect" class="ba-collect" aria-labelledby="collectTitle" data-stage="start" hidden>
+ <header class="ba-collect-top"><button type="button" id="collectClose" class="ba-collect-close" aria-label="Close collect"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h2 id="collectTitle" tabindex="-1">Collect photos</h2><span id="collectCount" class="ba-collect-count" role="status">0 bins today</span></header>
+ <div class="ba-collect-body">
+  <ol class="ba-collect-steps" aria-hidden="true"><li class="ba-collect-steps-1"><b>1</b>Scan label</li><li class="ba-collect-steps-2"><b>2</b>Photo of bin</li></ol>
+  <p class="ba-collect-step"><strong id="collectStep" tabindex="-1">Scan the label on the wall</strong><span id="collectHint">Point the camera at the label above the bin. It reads by itself.</span></p><button type="button" id="collectSample" class="ba-collect-link ba-collect-sample">No label here? Try a sample label</button>
+  <div id="collectLabelWait" class="ba-collect-wait" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/></svg><span>No label yet</span></div>
+  <div id="collectLabel" class="ba-collect-label" role="status" aria-live="polite" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg><span id="collectLabelText"></span><button type="button" id="collectRescan" aria-label="Rescan the label">Rescan</button></div>
+  <div id="collectCamera" class="ba-collect-camera">
+   <div id="collectFrame" class="ba-collect-frame" data-state="starting"><video id="collectVideo" playsinline muted autoplay aria-label="Camera view"></video>
+    <div id="collectTarget" class="ba-collect-target" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div id="collectGuide" class="ba-collect-guide" aria-hidden="true" hidden><i></i><i></i><i></i><i></i><span>Bin opening inside the square</span></div>
+    <p class="ba-collect-starting" aria-hidden="true">Starting the camera</p>
+    <button type="button" id="collectTorch" class="ba-collect-torch" aria-label="Torch" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v4l-2 3v10h-4V10L8 7zM8 7h8"/></svg></button></div>
+   <div class="ba-collect-controls"><button type="button" id="collectShutter" class="ba-collect-shutter" aria-label="Take the bin photo" hidden><span></span></button></div>
+  </div>
+  <div id="collectFallback" class="ba-collect-fallback" hidden>
+   <p id="collectWhy"></p>
+   <label class="ba-collect-pick" id="collectLabelPick"><b aria-hidden="true">1</b><span id="collectLabelPickText">Photograph the label</span><input id="collectLabelFile" type="file" accept="image/*" capture="environment"></label>
+   <label class="ba-collect-pick" id="collectBinPick"><b aria-hidden="true">2</b><span id="collectBinPickText">Photograph the bin</span><input id="collectBinFile" type="file" accept="image/*" capture="environment"></label>
+   <button type="button" id="collectRetry" class="ba-collect-link">Try the live camera again</button>
+  </div>
+  <div class="ba-collect-today">
+   <ul id="collectList" aria-label="Photos collected today"></ul>
+   <div class="ba-collect-actions"><button type="button" id="collectReview" class="ba-collect-primary" disabled>Review today’s photos</button><button type="button" id="collectShare" class="ba-collect-secondary" hidden>Send to the warden</button></div>
+   <p class="ba-collect-note">Photos stay on this device until you review or send them.</p>
+  </div>
+ </div>
+ <canvas id="collectScanCanvas" hidden></canvas>
+ <div id="collectToast" class="ba-collect-toast" role="status" aria-live="polite" hidden><span id="collectToastText"></span><button type="button" id="collectUndo" hidden>Undo</button></div>
+</section>
+<script defer src="ort.wasm.min.js"></script><script defer src="audit.js"></script><script defer src="gallery.js"></script><script defer src="interactions.js"></script><script defer src="./warden-vendor/jsQR.min.js"></script><script defer src="./warden-vendor/qrcode.js"></script><script defer src="./warden-core.js"></script><script defer src="./warden-setup.js"></script><script defer src="./warden-reminder.js"></script><script defer src="./warden.js"></script><script defer src="./warden-review.js"></script><script defer src="./batch-engine.js"></script><script defer src="./ready-demo.js"></script><script defer src="./r5-landing.js"></script><script defer src="./learn.js"></script><script defer src="./design.js"></script><script defer src="./collect.js"></script></body></html>

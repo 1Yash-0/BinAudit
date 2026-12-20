@@ -15,7 +15,7 @@ function init(){
  const guide=make('div','wrMaskGuide'), heading=make('h2','wrMaskHeading'), explanation=make('p','wrMaskHelp');
  guide.append(heading,explanation);$('review').prepend(guide);
  const dest=make('p','wrSaveScope');$('confirm').prepend(dest);
- const note=make('p','wrFloorContext','Uses saved scans across all wings on this floor, including single-photo scans.');
+ const note=make('p','wrFloorContext','This week’s checked photos for one floor, wing by wing. Choose the floor and bin type below.');
  report.querySelector('h1').after(note);
  const measure=$('measure').querySelector('small'), initialSubtitle=measure.textContent;
  const check=$('check'), save=$('save'), edit=$('edit'), normalDisabled=save.disabled;

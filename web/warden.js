@@ -107,17 +107,17 @@ function paintLedger(){
  $('wardenNew').classList.toggle('wr-primary',completed&&!saved);
  $('wardenShowMoreImport').hidden=!!reading;$('wardenShowMoreImport').setAttribute('aria-expanded',String(extraImport));$('wardenShowMoreImport').textContent=extraImport?'Hide import':'Add photos';
  const kicker=$('wardenKicker');kicker.hidden=true;
- if(pane==='labels'){head.textContent='Bin labels';desc.textContent='Print one QR label per bin.';return;}
- if(pane==='reminders'){head.textContent='Wing reminders';desc.textContent='Use reviewed photos to draft a message.';return;}
- if(pane==='demo'){head.textContent='Example collection';desc.textContent='';return;}
- if(pane==='tools'||pane==='guide'){head.textContent=pane==='tools'?'Tools':'Photo guide';desc.textContent='';return;}
+ if(pane==='labels'){head.textContent='Bin labels';desc.textContent='Print one QR label for the wall above each bin.';return;}
+ if(pane==='reminders'){head.textContent='Wing reminders';desc.textContent='Draft a WhatsApp or email reminder for a wing from its checked photos.';return;}
+ if(pane==='demo'){head.textContent='Example collection';desc.textContent='A finished round with sample photos. Nothing here goes into your reports.';return;}
+ if(pane==='tools'||pane==='guide'){head.textContent=pane==='tools'?'Tools':'Photo guide';desc.textContent=pane==='tools'?'Set up the wall labels, learn the photo routine, and try the app with sample photos.':'How to photograph a bin so the scan works.';return;}
  let stage='review';
- if(!total){stage='folder';head.textContent="Today's collection";desc.textContent="Choose the folder with today's bin photos. Each photo's label fills in the floor, wing and bin.";}
- else if(reading){stage='scan';head.textContent='Scanning collection';desc.textContent='';}
+ if(!total){stage='folder';head.textContent='Review today’s photos';desc.textContent='Check each bin photo before it counts in the report. Photos from Collect on this phone appear here. Add photos from another phone below.';}
+ else if(reading){stage='scan';head.textContent='Scanning today’s photos';desc.textContent='';}
  else if(pending){stage='scan';head.textContent='Ready to scan';desc.textContent='';}
- else if(reviewable){head.textContent='Review the photos';desc.textContent='Check the markings before saving.';}
- else if(held){head.textContent='Needs a look';desc.textContent='Retake or skip photos with unclear labels.';}
- else{stage=saved?'report':'review';head.textContent=saved?'Collection complete':'No new scans';desc.textContent=saved?saved+' '+(saved===1?'photo':'photos')+' saved.':'Check the photo list for copies or skips.';}
+ else if(reviewable){head.textContent='Check the photos';desc.textContent='Open each photo, check the orange marks, then save.';}
+ else if(held){head.textContent='Needs a look';desc.textContent='These photos have no readable label. Retake or skip them.';}
+ else{stage=saved?'report':'review';head.textContent=saved?'All photos checked':'No new scans';desc.textContent=saved?saved+' '+(saved===1?'photo':'photos')+' saved. Open the floor report to see each wing.':'Check the photo list for copies or skips.';}
  for(const item of $('wardenSteps').children){
    if(item.dataset.stage===stage)item.setAttribute('aria-current','step');else item.removeAttribute('aria-current');
  }
@@ -206,7 +206,7 @@ function render(){
    const group=groups.get(keyed(r));if(group.g.key!==last){last=group.g.key;q.append(formatGroup(group.g,group.items));}
    const line=node('div',null,'wr-item');line.dataset.rowId=r.id;line.dataset.status=r.status;line.dataset.fileName=r.file.name;
    const info=node('div',null,'wr-info');
-   info.append(node('strong',r.file.name),...(r.station&&group.g.key!=='~'?[node('small',r.station.code,'wr-filename')]:[]));
+   info.append(node('strong',r.displayName||r.file.name),...(r.station&&group.g.key!=='~'?[node('small',r.station.code,'wr-filename')]:[]));
    if(r.status==='estimated'&&Number.isFinite(r.estimate))info.append(node('small',percent(r.estimate)+' of visible waste marked misplaced','wr-estimate'));
    if(r.status==='estimated'&&r.unsure>=0.04)info.append(node('small','Check first: the model is unsure about parts of this photo','wr-unsure'));
    if(r.message)info.append(node('small',r.message));
@@ -242,6 +242,8 @@ async function inspectOne(r,seen,archived){
   r.hash=String(sig).toLowerCase();
   if(archived.has(r.hash)){r.status='already-saved';r.message='No new scan added.';return;}
   if(seen.has(r.hash)){r.status='duplicate';r.message='Same photo appears in this collection.';return;}
+  const known=r.knownTag||tagFromName(r.file.name),kt=known&&W().decodeSelfTag(known);
+  if(kt){setMatched(r,kt.station,'collector-scan',kt.wing,kt);seen.add(r.hash);return;}
   const out=await W().inspect(r.file);
   const hasV2=out.tagVersion===2&&out.station&&out.wing;
   const s=hasV2?out.station:out.stationId&&W().getStation(out.stationId),w=hasV2?out.wing:s&&W().getWing(s.wingId);
@@ -252,6 +254,8 @@ async function inspectOne(r,seen,archived){
   seen.add(r.hash);
  }catch(e){r.status='error';r.message=e?.message||'Could not read photo. Choose a JPEG or PNG.';}
 }
+// Photos from the Collect screen carry the label scanned on the wall, in the row or in the file name.
+function tagFromName(name){const m=/^(BA2_[A-Z0-9-]+_[A-Z0-9-]+_-?[0-9]{1,3}_[A-Z0-9-]+_[DW]_[0-9A-F]{12})__/.exec(String(name||''));return m?m[1].replace(/_/g,':'):'';}
 let stopBatch=false,enginePromise=null,connectedDirectory=null,folderReading=false;
 function verifyScopes(history){
  const tags=new Map();
@@ -325,7 +329,7 @@ function add(files){
  try{getRecords();}catch{notice('Local storage is unavailable, so no round was started.');return;}
  if(!roundId){roundId=crypto.randomUUID();roundDate=d;}
  if(roundDate!==d){notice('Start a new collection to use a different date.');return;}
- extraImport=false;const added=Array.from(files).map(file=>({file,id:++counter,status:'pending'}));rows.push(...added);
+ extraImport=false;const added=Array.from(files).map(f=>{const r=f instanceof Blob?{file:f,id:++counter,status:'pending'}:{file:f.file,knownTag:f.tag||'',collectedId:f.id||'',id:++counter,status:'pending'};const m=/__\d{4}-\d\d-\d\d_(\d\d)(\d\d)\d\d\.jpg$/.exec(r.file.name||'');if(m)r.displayName='Bin photo · '+m[1]+':'+m[2];return r;});rows.push(...added);
  batchStatus('');notice('');render();if(pane==='collection'&&view==='home'&&(!document.activeElement?.getClientRects().length||document.activeElement===document.body))focusRoundAction();
 }
 async function gatherFrom(handle,scan=false){
@@ -563,5 +567,10 @@ function init(){
  document.addEventListener('binaudit:warden-config',()=>{refreshSelectors();if(view==='home')render();});
  refreshSelectors();if(landingAddress())landing({focus:false,preserveAddress:true});else if(reviewAddress())recoverMissingReview(history.state?.binAuditReview);else if(wardenAddress())home('',{target:paneFromURL(),preserveAddress:true});else setView('solo');
 }
+window.BinAuditDesk={
+ importCollected(items){if(!items?.length)return false;home('',{target:'collection',push:true,focus:true});add(items);setTimeout(()=>{if(rows.some(r=>r.status==='pending'))runBatch();},300);return true;},
+ openCollection(){home('',{target:'collection',push:true,focus:true});},
+ busy:()=>reading||binding||folderReading
+};
 window.addEventListener('DOMContentLoaded',init,{once:true});
 })();

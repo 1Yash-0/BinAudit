@@ -1,0 +1,163 @@
+/* Collect: phone-first camera screen. Dark in both page themes, like a camera app.
+   Rules start with #collect so page-wide button and heading styles never leak in. */
+.ba-collect{--c-bg:#0f1311;--c-ink:#eef2ee;--c-soft:#a9b3ad;--c-mute:#7f8a84;--c-go:#7fd1a8;--c-go-ink:#0d1a14;--c-line:rgba(255,255,255,.1);--c-panel:rgba(255,255,255,.06);
+  position:fixed;inset:0;z-index:1000;overflow-y:auto;overflow-x:hidden;background:var(--c-bg);color:var(--c-ink);color-scheme:dark;
+  font:500 16px/1.45 'Instrument Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;overscroll-behavior:contain;-webkit-tap-highlight-color:transparent}
+.ba-collect[hidden]{display:none!important}
+body[data-collect=open]{overflow:hidden}
+#collect *{box-sizing:border-box}
+#collect button{appearance:none;-webkit-appearance:none;margin:0;font:inherit;letter-spacing:normal;text-transform:none;box-shadow:none;touch-action:manipulation}
+#collect [hidden]{display:none!important}
+#collect strong,#collect small{display:block;padding:0;margin:0}
+#collect p,#collect ul,#collect ol{margin:0}
+
+/* top bar */
+#collect .ba-collect-top{position:sticky;top:0;z-index:4;display:flex;align-items:center;gap:10px;
+  padding:calc(8px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left));
+  background:rgba(15,19,17,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-line)}
+#collect .ba-collect-top h2{margin:0;color:var(--c-ink);font:680 18px/1.2 'Instrument Sans',Arial,sans-serif;letter-spacing:-.01em;outline:none}
+#collect .ba-collect-close{flex:0 0 auto;width:44px;height:44px;min-width:44px;padding:0;display:grid;place-items:center;border-radius:12px;border:0;background:rgba(255,255,255,.08);color:var(--c-ink);cursor:pointer}
+#collect .ba-collect-close svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#collect .ba-collect-close:hover{background:rgba(255,255,255,.15)}
+#collect .ba-collect-count{margin-left:auto;padding:6px 12px;border-radius:999px;background:rgba(127,209,168,.14);color:#9fe0bf;font-size:14px;font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+#collect .ba-collect-body{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:12px;
+  padding:14px max(16px,env(safe-area-inset-right)) calc(96px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+
+/* step line: 1 Scan label, 2 Photo of bin */
+#collect .ba-collect-steps{display:flex;align-items:center;gap:8px;margin:0;padding:0;list-style:none;font-size:13px;font-weight:650;color:var(--c-mute)}
+#collect .ba-collect-steps li{display:flex;align-items:center;gap:7px;white-space:nowrap}
+#collect .ba-collect-steps li+li::before{content:'';width:22px;height:2px;border-radius:2px;background:var(--c-line);margin-right:1px}
+#collect .ba-collect-steps b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;font-size:12px;font-weight:700}
+#collect[data-step="1"] .ba-collect-steps-1,#collect[data-step="2"] .ba-collect-steps-2{color:var(--c-ink)}
+#collect[data-step="1"] .ba-collect-steps-1 b,#collect[data-step="2"] .ba-collect-steps-2 b{background:var(--c-ink);border-color:var(--c-ink);color:var(--c-bg)}
+#collect[data-step="2"] .ba-collect-steps-1{color:var(--c-go)}
+#collect[data-step="2"] .ba-collect-steps-1 b{font-size:0;background:var(--c-go);border-color:var(--c-go)}
+#collect[data-step="2"] .ba-collect-steps-1 b::after{content:'';width:9px;height:5px;margin-top:-2px;border:solid var(--c-go-ink);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+#collect[data-step="2"] .ba-collect-steps-2::before{background:var(--c-go)}
+
+#collect .ba-collect-step{margin:0;display:grid;gap:3px}
+#collect .ba-collect-step strong{color:var(--c-ink);font:680 23px/1.18 'Instrument Sans',Arial,sans-serif;letter-spacing:-.015em;outline:none}
+#collect .ba-collect-step span{color:var(--c-soft);font-size:15px;line-height:1.4}
+
+/* label slot: always the same height, so the camera never jumps when a label locks */
+#collect .ba-collect-wait,#collect .ba-collect-label{display:flex;align-items:center;gap:10px;min-height:60px;border-radius:14px}
+#collect .ba-collect-wait{padding:0 16px;border:1.5px dashed rgba(255,255,255,.2);color:var(--c-mute);font-size:15px;font-weight:600}
+#collect .ba-collect-wait svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#collect .ba-collect-label{padding:7px 7px 7px 14px;background:var(--c-go);color:var(--c-go-ink)}
+#collect .ba-collect-label>svg{flex:0 0 auto;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#collect .ba-collect-label>span{flex:1;min-width:0;display:grid;gap:1px;line-height:1.25}
+#collect .ba-collect-label strong{font-size:17px;font-weight:700}
+#collect .ba-collect-label small{font-size:14px;font-weight:600;opacity:.82}
+#collect .ba-collect-label button{flex:0 0 auto;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid rgba(13,26,20,.32);background:transparent;color:inherit;font-size:15px;font-weight:650;cursor:pointer}
+#collect .ba-collect-label button:hover{background:rgba(13,26,20,.08)}
+#collect .ba-collect-label.pop{animation:baPop .38s cubic-bezier(.2,.9,.3,1.25)}
+@keyframes baPop{from{transform:scale(.95);opacity:.5}to{transform:none;opacity:1}}
+
+/* the viewfinder is square: with object-fit cover it shows exactly the centre square the model scores */
+#collect .ba-collect-camera{display:flex;flex-direction:column;align-items:center;gap:14px}
+#collect .ba-collect-frame{position:relative;width:min(100%,max(220px,calc(100dvh - 390px)));aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:#000;
+  box-shadow:0 0 0 1px rgba(255,255,255,.06),0 14px 44px -20px rgba(0,0,0,.9)}
+@supports not (height:100dvh){#collect .ba-collect-frame{width:min(100%,max(220px,calc(100vh - 390px)))}}
+#collect .ba-collect-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;background:#000;transition:opacity .25s}
+#collect .ba-collect-frame[data-state=starting] video{opacity:0}
+#collect .ba-collect-starting{position:absolute;inset:0;display:none;place-items:center;margin:0;color:var(--c-soft);font-size:15px}
+#collect .ba-collect-frame[data-state=starting] .ba-collect-starting{display:grid}
+#collect .ba-collect-frame[data-state=starting] .ba-collect-target{opacity:.35}
+#collect .ba-collect-frame[data-state=starting] .ba-collect-target::after{display:none}
+#collect .ba-collect-frame.flash::after{content:'';position:absolute;inset:0;background:#fff;pointer-events:none;animation:baFlash .3s ease-out forwards}
+@keyframes baFlash{from{opacity:.85}to{opacity:0}}
+
+#collect .ba-collect-target{position:absolute;left:50%;top:50%;width:62%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+#collect .ba-collect-target i,#collect .ba-collect-guide i{position:absolute;width:24%;height:24%;border:4px solid #fff;opacity:.95}
+#collect .ba-collect-target i:nth-child(1),#collect .ba-collect-guide i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0;border-top-left-radius:10px}
+#collect .ba-collect-target i:nth-child(2),#collect .ba-collect-guide i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0;border-top-right-radius:10px}
+#collect .ba-collect-target i:nth-child(3),#collect .ba-collect-guide i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0;border-bottom-left-radius:10px}
+#collect .ba-collect-target i:nth-child(4),#collect .ba-collect-guide i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0;border-bottom-right-radius:10px}
+#collect .ba-collect-target::after{content:'';position:absolute;left:8%;right:8%;height:2px;top:10%;background:var(--c-go);box-shadow:0 0 12px var(--c-go);animation:baSweep 1.6s ease-in-out infinite alternate}
+@keyframes baSweep{to{top:88%}}
+#collect .ba-collect-guide{position:absolute;inset:12px;pointer-events:none}
+#collect .ba-collect-guide i{border-color:var(--c-go);width:18%;height:18%}
+#collect .ba-collect-guide span{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);padding:5px 11px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:600;white-space:nowrap}
+
+#collect .ba-collect-torch{position:absolute;top:10px;right:10px;width:44px;height:44px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(0,0,0,.5);color:#fff;cursor:pointer}
+#collect .ba-collect-torch svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+#collect .ba-collect-torch[aria-pressed=true]{background:#ffd166;color:#1a1405}
+
+/* shutter: big, centred under the square, only when a label is locked */
+#collect .ba-collect-controls{display:grid;place-items:center;min-height:0}
+#collect[data-stage=photo] .ba-collect-controls{min-height:84px}
+#collect .ba-collect-shutter{width:80px;height:80px;border-radius:50%;border:4px solid #fff;background:transparent;padding:5px;cursor:pointer;display:grid;place-items:center}
+#collect .ba-collect-shutter span{display:block;width:100%;height:100%;border-radius:50%;background:#fff;transition:transform .12s}
+#collect .ba-collect-shutter:hover span{transform:scale(.95)}
+#collect .ba-collect-shutter:active span{transform:scale(.86)}
+#collect .ba-collect-shutter:disabled span{transform:scale(.86);opacity:.7}
+
+/* no live camera: two numbered photo buttons */
+#collect .ba-collect-fallback{display:grid;gap:10px;padding:14px;border-radius:16px;background:var(--c-panel)}
+#collect .ba-collect-fallback p{margin:0 0 2px;color:#d8dfda;font-size:15px}
+#collect .ba-collect-pick{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 16px;border-radius:12px;background:#fff;color:#0f1311;font-weight:650;cursor:pointer}
+#collect .ba-collect-pick b{display:grid;place-items:center;flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:#0f1311;color:#fff;font-size:13px}
+#collect .ba-collect-pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+#collect .ba-collect-pick:focus-within{outline:3px solid #ffd166;outline-offset:2px}
+#collect .ba-collect-pick.done{background:transparent;color:var(--c-ink);border:1.5px solid rgba(255,255,255,.22)}
+#collect .ba-collect-pick.done b{font-size:0;background:var(--c-go)}
+#collect .ba-collect-pick.done b::after{content:'';width:9px;height:5px;margin-top:-2px;border:solid var(--c-go-ink);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+#collect .ba-collect-pick.off{background:rgba(255,255,255,.08);color:var(--c-mute);cursor:default}
+#collect .ba-collect-pick.off b{background:rgba(255,255,255,.12);color:var(--c-mute)}
+#collect .ba-collect-pick.off input{cursor:default}
+#collect .ba-collect-link{min-height:44px;padding:0 8px;border:0;border-radius:10px;background:transparent;color:#9fe0bf;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#collect .ba-collect-link:hover{background:rgba(255,255,255,.06)}
+
+/* today */
+#collect .ba-collect-today{display:grid;gap:12px;margin-top:4px;padding-top:14px;border-top:1px solid var(--c-line)}
+#collect .ba-collect-today ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;color:#c6cfc9;font-size:14px}
+#collect .ba-collect-today ul:empty{display:none}
+#collect .ba-collect-today li{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 10px 4px 4px;border-radius:12px;background:var(--c-panel)}
+#collect .ba-collect-today li img{flex:0 0 auto;width:36px;height:36px;border-radius:8px;object-fit:cover;background:#000}
+#collect .ba-collect-today li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#collect .ba-collect-today li time{flex:0 0 auto;color:var(--c-mute);font-variant-numeric:tabular-nums}
+#collect .ba-collect-today li.new{background:rgba(127,209,168,.16);color:var(--c-ink);animation:baIn .35s ease-out}
+#collect .ba-collect-today li.more{min-height:0;padding:2px 4px;background:none;color:var(--c-mute)}
+@keyframes baIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+#collect .ba-collect-actions{display:grid;gap:8px}
+#collect .ba-collect-primary,#collect .ba-collect-secondary{min-height:52px;padding:0 16px;border-radius:12px;font:650 16px/1 'Instrument Sans',Arial,sans-serif;cursor:pointer}
+#collect .ba-collect-primary{border:0;background:var(--c-go);color:var(--c-go-ink)}
+#collect .ba-collect-primary:hover:not(:disabled){background:#95dcb7}
+#collect .ba-collect-primary:disabled{background:rgba(255,255,255,.08);color:#6f7973;cursor:default}
+#collect .ba-collect-secondary{border:1.5px solid rgba(255,255,255,.22);background:transparent;color:var(--c-ink)}
+#collect .ba-collect-secondary:hover{background:rgba(255,255,255,.06)}
+#collect .ba-collect-note{margin:0;color:var(--c-mute);font-size:13px}
+
+/* toast with Undo */
+#collect .ba-collect-toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:12px;
+  width:max-content;max-width:calc(100% - 24px);min-height:56px;padding:6px 6px 6px 18px;border-radius:14px;background:#eef2ee;color:#0f1311;font-size:15px;font-weight:600;
+  box-shadow:0 14px 34px -10px rgba(0,0,0,.7);animation:baUp .22s ease-out}
+#collect .ba-collect-toast span{padding:8px 0}
+#collect .ba-collect-toast button{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:#0f1311;color:#eef2ee;font-weight:650;cursor:pointer}
+@keyframes baUp{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translateX(-50%)}}
+
+#collect :focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+#collect .ba-collect-step strong:focus-visible,#collect h2:focus-visible{outline:none}
+@media(prefers-reduced-motion:reduce){#collect *,#collect *::before,#collect *::after{animation:none!important;transition:none!important}}
+@media(max-width:360px){#collect .ba-collect-step strong{font-size:21px}#collect .ba-collect-steps{font-size:12px}}
+@media(min-width:700px){#collect .ba-collect-body{padding-top:22px}}
+/* phone on its side: camera on the left, everything else on the right, shutter beside the square */
+@media(orientation:landscape) and (max-height:560px){
+  #collect .ba-collect-body{max-width:none;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:20px;row-gap:10px;align-content:start;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  #collect .ba-collect-body>*{grid-column:2}
+  #collect .ba-collect-body>.ba-collect-camera{grid-column:1;grid-row:1 / span 7;flex-direction:row;align-items:center;gap:14px}
+  #collect .ba-collect-frame{width:max(200px,calc(100dvh - 126px))}
+  #collect[data-stage=photo] .ba-collect-controls{min-height:0;min-width:84px}
+  #collect .ba-collect-step strong{font-size:20px}
+}
+
+/* four places in the top nav: Collect, Review, Reports, Tools */
+body>.app-top .app-nav,body[data-warden-view=home]>.app-top .app-nav{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(min-width:761px){body>.app-top .app-nav,body[data-warden-view=home]>.app-top .app-nav{width:clamp(340px,38vw,460px)!important}}
+/* Review page: photos collected on this device */
+.ba-collected{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:0 0 14px;padding:12px 12px 12px 16px;border-radius:12px;background:color-mix(in srgb,var(--ba-go,#1f6b4f) 12%,transparent);color:var(--ba-ink,inherit);font-weight:600}
+.ba-collected[hidden]{display:none}
+.ba-collected button{min-height:44px;padding:0 16px;border-radius:9px;border:0;background:var(--ba-go,#1f6b4f);color:#fff;font:inherit;cursor:pointer}
+#collect .ba-collect-sample{justify-self:start;align-self:flex-start;margin:-6px 0 0;padding:0;font-size:14px;font-weight:500;color:#a9b3ad}
+#collect .ba-collect-sample[hidden]{display:none}

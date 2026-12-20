@@ -557,7 +557,7 @@ function drawFloorReport(canvas,data){
   const k=divider+62
   const mutedText={color:muted}, cap={color:muted,weight:610}
   const blockWidth=[342,206,304], blockX=[x,446,704]
-  const metricLabel=data.isExample?'Example entries':'Confirmed scans'
+  const metricLabel=data.isExample?'Example entries':'Checked photos'
   const notes=[data.hasEstimate?'Area, not weight':'No confirmed result',data.isExample?'Sample photos':'This device',data.comparisonNote]
   const labels=['Misplaced visible area',metricLabel,data.isExample?'Wings':'Comparison']
   const headerY=Math.max(...labels.map((label,i)=>wrapped(label,blockX[i],k,25,blockWidth[i],cap)))
@@ -612,7 +612,7 @@ function drawFloorReport(canvas,data){
       rowY+=37
     }
   }else{
-    sub('No reviewed scans this week.',x,rowY)
+    sub('No checked photos this week.',x,rowY)
     rowY+=25
   }
   // Keep the decision and the stable methodology as separate document sections.
@@ -636,8 +636,8 @@ function presentFloorReport(data){
   const kpis=reportPiece('section',null,'grid-report__kpis')
   kpis.setAttribute('aria-label','Report summary')
   for(const [label,value,note,cls] of [
-    ['Misplaced visible area',data.value,data.hasEstimate?'Area, not weight':'Save a checked photo to start','grid-report__metric'+(data.hasEstimate?'':' is-empty')],
-    [data.isExample?'Example entries':'Confirmed scans',String(data.countValue),data.isExample?'Sample photos':'This device',''],
+    ['Misplaced visible area',data.value,data.hasEstimate?'Area, not weight':'Review a photo to start','grid-report__metric'+(data.hasEstimate?'':' is-empty')],
+    [data.isExample?'Example entries':'Checked photos',String(data.countValue),data.isExample?'Sample photos':'This device',''],
     [data.isExample?'Wings':'Comparison',data.isExample?String(data.wings.length):data.compare?data.deltaValue:'—',data.comparisonNote,'']
   ]){
     const block=reportPiece('div',null,'grid-report__kpi '+cls)
@@ -682,7 +682,7 @@ function presentFloorReport(data){
       }
       evidence.append(more)
     }
-  }else evidence.append(reportPiece('p','No reviewed scans this week.','grid-report__note'))
+  }else evidence.append(reportPiece('p','No checked photos this week.','grid-report__note'))
   main.push(evidence)
   const action=reportPiece('section',null,'grid-report__section grid-report__action')
   action.append(reportPiece('h3',data.isExample?'Try it with your own bin':'Next collection'),
@@ -770,7 +770,7 @@ async function report(){
   const date=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})
   const type=stream[reportBin]
   const title='Block '+key+' · '+type
-  const mode=showExamples?'Example history':'Confirmed scans on this device'
+  const mode=showExamples?'Example history':'Checked photos on this device'
   const noun=showExamples?' example scan':' confirmed scan'
   const count=week.length+noun+(week.length===1?'':'s')
   const deltaValue=delta===null?'—':Math.abs(delta).toFixed(1)
@@ -807,7 +807,7 @@ async function report(){
     count,countValue:week.length,comparisonNote,
     compare,deltaValue,comparisonText,
     action:showExamples?'Scan your own bin to see what to sort before collection.':
-      week.length?'Recheck Floor '+floor+' · '+type:'Scan a bin on this floor to start a record.',
+      week.length?'Recheck Floor '+floor+' · '+type:'No checked photos for this floor yet. Review today’s photos, or open the demo report.',
     hints,period,entries
   })
   // The optional local view sees the same checked photos as the native totals.

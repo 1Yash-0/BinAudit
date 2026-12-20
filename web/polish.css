@@ -1,0 +1,136 @@
+/* BinAudit polish layer: alignment, one heading scale, one button family.
+   Loaded last. Uses the design.css palette so light and dark both work.
+   Does not touch Collect (#collect). */
+
+/* ---------- Shared rhythm ---------- */
+:is(#report,#wardenWorkspace) :is(td,.grid-report__metric strong,.rd-photo strong,.rd-reading){font-variant-numeric:tabular-nums}
+
+/* Page titles: one size, one weight, readable tracking (was -.067em, words ran together) */
+html body #wardenWorkspace .wr-heading h1,
+html body #report>h1{
+  font-size:clamp(36px,4.6vw,60px)!important;font-weight:600!important;line-height:1.02!important;
+  letter-spacing:-.04em!important;text-wrap:balance}
+
+/* ---------- Weekly report: same column and title position as every other view ---------- */
+html body #report{max-width:1080px!important;margin-inline:auto!important;box-sizing:border-box}
+html body #report>h1{
+  display:block!important;min-height:0!important;height:auto!important;background:none!important;
+  color:var(--ba-ink)!important;-webkit-text-fill-color:currentColor!important;border:0!important;
+  padding:clamp(38px,5.2vw,65px) 0 0!important;margin:14px 0 12px!important;text-shadow:none!important}
+html body #report #wrFloorContext{font-size:clamp(16px,1.5vw,19px)!important;line-height:1.48!important;color:var(--ba-muted)!important;max-width:58ch;margin:0 0 28px!important}
+html body #report #reportSlot{margin-top:0!important}
+html body #report #reportSettings{gap:12px 16px!important;align-items:end}
+html body #report #reportSettings label{font-size:13px!important;font-weight:600!important;color:var(--ba-muted)!important;letter-spacing:.01em}
+html body #report #reportSettings select{
+  height:44px!important;min-width:96px;border-radius:10px!important;border:1px solid var(--ba-line)!important;
+  background-color:var(--ba-panel)!important;color:var(--ba-ink)!important;font-weight:600!important}
+html body #report #reportSettings select:hover{border-color:color-mix(in srgb,var(--ba-ink) 35%,var(--ba-line))!important}
+
+/* Source switch (My scans / Demo report): a real segmented control */
+html body #report :is(#personal,#samples){height:38px!important;border-radius:8px!important;padding:0 16px!important}
+html body #report :is(#personal,#samples):not([aria-pressed=true]):hover{color:var(--ba-ink)!important}
+
+/* Report card and figures */
+html body #report #reportReading{border:1px solid var(--ba-line)!important;border-radius:14px!important;background:var(--ba-panel)!important;box-shadow:0 1px 2px rgba(23,32,27,.04),0 8px 24px -18px rgba(23,32,27,.18)!important}
+html body #report .grid-report__kpi{border:1px solid var(--ba-line)!important;border-radius:10px!important}
+html body #report :is(.grid-report__head,.grid-report__section,.grid-report__kpis,.grid-report__table th,.grid-report__table td){border-color:var(--ba-line)!important}
+html body #report .grid-report__table th{color:var(--ba-muted)!important;font-weight:600!important}
+html body #report .grid-report__table td{padding-block:11px!important}
+
+/* ---------- One button family ---------- */
+/* Secondary: paper surface, palette line, same radius and height as the primary */
+html body #report #printReport{
+  min-height:44px!important;border-radius:10px!important;background:var(--ba-panel)!important;
+  border:1px solid var(--ba-line)!important;color:var(--ba-ink)!important;font-weight:600!important;padding:10px 16px!important}
+html body #report #printReport:hover{border-color:color-mix(in srgb,var(--ba-ink) 40%,var(--ba-line))!important}
+html body #report #download{min-height:44px!important;padding:10px 18px!important}
+html body #report .grid-report__tools{gap:10px!important}
+
+/* ---------- Tools ---------- */
+html body #r6ToolsPanel .wr-tools-list{gap:12px!important}
+html body #r6ToolsPanel .wr-tools-list>:is(a,button){
+  min-height:84px!important;padding:18px 44px 18px 20px!important;border:1px solid var(--ba-line)!important;border-radius:12px!important;
+  background-color:var(--ba-panel)!important;box-shadow:none!important;transform:none!important;text-decoration:none!important;
+  display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important;gap:4px!important;transition:border-color .15s,background-color .15s!important}
+html body #r6ToolsPanel .wr-tools-list>:is(a,button)>span:first-child{font-size:17px!important;font-weight:650!important;color:var(--ba-ink)!important;letter-spacing:-.01em}
+html body #r6ToolsPanel .wr-tools-list .wr-tool-note{font-size:14.5px!important;line-height:1.4!important;color:var(--ba-muted)!important;max-width:none!important}
+@media(hover:hover){html body #r6ToolsPanel .wr-tools-list>:is(a,button):hover{border-color:color-mix(in srgb,var(--ba-go) 45%,var(--ba-line))!important;background-color:color-mix(in srgb,var(--ba-go) 4%,var(--ba-panel))!important}}
+
+/* ---------- Example collection ---------- */
+html body #readyDemo{--rd-edge:var(--ba-line);--rd-muted:var(--ba-muted);--rd-paper:var(--ba-panel);--rd-ink:var(--ba-ink);--rd-active:var(--ba-go);
+  --rd-selected:color-mix(in srgb,var(--ba-go) 9%,var(--ba-panel));border-radius:14px!important}
+html body #readyDemo h2{letter-spacing:-.035em!important}
+html body #readyDemo .rd-intro{font-size:1rem!important;margin-bottom:14px!important}
+html body #readyDemo .rd-links{margin-bottom:20px}
+/* Floor switch matches the report's segmented control */
+html body #readyDemo .rd-floors{border-color:var(--ba-line)!important;border-radius:10px!important;padding:3px!important;gap:2px!important;background:var(--ba-panel)}
+html body #readyDemo .rd-floors button{min-height:38px!important;padding:0 16px!important;border:0!important;border-radius:8px!important;color:var(--ba-muted)!important;font-size:15px!important;font-weight:600!important}
+html body #readyDemo .rd-floors button[aria-pressed=true]{background:var(--ba-ink)!important;color:var(--ba-paper)!important}
+html body #readyDemo .rd-floors button[aria-pressed=false]:hover{background:transparent!important;color:var(--ba-ink)!important}
+/* Selected sample: full tint, no side bar */
+html body #readyDemo .rd-photo{border-radius:8px!important;padding:4px 12px!important;font-size:.95rem!important}
+html body #readyDemo .rd-photo[aria-pressed=true]{box-shadow:none!important;border-color:color-mix(in srgb,var(--ba-go) 35%,var(--ba-line))!important;font-weight:600}
+html body #readyDemo .rd-wing h3{font-size:.95rem!important;margin:4px 0 4px!important}
+html body #readyDemo :is(.rd-count,.rd-score-label){font-size:.82rem!important}
+html body #readyDemo .rd-proof{border-radius:12px!important}
+html body #readyDemo .rd-reading{letter-spacing:-.035em!important}
+html body #readyDemo .rd-place{font-size:.92rem!important}
+html body #readyDemo .rd-caption{font-size:.88rem!important}
+html body #readyDemo .rd-tools{gap:6px!important;margin-top:6px}
+html body #readyDemo .rd-tools button{border-radius:8px!important;padding-inline:12px!important;font-size:.85rem!important;border-color:var(--ba-line)!important}
+html body #readyDemo .rd-tools button[aria-pressed=true]{border-color:color-mix(in srgb,var(--ba-go) 40%,var(--ba-line))!important}
+html body #readyDemo .rd-foot p{font-size:.8rem!important}
+@media(max-width:650px){
+  html body #readyDemo .rd-proof{grid-template-columns:1fr!important}
+  html body #readyDemo .rd-frame img{max-height:300px}
+  html body #readyDemo .rd-info{padding:14px 16px 16px!important}
+  html body #readyDemo .rd-tools button{flex:1 1 0}
+  html body #readyDemo .rd-board{gap:16px!important}
+}
+
+/* ---------- Phone ---------- */
+@media(max-width:760px){
+  html body #report>h1{padding-top:28px!important;margin-top:0!important}
+  html body #report #wrFloorContext{margin-bottom:20px!important}
+  html body #report #reportReading{border-radius:12px!important}
+  html body #r6ToolsPanel .wr-tools-list>:is(a,button){min-height:72px!important;padding:14px 40px 14px 16px!important}
+}
+
+/* Footer under the report lines up with the report column */
+html body footer.appResources{max-width:1080px!important;margin-inline:auto!important;border-top-color:var(--ba-line)!important;box-sizing:border-box}
+html body footer.appResources a{color:var(--ba-muted)!important;text-underline-offset:3px}
+html body footer.appResources a:hover{color:var(--ba-ink)!important}
+/* Example preview: give the reading column room so its two buttons sit side by side */
+@media(min-width:881px){html body #readyDemo .rd-proof{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}}
+/* Segmented controls: full 44px targets on touch screens */
+@media(pointer:coarse),(max-width:760px){
+  html body #report :is(#personal,#samples),html body #readyDemo .rd-floors button{height:44px!important;min-height:44px!important}
+}
+
+/* ---------- Review desk ---------- */
+/* One radius for every button and field on the desk (was a mix of 7, 8 and 10px) */
+html body #wardenWorkspace :is(button,label.wr-folder):not(.rd-photo):not(.rd-floors button):not([role=tab]):not(#wardenSteps *){border-radius:10px!important}
+html body #wardenWorkspace :is(#wardenSearch,#wardenFilter,#wardenDate){border-radius:10px!important;border:1px solid var(--ba-line)!important;background-color:var(--ba-panel)!important;color:var(--ba-ink)!important;font-size:15px!important}
+html body #wardenWorkspace #wardenSearch::placeholder{color:var(--ba-muted);opacity:.85}
+html body #wardenWorkspace :is(#wardenSearch,#wardenFilter):hover{border-color:color-mix(in srgb,var(--ba-ink) 35%,var(--ba-line))!important}
+html body #wardenWorkspace #wardenQueueTitle{letter-spacing:-.03em!important}
+html body #wardenWorkspace .wr-item{border-color:var(--ba-line)!important}
+/* Learning panel: checkbox and its label on one line, a real 44px target */
+html body #wardenWorkspace .learn-panel .learn-actions{gap:10px 12px!important}
+html body #wardenWorkspace .learn-panel .learn-actions label{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;min-height:44px;margin:0 8px 0 0!important;font-size:15px!important;font-weight:600!important;color:var(--ba-ink)!important;cursor:pointer}
+html body #wardenWorkspace .learn-panel .learn-actions input[type=checkbox]{width:18px!important;height:18px!important;margin:0!important;accent-color:var(--ba-go);flex:none}
+html body #wardenWorkspace .learn-panel :is(.learn-export,.learn-reset){min-height:44px!important;padding:10px 16px!important;border:1px solid var(--ba-line)!important;background:var(--ba-panel)!important;color:var(--ba-ink)!important;font-weight:600!important}
+html body #wardenWorkspace .learn-panel :is(.learn-export,.learn-reset):disabled{color:var(--ba-muted)!important;opacity:.7;cursor:not-allowed}
+html body #wardenWorkspace .learn-panel{border-top-color:var(--ba-line)!important}
+html body #wardenWorkspace .learn-panel .learn-sub{color:var(--ba-muted)!important;max-width:68ch}
+:is(#report,#readyDemo,#wardenWorkspace,#r6ToolsPanel) input[type=checkbox]{accent-color:var(--ba-go)}
+
+/* ---- merge fixes ---- */
+/* current page in the top nav, whichever script marks it */
+html body>.app-top .app-nav button[aria-current=true]{color:var(--ba-ink)!important;box-shadow:inset 0 -2px 0 var(--ba-go)!important}
+/* Review empty state: the next-step line */
+.ba-today-next{margin:16px 0 0!important;color:var(--ba-muted)!important;font-size:15px!important}
+.ba-today-next a{color:var(--ba-ink)!important;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--ba-go) 60%,transparent)}
+.ba-today-next a:hover{text-decoration-color:var(--ba-go)}
+/* Tools is its own top-level place: no back link on the Tools page itself */
+body[data-warden-pane=tools] #wardenCollectionNav{display:none!important}

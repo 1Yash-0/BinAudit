@@ -44,14 +44,14 @@
    cut.append(mark);return cut;
  }
  const fieldSteps=[
-   ['Mount','Fix the label on a rigid tab just beside the rim, flat or tilted up. Keep it off the lid and outside the bin.'],
+   ['Mount','Fix the label to the wall just behind the bin, at rim height. Keep it off the lid and outside the bin.'],
    ['Frame','Use normal Photo mode (4:3), not Square. Imagine the dashed square around the waste. Keep the whole label outside it, with a gap.'],
-   ['Shoot','Step back if both don’t fit. Retake if the label is clipped, blurred, shiny, or touching the square. Keep faces and other labels out. No separate QR scan.']
+   ['Shoot','Step back if both don’t fit. Retake if the label is clipped, blurred, shiny, or touching the square. Keep faces and other labels out.']
  ];
  function fieldGuide(open=false){
    const d=n('details',null,'wg-photo');d.open=open;d.append(n('summary','How to take one photo per bin'));
    const g=n('div',null,'wg-inner');
-   const intro=n('p','Before emptying the bin, take one photo with the waste and the whole label.','wg-intro');
+   const intro=n('p','Using Collect? It reads the label first, so you only photograph the bin. Without Collect, take one photo before emptying the bin, with the waste and the whole label in it.','wg-intro');
    const figs=n('div',null,'wg-figs');
    for(const [portrait,desc] of [[false,'Landscape first: label at either side'],[true,'Portrait: label above or below']]){
      const f=n('figure',null,portrait?'wg-portrait':'wg-landscape');
@@ -126,7 +126,7 @@
    const sheet=n('div',null,'wds-print-sheet'),row=n('div',null,'wds-print-row'),note=n('div');
    note.append(n('h3',d.station.hostelName+' · '+d.wing.name),
      n('p','Block '+d.station.block+' · Floor '+d.station.floor+' · '+(d.station.stream===1?'Wet':'Dry')+' bin'),
-     n('p','Cut along the dashed line, keeping the QR and name together. Put the label on a rigid tab just beside the rim, flat or tilted up. Not on the lid or in the bin.'),
+     n('p','Cut along the dashed line, keeping the QR and name together. Fix the label to the wall just behind the bin, at rim height, so one photo from above shows the waste and the label. Not on the lid or in the bin.'),
      n('p','Before emptying, take one normal 4:3 photo. Waste in the centre; whole QR and label at either side, with a gap from the centre square. In portrait, put it above or below. Keep this note out of the photo.'));
    row.append(buildSelfTagLabel(value),note);sheet.append(row);showSheet(sheet);
  }
@@ -136,7 +136,7 @@
    for(const st of active){const row=n('div',null,'wds-print-row'),note=n('div');const wing=cfg.wings.find(a=>a.id===st.wingId);
      note.append(n('h3',wing.name+' · '+(st.stream===1?'Wet':'Dry')),n('p',[cfg.hostelName,'Block '+st.block,'Floor '+st.floor,st.label].filter(Boolean).join(' · ')));
      const install=n('p',null,'wds-print-instruction'),photo=n('p',null,'wds-print-instruction');
-     install.append(n('strong','Fit beside the rim: '),document.createTextNode('Cut along the dashed line. Keep the code and printed name together. Fix the label on a rigid tab beside the rim, flat or tilted up toward the phone. Not on the lid or inside the bin.'));
+     install.append(n('strong','Fix it on the wall: '),document.createTextNode('Cut along the dashed line. Keep the code and printed name together. Fix the label to the wall just behind the bin, at rim height, so it labels the spot even when the bin is swapped. Not on the lid or inside the bin.'));
      photo.append(n('strong','Take one photo before emptying: '),document.createTextNode('Use normal 4:3 Photo mode, not Square. Centre the waste. In landscape keep the whole label to one side, with a gap from the centre square. In portrait keep it above or below. Step back if both do not fit. Retake if the label is clipped, blurred, shiny, or touching the square. Leave this note out of the photo.'));
      note.append(install,photo);
      row.append(printable(st,wing),note);sheet.append(row);

@@ -468,7 +468,7 @@
       start.disabled = !select.value;
       help.textContent = bins.length
         ? ''
-        : 'Save a reviewed photo from the collection before drafting a wing reminder.';
+        : 'No checked photos yet. Review today’s photos and save them, then draft a reminder here.';
       if (draft && !currentDraft()) {
         closePreview('This review or wing contact changed. Choose the bin again before opening a draft.');
       }

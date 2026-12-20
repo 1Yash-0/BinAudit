@@ -113,14 +113,16 @@ function placeGlide(){
   const mode=document.body.dataset.wardenView;
   const index=mode==='landing'?-1:mode==='review'?0:mode==='home'?(document.body.dataset.wardenPane==='collection'?0:2):
     el('floorTab').getAttribute('aria-current')==='true'&&!el('report').hidden?1:(!el('scan').hidden&&location.hash==='#inspect'?2:-1);
+  if(document.body.dataset.collect==='open')return
   navBar.dataset.active=index>=0?String(index):'none'
-  navItems.forEach((tab,i)=>{
-    const current=String(index===i);
+  const order=['wardenOpen','floorTab','toolsTab']   // Collect sits first in the bar but is not part of this indicator
+  navItems.forEach(tab=>{
+    const current=String(index>=0&&tab.id===order[index]);
     if(tab.getAttribute('aria-current')!==current)tab.setAttribute('aria-current',current);
   })
 }
 new MutationObserver(placeGlide).observe(navBar,{subtree:true,attributes:true,attributeFilter:['aria-current']})
-new MutationObserver(placeGlide).observe(document.body,{attributes:true,attributeFilter:['data-warden-view','data-warden-pane']})
+new MutationObserver(placeGlide).observe(document.body,{attributes:true,attributeFilter:['data-warden-view','data-warden-pane','data-collect']})
 navBar.addEventListener('keydown',e=>{
   const index=navItems.indexOf(e.target)
   if(index<0||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;

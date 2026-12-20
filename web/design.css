@@ -86,3 +86,15 @@ a.r5-landing-primary:hover{background:var(--ba-go-hover)!important}
 
 /* empty report: neutral, not an alarm */
 #report #reportReading .grid-report__kpi.is-empty strong{color:var(--ba-muted)!important;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+/* report source: one segmented switch instead of two loose buttons */
+#report .row:has(> #personal){display:inline-flex!important;width:auto!important;justify-content:flex-start!important;gap:2px!important;padding:3px!important;margin:4px 0 18px!important;border:1px solid var(--ba-line)!important;border-radius:10px!important;background:var(--ba-panel)!important}
+#report .row:has(> #personal) button{min-height:40px!important;margin:0!important;padding:0 16px!important;border:0!important;border-radius:7px!important;background:transparent!important;color:var(--ba-muted)!important;box-shadow:none!important;font-weight:600!important}
+#report .row:has(> #personal) button[aria-current=true]{background:var(--ba-ink)!important;color:var(--ba-paper)!important}
+#report .row:has(> #personal) button:not([aria-current=true]):hover{color:var(--ba-ink)!important;background:color-mix(in srgb,var(--ba-ink) 6%,transparent)!important}
+/* B16: report numbers line up with their labels; report card uses the full page width */
+#report #reportReading .grid-report__kpi strong{padding-left:0!important}
+@media(min-width:900px){#report>.grid{max-width:none!important}}
+/* B16: tools fill the page width in three columns */
+@media(min-width:900px){#r6ToolsPanel .wr-tools-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:none!important}}
+/* B16: headings break evenly, no single-word last line */
+h1,h2,h3{text-wrap:balance}
